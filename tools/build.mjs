@@ -82,6 +82,7 @@ function group({
   fadeMs = 0,
   start = null,
   seconds = null,
+  slice = '',
   labelFormat = ''
 }) {
   files.forEach((file, index) => {
@@ -106,7 +107,8 @@ function group({
       trim: loop ? false : trim,
       fadeMs,
       start,
-      seconds
+      seconds,
+      slice
     });
   });
 }
@@ -609,9 +611,8 @@ for (const [pack, suffix, label, gainDb, id] of GEIGER) {
     playback: 'global',
     gainDb,
     damageType: 'radiant',
-    fadeMs: 250,
-    start: suffix === 'hotspot' ? 2 : 4,
-    seconds: 8,
+    fadeMs: 0,
+    slice: 'geiger',
     tags: ['radiation', 'geiger', 'counter', 'clicks', 'loop', 'radiation gauge'],
     label
   });
@@ -853,6 +854,35 @@ function sourceFile(entry) {
   return file;
 }
 
+/**
+ * A short, seamless window of a geiger recording: starts and ends in the gaps between clicks, so the
+ * loop does not cut one in half. Aimed at about two seconds, never shorter than 1.2 s or longer than
+ * 2.5 s.
+ */
+function geigerWindow(file) {
+  const result = spawnSync('ffmpeg', ['-hide_banner', '-i', file, '-af', 'silencedetect=n=-35dB:d=0.05', '-f', 'null', '-'], {
+    encoding: 'utf8'
+  });
+  const lines = `${result.stderr ?? ''}`.split('\n');
+  const gaps = [];
+  let open = null;
+  for (const line of lines) {
+    const start = line.match(/silence_start:\s*(-?[\d.]+)/);
+    if (start) open = Number(start[1]);
+    const end = line.match(/silence_end:\s*(-?[\d.]+)/);
+    if (end && open != null) {
+      gaps.push({ start: open, end: Number(end[1]) });
+      open = null;
+    }
+  }
+  const begin = gaps.find(gap => gap.end >= 0.8 && gap.start <= 2.2)?.end ?? 1.2;
+  const finish = gaps.find(gap => gap.start > begin + 1.2);
+  let end = finish ? finish.start : begin + 2;
+  if (end - begin > 2.5) end = begin + 2.5;
+  if (end - begin < 1.2) end = begin + 1.2;
+  return { start: Number(begin.toFixed(3)), seconds: Number((end - begin).toFixed(3)) };
+}
+
 function toWav(entry, source) {
   const filters = [];
   if (entry.start != null) filters.push(`atrim=start=${entry.start}:end=${entry.start + entry.seconds}`);
@@ -958,6 +988,11 @@ function main() {
     const { facets, extra } = facetsOf(TAGS, groupId);
     const groups = groupsOf(TAGS, facets, entry.category);
     const source = sourceFile(entry);
+    if (entry.slice === 'geiger') {
+      const window = geigerWindow(source);
+      entry.start = window.start;
+      entry.seconds = window.seconds;
+    }
     const processed = normalize(entry, toWav(entry, source));
     const ogg = encode(entry, processed);
     const relative = path.relative(ROOT, ogg).split(path.sep).join('/');

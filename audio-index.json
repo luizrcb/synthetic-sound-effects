@@ -105,7 +105,7 @@
       "rmsDb": -13.185524,
       "truePeakDb": -2.1,
       "bytes": 4940,
-      "sha256": "9e0480dae383c31905464acc8149a23195286f8c2ceb734f2e39ef4f910c5c1c",
+      "sha256": "44608080e289e83abbbf247714e2d6955f70e6123dabf8825213f29e419fd11b",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -192,7 +192,7 @@
       "rmsDb": -18.672063,
       "truePeakDb": -0.7,
       "bytes": 5473,
-      "sha256": "d6637a0c721b2b3d8c6bd8644a31742191f17102b7a96e89339350356b01f3df",
+      "sha256": "faaf67ed0a18414ac1d9ef3ef5951f06a5069105b1319493ade0cc779d81155d",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -279,7 +279,7 @@
       "rmsDb": -16.817877,
       "truePeakDb": -2,
       "bytes": 6318,
-      "sha256": "906a27a92c831b72c49c16703c8ccc83535f61bb52b72602e61c7b6bc7888d57",
+      "sha256": "5b13b83f4359ef9f8895b82ff1c5465aab8cb0dd4f2e988d08b4eef83ddc7b28",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -366,7 +366,7 @@
       "rmsDb": -15.092046,
       "truePeakDb": -2,
       "bytes": 5687,
-      "sha256": "291b1a6b79c0c5c9ff42b4ac08c05b65b90109158a95248d1824a4d52a4d6f68",
+      "sha256": "72b4874728fd878c2d78970f906b70fcbc92af9048fc355c1ad41bf66aeed905",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -453,7 +453,7 @@
       "rmsDb": -16.412069,
       "truePeakDb": -1.4,
       "bytes": 8051,
-      "sha256": "cb0ccaf38120871c24cd377c5e1e29a07e68913794c9bfe61415601959a72df3",
+      "sha256": "1731fb90b52643389885cdb87780642bdddae77d3054c2ee0a8d6380804877d5",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -540,7 +540,7 @@
       "rmsDb": -15.752445,
       "truePeakDb": -1.9,
       "bytes": 8021,
-      "sha256": "2e9ef88a11c549e4862834349d82e965bb4785ed3841e9b4153adf9a15566ad7",
+      "sha256": "f4fb7acef9a07371785b5dc33baaba904b97a9dda12bc1db32c6fc0f28f3a614",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -627,7 +627,7 @@
       "rmsDb": -15.331843,
       "truePeakDb": -0.8,
       "bytes": 8598,
-      "sha256": "7f530111802a725acac21badf013a2de7a18458ba40ab436d48a35c8197cee16",
+      "sha256": "a00fe1ace0373e51fd60416547a6d9df06adbe862d9de16a6b609dac3a827c3a",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -714,7 +714,7 @@
       "rmsDb": -17.018089,
       "truePeakDb": -1.3,
       "bytes": 7738,
-      "sha256": "06104a78fa497d8f95da1c79b766b9fb7610cce69a1ed66f217aeccf34857a68",
+      "sha256": "d8bb958552dd40bcce310ddfea2d7446a739eb9adeb51f78a9d11b1bfd4c5a31",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -801,7 +801,7 @@
       "rmsDb": -7.620122,
       "truePeakDb": -0.1,
       "bytes": 5797,
-      "sha256": "2941f568daf59aa2c58d5060b13eab4516a523bd099ebaf676ce05b03b0f13f8",
+      "sha256": "59f76f2dd3902e389f6bb2134567f9acb94452be0e86e285ec0a1b0591f509d9",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -888,7 +888,7 @@
       "rmsDb": -7.324606,
       "truePeakDb": 0,
       "bytes": 5864,
-      "sha256": "3c69c509ef6905b4e9e4890d082e820ba422db032f55120a40ee6934897b5405",
+      "sha256": "935ef86637b5086ab0e7811737009bd5e65544a3362cb1aed769b808d11835f6",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -975,7 +975,7 @@
       "rmsDb": -13.301673,
       "truePeakDb": -0.4,
       "bytes": 6065,
-      "sha256": "38e01fd516df558166f32593f4d356d327881dba9800b280010886dc6fb73340",
+      "sha256": "4b400875b6584a1a40a74ae1dabb00708c90e9ced4519c9659aa923dafe2ce09",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -1062,7 +1062,7 @@
       "rmsDb": -14.739183,
       "truePeakDb": -2,
       "bytes": 9941,
-      "sha256": "c9b10a520e1536d6164bf4ce8beedc9f12722b67371f0e605ff7fe50fc4e34d7",
+      "sha256": "b8bb23f9efd89be2f776386a0fb792070dc74234fdd205b3d5ea47ea1d22ef29",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -1149,7 +1149,7 @@
       "rmsDb": -13.965786,
       "truePeakDb": -2.1,
       "bytes": 7209,
-      "sha256": "b25e779476693169f4c348ef1b7e27018ea71938c937209c38a7b55fdbb7c31f",
+      "sha256": "ac11ca8782e41e1bc1323aafbac5c70fa6f45cc76b15268ec17f73b9e39f3a35",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -1236,7 +1236,7 @@
       "rmsDb": -16.524655,
       "truePeakDb": -2.3,
       "bytes": 8859,
-      "sha256": "78a954086f9a7de5a427e8ef5c2bb561d056a067d8d194ffa40e8bab2df36d23",
+      "sha256": "5e37efaf0840b016a3f937bbdd8b5c3096a94a35666ae4cf4044d366e3dda191",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -1323,7 +1323,7 @@
       "rmsDb": -14.720765,
       "truePeakDb": -1.9,
       "bytes": 7847,
-      "sha256": "14d2c0269503f3900ecf903ad60012d6488895d42ed9376a291c7832c4fea835",
+      "sha256": "f9f8c8bf1adde6025faa9a3c3d2b8430c6caae618a5f6b6270493de24623b886",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -1409,7 +1409,7 @@
       "rmsDb": -6.500406,
       "truePeakDb": -1.3,
       "bytes": 5569,
-      "sha256": "0456fb4959c6e91d0e81d7d32c5e3cf24335c006b960f0ae76359c3fafa87d3d",
+      "sha256": "904027e6a2b465183c2c498054ea4c794eaf6ae5902e235213e848770414e270",
       "source": {
         "pack": "Space Sound Effects (messersm)",
         "packSlug": "space-bfxr",
@@ -1495,7 +1495,7 @@
       "rmsDb": -6.971194,
       "truePeakDb": -1.3,
       "bytes": 6175,
-      "sha256": "0e2680cd2087a64f2f7ceedf352cb0bd4aaecfeaf786e3f56158bc739af7a3ed",
+      "sha256": "6ec848feddeccac5351f1dcdd775a315712f2fd283f6ad0a9cc03f6042a5edf3",
       "source": {
         "pack": "Space Sound Effects (messersm)",
         "packSlug": "space-bfxr",
@@ -1581,7 +1581,7 @@
       "rmsDb": -9.505242,
       "truePeakDb": -1.7,
       "bytes": 6837,
-      "sha256": "9938c2b5b3fcb41035cee56318d604dce816565d316eb230e998629e97c72ef9",
+      "sha256": "0f806706c36676d8cb51be0b21076a086d4b3c0ff51704dd909bd806055a9095",
       "source": {
         "pack": "Space Sound Effects (messersm)",
         "packSlug": "space-bfxr",
@@ -1667,7 +1667,7 @@
       "rmsDb": -6.641707,
       "truePeakDb": -1.4,
       "bytes": 5953,
-      "sha256": "08bca439175704569458aa44546c3da436b4320fe2ac43b7d5b48e9cd4f575f7",
+      "sha256": "26270a8d5f3b87b9a049c19ac5aea37dbd86bd83c344fea66770b9b7c0a02ced",
       "source": {
         "pack": "Space Sound Effects (messersm)",
         "packSlug": "space-bfxr",
@@ -1754,7 +1754,7 @@
       "rmsDb": -18.339499,
       "truePeakDb": -2.1,
       "bytes": 6753,
-      "sha256": "ac832cfcf7a5c938409a4f9679651b52e239c08f7707518533a55ee915384a2d",
+      "sha256": "dfa961256c8a4cd2237687f1e0f7266ebb79df2be9fa251977cdd76a9576789f",
       "source": {
         "pack": "50 CC0 retro / synth SFX (rubberduck)",
         "packSlug": "rduck-50-retro",
@@ -1841,7 +1841,7 @@
       "rmsDb": -19.929358,
       "truePeakDb": -2.3,
       "bytes": 7037,
-      "sha256": "85f4e16507aa718ea447613a4642bc30d885cb05ad83ba1d24ffababd934aec7",
+      "sha256": "8799d984ce0721f19599de61d406bf7b30a108c3d8c35625a34d94c45a61323d",
       "source": {
         "pack": "50 CC0 retro / synth SFX (rubberduck)",
         "packSlug": "rduck-50-retro",
@@ -1928,7 +1928,7 @@
       "rmsDb": -15.254279,
       "truePeakDb": -2.4,
       "bytes": 5309,
-      "sha256": "47633758f1281c4dcaa44c37a763f2b417fc307c6d6903e315b8c297cdb13f99",
+      "sha256": "e8b6d65b062b0e429889f2d467921065bb9ea3bd227eb93677985bf816f63863",
       "source": {
         "pack": "50 CC0 retro / synth SFX (rubberduck)",
         "packSlug": "rduck-50-retro",
@@ -2015,7 +2015,7 @@
       "rmsDb": -18.121819,
       "truePeakDb": -1.7,
       "bytes": 6264,
-      "sha256": "2a1b521ec699ab5b90b31ad119128f55e2f41c5674cca2d09788e8af44eddccc",
+      "sha256": "7c947f816ca2c9fe0fae74f16ca62dae2d92271f4e76db9873de143f48692fec",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -2102,7 +2102,7 @@
       "rmsDb": -15.532174,
       "truePeakDb": -2,
       "bytes": 11623,
-      "sha256": "4bced4188f841fb094c45a7d3cd5d43db72cb415a06c22bceb124810ac101623",
+      "sha256": "55dfc7537585cf6f6cc3c895e6dadc324c321db86ac2f5d22c73de4190df7468",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -2186,7 +2186,7 @@
       "rmsDb": -11.020788,
       "truePeakDb": -2,
       "bytes": 9764,
-      "sha256": "c16eb5c4cc11adf86196a5d340c44de86e574b73d10806e50e7c0480cfd02f05",
+      "sha256": "12213dfc003d9c9e2d322ef0113028cf63a8d6c72f967900bf15ae6b7d365930",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -2270,7 +2270,7 @@
       "rmsDb": -11.063904,
       "truePeakDb": -1.9,
       "bytes": 9450,
-      "sha256": "e7bbddc47e45c10f6eb390fed3ad495360502ee084ac1e87367c1a0c0fd41068",
+      "sha256": "a45f034806593a54b29951036b5741c6af8dd6c3eab8233a29a0800c2cb9cc33",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -2354,7 +2354,7 @@
       "rmsDb": -11.031712,
       "truePeakDb": -1.9,
       "bytes": 10238,
-      "sha256": "c01b73939d1a60f5fc5b0417465a832f52f9c04cb3f4e050d80fab3b69e3f398",
+      "sha256": "0a234bce33a163446a6c59630a293edd84b627699310344929ce3ff908d95456",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -2438,7 +2438,7 @@
       "rmsDb": -11.005581,
       "truePeakDb": -1.9,
       "bytes": 9737,
-      "sha256": "e1cde25caf70786c1b6ede0bbe198f182a4fd8313afc44eafdbc1daa9452570e",
+      "sha256": "b2b7fc9e1074f841dfcaaa9d9e665ed5a97286b93848408d266d25faefd8b367",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -2524,7 +2524,7 @@
       "rmsDb": -13.70882,
       "truePeakDb": -2,
       "bytes": 6941,
-      "sha256": "789f42a72821ee562f270b331b9cbe27ba2a463753fec73ef66e41d1e53387cd",
+      "sha256": "05624acb8ad071a9a2192a28913382fb867ad4dc92c39c2bd9dcf494bbb1aefc",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -2610,7 +2610,7 @@
       "rmsDb": -13.456343,
       "truePeakDb": -1.9,
       "bytes": 5913,
-      "sha256": "a04ba78a924cb64c6285580eef771b3b6836e5b9d55f23b39add2ee3fbcca389",
+      "sha256": "bf715c090783cf06536564d984edfe30d3f6e81667dda1a45a8737e96bf267db",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -2696,7 +2696,7 @@
       "rmsDb": -10.522214,
       "truePeakDb": -1.9,
       "bytes": 6351,
-      "sha256": "934096a850006912e9b8592e56684b1741cf9b52563466639080388282d9a516",
+      "sha256": "157f193b87c03b0d3e23e860f0c3c03c5aba9d0ba76aa56dac49617855cc2c72",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -2782,7 +2782,7 @@
       "rmsDb": -14.726516,
       "truePeakDb": -1.8,
       "bytes": 5700,
-      "sha256": "3e5e57b080f5c6063936433846f37ccbf5912370d674f2372d87f5d33949d8db",
+      "sha256": "ce0d73db6304e6790e640a9fc3d7da338241b1d4483ad8723631718357c8e233",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -2865,7 +2865,7 @@
       "rmsDb": -11.095017,
       "truePeakDb": -1.7,
       "bytes": 8677,
-      "sha256": "5d794bcb1b61442144be5467b51c6da6fffafb6b4d27cb40703e1f645a34e702",
+      "sha256": "702f7bc8981928e17df7b83d3257b1f44f5c593dfc242cf1cadceb2139168512",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -2948,7 +2948,7 @@
       "rmsDb": -10.423602,
       "truePeakDb": -1.4,
       "bytes": 12194,
-      "sha256": "8353ac1e127693f5ca3907317abbe28f57c39b3778421a9c9cf3d6484c5dab05",
+      "sha256": "a96ba68d8adaf37c58e465161b2b846fcfddae76f45450ed01c6fae578529cb3",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -3031,7 +3031,7 @@
       "rmsDb": -9.59145,
       "truePeakDb": -1.6,
       "bytes": 12221,
-      "sha256": "4d41ac8b06a1b72e616887e157e8699c963cfd4724f366392d7c75e92955bff8",
+      "sha256": "743088c806c1cb8d73b65303801a54904f9b8228eaf8e4685c944b69ad53e35c",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -3114,7 +3114,7 @@
       "rmsDb": -14.424392,
       "truePeakDb": -1.9,
       "bytes": 10111,
-      "sha256": "2266fe880e2f05444d9fb7715ce07ec32a7e82f091d42a3681c78fb52a799030",
+      "sha256": "fc2cf21188442b8ea7ae3b3752e85b64d6035db9050f3b903214c412cd9a9547",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -3197,7 +3197,7 @@
       "rmsDb": -14.176864,
       "truePeakDb": -1.8,
       "bytes": 4590,
-      "sha256": "82890626bb701c984ee01024b78502e87757af961e3cb61ec8e584f3a5615831",
+      "sha256": "7369ca600402e4e64f4209e42931059bb1cff8a560caf154a236e8e8b4943fee",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -3280,7 +3280,7 @@
       "rmsDb": -16.589403,
       "truePeakDb": -2,
       "bytes": 9506,
-      "sha256": "bfed2a2f60ddfbec68bebc08902b4cf8ff59554d7702b842dbe26e46687816f3",
+      "sha256": "8e6ae9c2f90d82d2be07e53c69a5b918da4c10bf5c3f60199c839d1de6771cde",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -3363,7 +3363,7 @@
       "rmsDb": -13.599527,
       "truePeakDb": -2.2,
       "bytes": 5312,
-      "sha256": "0dc0831c1704df0132cd2bacaca725f2010eca2f7e0ecd0987c620b94adcbc52",
+      "sha256": "55892cdbc6c8061e76dbe32e29557c1bc13dcc86989f6f7a1a19bc7f1e3629ce",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -3447,7 +3447,7 @@
       "rmsDb": -12.453655,
       "truePeakDb": -2.1,
       "bytes": 6094,
-      "sha256": "efda1b282c6d48323f806b52c15784d3b9bd24ebfed7d6249cb2dd08115df1b1",
+      "sha256": "1d08262025ae0399351a77e5a9118aaae331275cceb1decc88de072fa951e774",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -3531,7 +3531,7 @@
       "rmsDb": -10.044525,
       "truePeakDb": -1.7,
       "bytes": 5528,
-      "sha256": "078e64762b990db9fa2bd230d2b629d2141aa8e06c6e5a0bf6849bc2b38d8103",
+      "sha256": "206e4c64d5802bda41ee1afdc22b05e623fafec4315936ee2c3881788d08effe",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -3615,7 +3615,7 @@
       "rmsDb": -13.739813,
       "truePeakDb": -2.2,
       "bytes": 6331,
-      "sha256": "e2be8a69c29803f7384efd599ed3550599e58f87cae6a5541efb73d556f0f6d5",
+      "sha256": "4360310492b62ddf4ac1cc92b48d5b1cae4f5257f73526af447c6d706be84800",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -3699,7 +3699,7 @@
       "rmsDb": -9.444724,
       "truePeakDb": -1.3,
       "bytes": 10068,
-      "sha256": "7ccdb1fe745faaf037e62412496d95e95ddd24e662a7603567c13aff5a8ddabb",
+      "sha256": "e6f3860908bcc9c212056ee4c32097bba8021886258ae9664c98095caa1042d3",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -3783,7 +3783,7 @@
       "rmsDb": -8.343228,
       "truePeakDb": -1,
       "bytes": 15925,
-      "sha256": "06818755068d56723d34fef234b06e5e2f7dde15ef3ba750dfb80220e0c1861e",
+      "sha256": "cdf9fbae2e926c99eec559b4d801e7ea4af357a0d26eca8a64e9235ef6519037",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -3867,7 +3867,7 @@
       "rmsDb": -16.751255,
       "truePeakDb": -1.6,
       "bytes": 16005,
-      "sha256": "fb7cc10e4fc40d6244f350133e7649eaca61050a740f86066d4f4bfe7a98685a",
+      "sha256": "7013184b44ef06b8f3b3ba0a4b8f190fea0c65254c716e5d7dd2991f61275691",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -3951,7 +3951,7 @@
       "rmsDb": -10.836032,
       "truePeakDb": -1.6,
       "bytes": 17805,
-      "sha256": "8e4c17e5cf39376239f2f86e3e3158658c6ea8e257a8888235fd210b18d81e66",
+      "sha256": "4bb4db1a8436d3a958c2eecba4209a2a1ac05d7baabc25d0d7c15c06121bdb73",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -4037,7 +4037,7 @@
       "rmsDb": -17.658817,
       "truePeakDb": -2,
       "bytes": 9593,
-      "sha256": "b1033eb0edb28d358073c14fbc035b33f7b1662ca20378c8f9b590b166b65b01",
+      "sha256": "d146fc2077318a4075557f0e82c894f6984e94ef2a6ad9d1727d30724d6bbc08",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -4123,7 +4123,7 @@
       "rmsDb": -15.877197,
       "truePeakDb": -2,
       "bytes": 7682,
-      "sha256": "27d6492c1d4a54b120c4aad63cc52bac53d589dbdf55e22498dd759bc7c5d98d",
+      "sha256": "145bf913f0301e3289eecf60daea3ec303026f24584b85842f87a4152758ad34",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -4206,7 +4206,7 @@
       "rmsDb": -17.826794,
       "truePeakDb": -2.1,
       "bytes": 5681,
-      "sha256": "9af994b5717e2b48315bf4f6849506c65d0843e4768ec65cb5ee86f8f0a6e06f",
+      "sha256": "30962ff7f0ca23fec168119c045f17d6a933008cf5d7f764150800455e0561cf",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -4289,7 +4289,7 @@
       "rmsDb": -14.155455,
       "truePeakDb": -2,
       "bytes": 6626,
-      "sha256": "8c3632587393e42343409dc8955411129872482a1fe967ada67c4c907f067c90",
+      "sha256": "3ad1c582b387097056b73af028346cdaf01976167d8d9dc0789b913ed0be4daa",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -4372,7 +4372,7 @@
       "rmsDb": -13.596031,
       "truePeakDb": -2.1,
       "bytes": 5278,
-      "sha256": "261122b7c802bfbb2d1752edfd1242a2cff1e3b591292a5d0bf6d92379a71890",
+      "sha256": "ecb7db8fae8d75a091aca60da090afaa2bac7c8e94090a148bb4625180852ff5",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -4455,7 +4455,7 @@
       "rmsDb": -18.147426,
       "truePeakDb": -2,
       "bytes": 6295,
-      "sha256": "df6c002fc50ef48dcf8586b53a9978ea0b43fe88a01870ceae537ac062c88f7f",
+      "sha256": "4ebe8932d780c64dc274e62eca9db04155995aaa1bd54b28d9bdc1d9f309a91d",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -4539,7 +4539,7 @@
       "rmsDb": -10.092843,
       "truePeakDb": -2.1,
       "bytes": 10760,
-      "sha256": "6657225602afc2aff52823a745699029f8ee8187b062aafdff0a1f8562fe761d",
+      "sha256": "ac892c010a9da60c5d20fdb866d3b3a48fa2433393b8132d6744fc8fd2864153",
       "source": {
         "pack": "Space Sound Effects (messersm)",
         "packSlug": "space-bfxr",
@@ -4623,7 +4623,7 @@
       "rmsDb": -9.061488,
       "truePeakDb": -1,
       "bytes": 7598,
-      "sha256": "1cbe10d6d711fa47575dd899be6f14b3445967adae2793c3b4126b11745657fc",
+      "sha256": "fe14eef92b667239f601e792053487315e06c2ca047ae5c633792b52ae0ac21a",
       "source": {
         "pack": "Space Sound Effects (messersm)",
         "packSlug": "space-bfxr",
@@ -4707,7 +4707,7 @@
       "rmsDb": -9.102189,
       "truePeakDb": -1.7,
       "bytes": 9895,
-      "sha256": "e81f85f55c7bd321a751265af5f1cc82d1a0fce3e34a7708610c789c340aafab",
+      "sha256": "31a469d9eb146202dfae9257cc95b1a1efb740ba45b3ae5a05f529190ff36323",
       "source": {
         "pack": "Space Sound Effects (messersm)",
         "packSlug": "space-bfxr",
@@ -4791,7 +4791,7 @@
       "rmsDb": -22.663279,
       "truePeakDb": -1.8,
       "bytes": 11093,
-      "sha256": "b5479a947726147fbbcadbe090bd4e9035ea1ac2e3a4ba5c53f54c38a61c73ba",
+      "sha256": "d1bd3e24fca64eb0203cc2ede5ab81409ccc0794ac59d0f91ff82f7e84c0cdd8",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -4875,7 +4875,7 @@
       "rmsDb": -22.454049,
       "truePeakDb": -2.2,
       "bytes": 9795,
-      "sha256": "a37733258010ece5b62294b1ab7a936b0987d224f3db93432384f14f3b14d48d",
+      "sha256": "29d26f3c53ece9571762be7f52d3b38bcb074f843c4ffe723fe6ce7440eda599",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -4959,7 +4959,7 @@
       "rmsDb": -17.680671,
       "truePeakDb": -2.3,
       "bytes": 10283,
-      "sha256": "d0c920e7b25f1d676dd35643a9931fa71941b2f87d384b18f4b57cb0bb4c4229",
+      "sha256": "c4fb3ef4ed39602839e30ff1970d8c7c887e73b8db876bc8c56f2d6051a59bdc",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -5041,7 +5041,7 @@
       "rmsDb": -24.069167,
       "truePeakDb": -10.5,
       "bytes": 52588,
-      "sha256": "c262f68f0a81e85184c3612c16a9e3c1bfa01dff383cdf2f22cd70d12a69d2d1",
+      "sha256": "b549dc8e0b61032b958312ac8bf0c5eb8570bbbeb398d2fa1c1566535b6ae41f",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -5123,7 +5123,7 @@
       "rmsDb": -24.014919,
       "truePeakDb": -10.8,
       "bytes": 71054,
-      "sha256": "328a8911566743a90c56b5a526aa71844e543a7fda4986175921da69af1d2f04",
+      "sha256": "0ffab7b417a139a72d4e16f425564af21b2637e08abbb554a73a561774adc009",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -5205,7 +5205,7 @@
       "rmsDb": -24.022685,
       "truePeakDb": -12.7,
       "bytes": 75850,
-      "sha256": "0fe43c922c64516d9a1af2a9bf9a1009e684b2f2d7c316ff73db8801f2b42240",
+      "sha256": "7e2c63566ab516c2244bf85222c9abbdff70ac9ee4b77824f74f59d3a8a91f42",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -5288,7 +5288,7 @@
       "rmsDb": -24.006023,
       "truePeakDb": -17.3,
       "bytes": 30426,
-      "sha256": "b8b369ae5fdeb619f1af9fb5f14e6da7c0814763503f9da035469e8a5e3f0565",
+      "sha256": "9e4a3d4884cc79d43aadd1d2e7969bb7c671ff69ecd58012ffcd177ef26d568d",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -5371,7 +5371,7 @@
       "rmsDb": -24.007701,
       "truePeakDb": -17.1,
       "bytes": 29727,
-      "sha256": "a2abc4b5c9965d5a609ec6ba806570c1db8cbc73252f5e04ce5fe4b80053167a",
+      "sha256": "27fd9dc345e5ea2d588496d17cfb29132363731f6d56a3d8bfe31a2d203dfb37",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -5454,7 +5454,7 @@
       "rmsDb": -23.971806,
       "truePeakDb": -15.4,
       "bytes": 56771,
-      "sha256": "8e2df8677f05687abd5aac81f4d914a88cf8968a234af8d535a53c2e928b2c8b",
+      "sha256": "53c4f4e63491083cfbf7cff73bfed474c82631a1715feead349297a1c28b0909",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -5537,7 +5537,7 @@
       "rmsDb": -23.967533,
       "truePeakDb": -16.6,
       "bytes": 63558,
-      "sha256": "def0fda3ba8bc5c71ae506245d349cee42146a97fe6d605f6f2f4b4efe561e13",
+      "sha256": "759a73b55addd3340136ee31c8582606d285dd9dec584153acec4286dc6a11b0",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -5620,7 +5620,7 @@
       "rmsDb": -23.977656,
       "truePeakDb": -18.9,
       "bytes": 48063,
-      "sha256": "f0da7c0b3adbc1a5dfb1ffd831c3420edbb3512b2ac9fb73f95d1f4f2912201d",
+      "sha256": "df7e6d19f16fa2229c99d1d04d72f607fcad71394571d4eab2c61425b452973e",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -5703,7 +5703,7 @@
       "rmsDb": -24.082903,
       "truePeakDb": -17.2,
       "bytes": 50362,
-      "sha256": "f502bec987a6c0bbad0f8c989cd73dbc9787910bdc521b15cd37f1d9c79aaf40",
+      "sha256": "4a9d0651419cd23fe65e8cb877f4d47c9b21fea1557f6b3c141f94d99044abff",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -5785,7 +5785,7 @@
       "rmsDb": -23.977943,
       "truePeakDb": -14.7,
       "bytes": 32567,
-      "sha256": "9e1b3a93331385dec3efe028b5361124ee6e68fc0a640e4f0229836834cb5156",
+      "sha256": "f8813b6038dfe60656c68daea784a592acff55e1916ddec5622647fa0f64915b",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -5867,7 +5867,7 @@
       "rmsDb": -24.095103,
       "truePeakDb": -7.7,
       "bytes": 38865,
-      "sha256": "167a940fc926d48bfba540f2c88a5a380653b06741d6cc5bf04b57290928bbe0",
+      "sha256": "99b809cdc8212bc7f50838bcedbc74981fc9937b6fa3f37987b84e3a2dfeb687",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -5951,7 +5951,7 @@
       "rmsDb": -19.896658,
       "truePeakDb": -1.9,
       "bytes": 53401,
-      "sha256": "b74bf365874019173a252d5030d46cd93aa0d6f278662e86aeedc37adf112bb7",
+      "sha256": "a0ef2aa654a84a332d56d7e476c04776cb801490b3d6af43c1cbe755160418f2",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -6035,7 +6035,7 @@
       "rmsDb": -18.651642,
       "truePeakDb": -2.3,
       "bytes": 53591,
-      "sha256": "88800ca2e85ec9f431e4711755569377a98f565c0f8b83e21b71f9b8bcf49599",
+      "sha256": "c1329c84f3b0a9830cd0000c6560a23ef1de545482cfef95ddc355cafa30c28d",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -6119,7 +6119,7 @@
       "rmsDb": -19.979425,
       "truePeakDb": -1.6,
       "bytes": 53131,
-      "sha256": "19a0f3c42c8c5b1594ce0bbbc3c3a33c79261958fd7584bffcbb6462c6aabe14",
+      "sha256": "1b5d1b6a081dc16360499e92ac28069d22faa0b8a1ddb7013265532a0c251023",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -6200,7 +6200,7 @@
       "rmsDb": -24.234492,
       "truePeakDb": -10.8,
       "bytes": 15370,
-      "sha256": "2f4b80531126d4aa3b527f56530513e3592ea232fccaae8a0fd5ee4a162411cc",
+      "sha256": "366aab8efd1d2c6a6505eed248a6c5832983e466b9861b5b54ab61bbff668b27",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -6281,7 +6281,7 @@
       "rmsDb": -24.057489,
       "truePeakDb": -13.9,
       "bytes": 9236,
-      "sha256": "9347b0d933f4cbbc27d721939af1d7440f3ae28f9caed381a42664912ee54fd6",
+      "sha256": "5d6764fcec02bf4baf5a85f76696174a23eedd6e6d1d1900f8fb79ff81a1b6ad",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -6362,7 +6362,7 @@
       "rmsDb": -24.145415,
       "truePeakDb": -11.8,
       "bytes": 10964,
-      "sha256": "c4ffbe1b5704f3f1cfb8cca73d09909fd34bff94431cd4036e3f22c3f894086e",
+      "sha256": "c0cab4fc429e95ff366ca332958b164499b6fc52ea4311a508cff2c207226d11",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -6443,7 +6443,7 @@
       "rmsDb": -24.202208,
       "truePeakDb": -12,
       "bytes": 9438,
-      "sha256": "e8479f90e53ad563f737b0769374f96ad907699172c9ac6533f9b1f6dcd7eb62",
+      "sha256": "1bab0d65a2149fedaee17beebd3d9c4730a411146f039ee60823e2e6de089c16",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -6524,7 +6524,7 @@
       "rmsDb": -24.247992,
       "truePeakDb": -11.1,
       "bytes": 14669,
-      "sha256": "666cf15a28e5d1b036ec1eb1fbea04e3cdabae6ba35f6e2177c07714545c0bcf",
+      "sha256": "e29389d475bdc655f96db388902602b2b06e515f7bf5a36b7f88360ad489b879",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -6605,7 +6605,7 @@
       "rmsDb": -24.032527,
       "truePeakDb": -8.6,
       "bytes": 33645,
-      "sha256": "b3778e1720c8aec8d027e35e3252a2150af35e3fe30ce3ca94a573374a531d84",
+      "sha256": "0c1dbbe10b0416b7e952618a4c0c8a97585170936f1a94d0bdc6899d442256a9",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -6687,7 +6687,7 @@
       "rmsDb": -24.054913,
       "truePeakDb": -10.8,
       "bytes": 31008,
-      "sha256": "9fb2be4968020a720c1a2f5fd9e81f4d51ad7140fd633430c6eca011a739117e",
+      "sha256": "ec3a5d09bfdb581823133ae406ec108a70079181b72261d3a4c29114084eff8b",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -6769,7 +6769,7 @@
       "rmsDb": -24.109572,
       "truePeakDb": -10.3,
       "bytes": 21275,
-      "sha256": "185b5bbcec378e0d70c57def23188e448c634b4f36653c602de8941682f1e9cd",
+      "sha256": "939d14c4b9ee2a5f39d10d3bbe53436549a2fec412ad226a1c1642f1baa98230",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -6855,7 +6855,7 @@
       "rmsDb": -24.05423,
       "truePeakDb": -10.9,
       "bytes": 13723,
-      "sha256": "1ad843e33f4e0e7085d298405d1cec97772ddca6a77f4296bb3cfde2deea33f5",
+      "sha256": "8c77c7a69c2fbebcbb6605cfd1d856f245b35fe038a62b846e405d90e6668b99",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -6937,7 +6937,7 @@
       "rmsDb": -24.08785,
       "truePeakDb": -6,
       "bytes": 24620,
-      "sha256": "42414d25cc5ad63b83e3781362947bc055f53428954cedf99e6683c7f126854f",
+      "sha256": "34ef5d6fb4758b1200884139a2d25874f0c20630d8fd05db83e56b31516f78ec",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -7020,7 +7020,7 @@
       "rmsDb": -23.99044,
       "truePeakDb": -15.5,
       "bytes": 43194,
-      "sha256": "917fda346e1fcb8a2b3661bc208abff466796929a3cc09e01d289c322a1081ad",
+      "sha256": "b0e34f8e3c3f74419470f600a4cdc9f14e83cc3f0c48e4354cabf6a134acb93a",
       "source": {
         "pack": "Generator (loop) (YCbCr)",
         "packSlug": "generator-loop",
@@ -7100,7 +7100,7 @@
       "rmsDb": -24.079335,
       "truePeakDb": -12,
       "bytes": 31239,
-      "sha256": "0f39cda6005f7bcef05ea1e4b197db995201df765a7e1898e76c05e6adda8076",
+      "sha256": "2d08067b2825a0ec455afeb38e117e2a7c14a04493dac9c5d59ba7a83210ed00",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -7180,7 +7180,7 @@
       "rmsDb": -24.076853,
       "truePeakDb": -9.6,
       "bytes": 31197,
-      "sha256": "d15941ad7ce9bd1bb6d9e6ac7bafedf0b23c7bc47fd7422dfc123a3613a62815",
+      "sha256": "f92023d500036dedc82dfa74085d1db15863bce4d1c44424690a8090f9b0dbf7",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -7260,7 +7260,7 @@
       "rmsDb": -24.232518,
       "truePeakDb": -10.7,
       "bytes": 49557,
-      "sha256": "8fa4d6a73e86d2b7358474f73fbde99bc02ef016ce79d3d7b1af325c5e653f2f",
+      "sha256": "98ea2dfa95693357d2574d88d452095aa4f0bce9705833aa59fbda8c4d8e328c",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -7343,7 +7343,7 @@
       "rmsDb": -24.212566,
       "truePeakDb": -7.9,
       "bytes": 68342,
-      "sha256": "4c28e75565b074737760210772f0d48b9c303dc6c60a7e287de9bac6a0aad035",
+      "sha256": "6748a2ff0789558d3cb6d889aa486372f801d03e1aa037137881379acb0ed48f",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -7427,7 +7427,7 @@
       "rmsDb": -24.069584,
       "truePeakDb": -10.1,
       "bytes": 23072,
-      "sha256": "f3f3f4327e4cc976acffbd875a207e3a32b4caa0848c082ac89726362afe16fb",
+      "sha256": "e9e400bc56e3eeed5e62d015f59bb7c48dc3350e59b1708252bce7efacd5b0f0",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -7511,7 +7511,7 @@
       "rmsDb": -23.995082,
       "truePeakDb": -11.9,
       "bytes": 8166,
-      "sha256": "ef41f9713bd7306c0b3f142e45e5572dd9091faa32d29e7ca88b716fae4dd9d5",
+      "sha256": "7b29ba18a4915dd41b3715d72b37d655636b0cfe1e01d9839ef9f6f2e72bad20",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -7595,7 +7595,7 @@
       "rmsDb": -24.305145,
       "truePeakDb": -8.6,
       "bytes": 16888,
-      "sha256": "3712cd7a62835063443ddaac75b6f26f747983c67d9ab56a1d0721ba451e2112",
+      "sha256": "dd8f4926c790bd1c73d48d66a7b8befa1e08a1a35c65715f70b19aba9796ba06",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -7679,7 +7679,7 @@
       "rmsDb": -24.316458,
       "truePeakDb": -14.8,
       "bytes": 57121,
-      "sha256": "7469be4009525c85352e7e540a315c75ff9bac9c7714597d2310bdb696a62e03",
+      "sha256": "2924662aa0dbb1089ec3f790d01059166bfb541f3696c70c0eca83e4ae7b381b",
       "source": {
         "pack": "Sirens and Alarm Noise (aquinn)",
         "packSlug": "sirens-aquinn",
@@ -7763,7 +7763,7 @@
       "rmsDb": -24.127716,
       "truePeakDb": -14.2,
       "bytes": 58046,
-      "sha256": "3d8be96b2e6ffe18d8827b1b12bcef58e926bcf425de0620ee6169fab2f36f7c",
+      "sha256": "3007a866c8c6d139418619e1d14aaed0dd9dc6f4bedfbe4bc080b00895f1a9a2",
       "source": {
         "pack": "Sirens and Alarm Noise (aquinn)",
         "packSlug": "sirens-aquinn",
@@ -7847,7 +7847,7 @@
       "rmsDb": -24.013085,
       "truePeakDb": -13.5,
       "bytes": 64600,
-      "sha256": "39e01a2cd5d44ae063de09bf6e9b0d35a1120b076f5e1682a09cf882ea09f429",
+      "sha256": "87c5fa5b75d622a86c28b86efd81434480f0e8da407113b6b1af14641bc2cf83",
       "source": {
         "pack": "Sirens and Alarm Noise (aquinn)",
         "packSlug": "sirens-aquinn",
@@ -7930,7 +7930,7 @@
       "rmsDb": -11.474645,
       "truePeakDb": -1.9,
       "bytes": 8740,
-      "sha256": "d8b29b065aa6b81ffbb5650a38cdf7542a73a96668678916d54333e1dc20028c",
+      "sha256": "6a1d60b3b1adda2403b60922ed55ca7592a8e322d2ad87223b62ac9cd03b9971",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -8013,7 +8013,7 @@
       "rmsDb": -13.943868,
       "truePeakDb": -1.9,
       "bytes": 7465,
-      "sha256": "2d66ba3edade02b96572dbbe152b55cfc58710f5d42f76ac7388d0b54df3b7c2",
+      "sha256": "2d5ad2bd334a53d27378af8e45d0c1f4d3e3d6a803c94a167bbe76d86e59f262",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -8096,7 +8096,7 @@
       "rmsDb": -10.825415,
       "truePeakDb": -2,
       "bytes": 7676,
-      "sha256": "1f52454cb878f821d8619a3269f686af65a2803bc7183daec2e6e54e5b870830",
+      "sha256": "fea624826ae6dfb04a899a3277ddda0a18d18cd9f838203f7884daf1a6474e9e",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -8180,7 +8180,7 @@
       "rmsDb": -9.219623,
       "truePeakDb": -1.8,
       "bytes": 5674,
-      "sha256": "0fb18dd6d4744adeacb2a2ed3b2f532f46617b7b142c92e1f4a56dfb0020e7d9",
+      "sha256": "154b075e1a564355557b1a4bb4a8d2cf5d18ad2e01f8e84ad0426f3f16d4b5e3",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -8262,7 +8262,7 @@
       "rmsDb": -23.985317,
       "truePeakDb": -17.6,
       "bytes": 46721,
-      "sha256": "6c7111cb957ecc16e67d3f7695d46b04e68fad5360233839246a3852e9c59b6e",
+      "sha256": "3d4c706261821725fb6b85d2c95bb208b30863cee5df7cbc7176d2314be7fbcf",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -8344,7 +8344,7 @@
       "rmsDb": -23.994039,
       "truePeakDb": -16.2,
       "bytes": 49124,
-      "sha256": "883faa90a881e79a67687dff51db8c3a015dbce4f816ce1c2ec7f0a42f28e334",
+      "sha256": "d540c2d5155b4e799b238d304d0c581015c20d479aa567fa46cbe26c7a95dd94",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -8426,7 +8426,7 @@
       "rmsDb": -23.983132,
       "truePeakDb": -13.8,
       "bytes": 55183,
-      "sha256": "0c4c3092a8e9d96ac887b2e3ea82e53b7106b6b0636168078dcf4763c82469f0",
+      "sha256": "7667a7b6594fd91811c4e303de5cae02ab0424853a9ae466ad8e02fee5236482",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -8509,7 +8509,7 @@
       "rmsDb": -14.280151,
       "truePeakDb": -1.8,
       "bytes": 4462,
-      "sha256": "ec3e7feaae03c003859b0d6b9dc9844556bc22f86f591f3072d2ffa50b601d57",
+      "sha256": "d8f9ef51d525f7a595e85420724b767200c884b1a6e136f2592c436e51bca423",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -8592,7 +8592,7 @@
       "rmsDb": -18.150646,
       "truePeakDb": -2.1,
       "bytes": 5222,
-      "sha256": "23ed694ffee54edeeb63058fe29ba10e0a6d696d836c3be2da0c10d31a1ea4cf",
+      "sha256": "0dce35a5d7db6c3e7a86a28ae0c14d8c64eb35b75072d3ff0f90d9f2673d3706",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -8675,7 +8675,7 @@
       "rmsDb": -15.877865,
       "truePeakDb": -1.5,
       "bytes": 6619,
-      "sha256": "c4051e5d2221084a704fca583f62424f780b7e6b0837ff661929bce91a7a5d06",
+      "sha256": "21e836952bc79aeb0002b858271bc8cebca269079ab9bb3a62bac9725462acf9",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -8758,7 +8758,7 @@
       "rmsDb": -19.433087,
       "truePeakDb": -1.9,
       "bytes": 5136,
-      "sha256": "b0584ef94a23722e6ff5462b2f6593616d2941a22995102899e3e6d530151786",
+      "sha256": "877df94f75dcb7d9b17c33bab48a798e13ebc27b06adb12d884ef19d19d8a9cd",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -8841,7 +8841,7 @@
       "rmsDb": -15.440135,
       "truePeakDb": -1.8,
       "bytes": 5329,
-      "sha256": "bf45ebe08e24030f1f9d873ddb7b41a663ce7d944972e850a9b79943a19908e7",
+      "sha256": "c8c2d2e91eaa6653daeb39ad47d94b83242ae6cb90a131609930f06df3a47286",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -8923,7 +8923,7 @@
       "rmsDb": -16.359006,
       "truePeakDb": -2.6,
       "bytes": 5314,
-      "sha256": "8c41b0b3fb3145d076149d08273187d619f5148e9749bc920baa293f46c9a656",
+      "sha256": "5e6c69651adc3ce2895579051295b853dcf95b351e80df1a1b0acdcb4630fd98",
       "source": {
         "pack": "50 CC0 retro / synth SFX (rubberduck)",
         "packSlug": "rduck-50-retro",
@@ -9005,7 +9005,7 @@
       "rmsDb": -10.888125,
       "truePeakDb": -1.9,
       "bytes": 4887,
-      "sha256": "13b3549a93f77ff807bf9d3ee4006859fdf5bedd74b782db2762d29b520b0433",
+      "sha256": "70f780e91957d80cc03374bb6972c7af38b9525156057c3756c2569ce97de038",
       "source": {
         "pack": "50 CC0 retro / synth SFX (rubberduck)",
         "packSlug": "rduck-50-retro",
@@ -9087,7 +9087,7 @@
       "rmsDb": -10.42466,
       "truePeakDb": -2.2,
       "bytes": 5097,
-      "sha256": "96433a65e85c723ae52ca488da39ffce1608c0972629537b820cd83ef8729c9e",
+      "sha256": "d8f248a60669f1aad48d80216daf9333bd97394f40ed26f24c8a5a81cf5e1e54",
       "source": {
         "pack": "50 CC0 retro / synth SFX (rubberduck)",
         "packSlug": "rduck-50-retro",
@@ -9170,7 +9170,7 @@
       "rmsDb": -10.38297,
       "truePeakDb": -1.7,
       "bytes": 5389,
-      "sha256": "35d7dadd8c884ebb7f7f569e624bf724eb35821497ced89524b11396e7813ddf",
+      "sha256": "924bf775325716729fab7f3766b0f827e4d1682a6d49c446e7d0510cb083396b",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -9253,7 +9253,7 @@
       "rmsDb": -11.721901,
       "truePeakDb": -2,
       "bytes": 5480,
-      "sha256": "fe3cd5200c17d0c39ab9603f1452e9e0e84401714dc6b92c4dc64f2c82427873",
+      "sha256": "835d98d64d8aab2dd0f478b83b10ff23c47f16fc4366766cd45fe687e91fd749",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -9335,7 +9335,7 @@
       "rmsDb": -9.979224,
       "truePeakDb": -1,
       "bytes": 13036,
-      "sha256": "8946eb655c27fd6af11719a82258199ec957506311c9217007c8fa6135c1b501",
+      "sha256": "2f95ace2855d533559e95ca45b823e1aed576ef2f891705270520c3c8634a61b",
       "source": {
         "pack": "Space Sound Effects (messersm)",
         "packSlug": "space-bfxr",
@@ -9408,17 +9408,17 @@
       "tech": "modern",
       "moment": "",
       "loop": true,
-      "fadeMs": 250,
+      "fadeMs": 0,
       "playback": "global",
       "cooldownMs": 0,
       "gainDb": 0,
-      "duration": 8,
-      "lufs": -32.7,
-      "peakDb": -2.200329,
-      "rmsDb": -44.824291,
-      "truePeakDb": -2.1,
-      "bytes": 58860,
-      "sha256": "9df123c5d41c14188b47ceb61a5d85095eea34884b23c44019a353a9ccdd366f",
+      "duration": 2.5,
+      "lufs": -33.1,
+      "peakDb": -2.931806,
+      "rmsDb": -43.211206,
+      "truePeakDb": -2.9,
+      "bytes": 21191,
+      "sha256": "cbad67552bbec94233575ca445bde3ae4a5653f8b4233660ccee24db293e707c",
       "source": {
         "pack": "Freesound: Geiger counter clicks (BG, NO RADIATION)",
         "packSlug": "freesound-geiger-bg",
@@ -9491,17 +9491,17 @@
       "tech": "modern",
       "moment": "",
       "loop": true,
-      "fadeMs": 250,
+      "fadeMs": 0,
       "playback": "global",
       "cooldownMs": 0,
       "gainDb": 0,
-      "duration": 8,
-      "lufs": -32.4,
-      "peakDb": -1.558039,
-      "rmsDb": -40.790539,
-      "truePeakDb": -1.5,
-      "bytes": 59367,
-      "sha256": "4b6b6df68d2ed20aff9537d35fd3e8182dbb822a247c1177bdb477dacf84c0c0",
+      "duration": 1.401,
+      "lufs": -33.6,
+      "peakDb": -2.249526,
+      "rmsDb": -37.935254,
+      "truePeakDb": -2.2,
+      "bytes": 13657,
+      "sha256": "ab5dbf2eec0e9f65ff35ae75047b331d1fbd1340769eb490e60f6d1a8e15d0e3",
       "source": {
         "pack": "Freesound: Geiger counter clicks (LOW)",
         "packSlug": "freesound-geiger-low",
@@ -9574,17 +9574,17 @@
       "tech": "modern",
       "moment": "",
       "loop": true,
-      "fadeMs": 250,
+      "fadeMs": 0,
       "playback": "global",
       "cooldownMs": 0,
       "gainDb": 0,
-      "duration": 8,
-      "lufs": -30,
-      "peakDb": -1.955719,
-      "rmsDb": -33.496672,
-      "truePeakDb": -1.9,
-      "bytes": 66174,
-      "sha256": "406a7211732019bbbdd8039cbbd82c177779daf6adc62a028dd15fbf49df18ec",
+      "duration": 1.498,
+      "lufs": -30.6,
+      "peakDb": -1.960727,
+      "rmsDb": -32.672827,
+      "truePeakDb": -1.8,
+      "bytes": 15335,
+      "sha256": "2635091d3124895151908a2feecd101220376646e257930f1b8246822d7861d6",
       "source": {
         "pack": "Freesound: Geiger counter clicks (MED)",
         "packSlug": "freesound-geiger-med",
@@ -9657,17 +9657,17 @@
       "tech": "modern",
       "moment": "",
       "loop": true,
-      "fadeMs": 250,
+      "fadeMs": 0,
       "playback": "global",
       "cooldownMs": 0,
       "gainDb": 0,
-      "duration": 8,
-      "lufs": -22,
-      "peakDb": -3.137505,
-      "rmsDb": -24.441217,
+      "duration": 2,
+      "lufs": -21.9,
+      "peakDb": -3.065503,
+      "rmsDb": -24.292508,
       "truePeakDb": -3,
-      "bytes": 83798,
-      "sha256": "f9464047a8bfb2bbd684f874662b2a5c69ae0982b9562f8ee9dcf4aed9325b33",
+      "bytes": 23694,
+      "sha256": "59fbb4d97d890dc3f50474d57f8fb74c9965d5e7c2ae3859c205b9947eae66f1",
       "source": {
         "pack": "Freesound: Geiger counter clicks (EXTREME)",
         "packSlug": "freesound-geiger-extreme",
@@ -9742,17 +9742,17 @@
       "tech": "modern",
       "moment": "",
       "loop": true,
-      "fadeMs": 250,
+      "fadeMs": 0,
       "playback": "global",
       "cooldownMs": 0,
       "gainDb": 0,
-      "duration": 8,
-      "lufs": -26.4,
-      "peakDb": -1.980169,
-      "rmsDb": -28.754175,
-      "truePeakDb": -1.8,
-      "bytes": 90091,
-      "sha256": "23cc0b6a4275738e54fc9e8cabad93d0a668b6fdb3afb6a87846390f7cffbd05",
+      "duration": 1.508,
+      "lufs": -30.8,
+      "peakDb": -2.315835,
+      "rmsDb": -32.733398,
+      "truePeakDb": -2,
+      "bytes": 15816,
+      "sha256": "ef90424eb9282fb5723e38315fea505e6d780a23d1a20272563e4f90686de63e",
       "source": {
         "pack": "Freesound: Geiger Counter Hotspot (Slow)",
         "packSlug": "freesound-geiger-hotspot",
@@ -9834,7 +9834,7 @@
       "rmsDb": -24.008991,
       "truePeakDb": -9.1,
       "bytes": 51437,
-      "sha256": "caac14d4e7c2b6852dda6fe85b4d30aec65a8ac75f4d3f1f54555ecc38d6fb49",
+      "sha256": "bcbe0942c281667855b5e546bcc64bb54dbe3f7e13229b8e48d63b3c770a2129",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -9916,7 +9916,7 @@
       "rmsDb": -24.249408,
       "truePeakDb": -10.7,
       "bytes": 32044,
-      "sha256": "06f252282f9465be705c08ca6ce9e7cb062a33f1b3b2e90352c0ecf2c810b5eb",
+      "sha256": "685950eebda96aea0bfc7022e67a1d9facd86bf03c085f23f41a6ebdda67d9f5",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -9998,7 +9998,7 @@
       "rmsDb": -24.376341,
       "truePeakDb": -13.1,
       "bytes": 74074,
-      "sha256": "d4e2e1f07fcf353ff7cc7ef05ecaf851fc0a21adbf600ee2549885cbf2a5f47f",
+      "sha256": "f4c1d6fa733948b1c9599ae6aeb950c83a57eaa23d5e5fa7d3899375878da4f7",
       "source": {
         "pack": "Droning Sound Effects (bretbernhoft)",
         "packSlug": "droning-ambience",
@@ -10080,7 +10080,7 @@
       "rmsDb": -24.256764,
       "truePeakDb": -11.9,
       "bytes": 71888,
-      "sha256": "36184171072a42e84ef0cb9c17ed7862f18b874333b3550c9490434875e2f65f",
+      "sha256": "719cee71266ef18fad71e1d909ec9706986caa51b2cbdcd767ff300144fee453",
       "source": {
         "pack": "Droning Sound Effects (bretbernhoft)",
         "packSlug": "droning-ambience",
@@ -10162,7 +10162,7 @@
       "rmsDb": -24.203857,
       "truePeakDb": -12.6,
       "bytes": 78730,
-      "sha256": "1658fa0548542bab4d131c6cd9b34065fe41bebc1726d5cc3a241e26344f281d",
+      "sha256": "27b6b60cd92c09c419bb6aa2c2cdc900bf0be8262845005c20cbdda6c666788a",
       "source": {
         "pack": "Droning Sound Effects (bretbernhoft)",
         "packSlug": "droning-ambience",
@@ -10244,7 +10244,7 @@
       "rmsDb": -19.266737,
       "truePeakDb": -1.4,
       "bytes": 17381,
-      "sha256": "5b37976250040d573e8ca3787e1aff2068298dd9f411f64a17e7c5eba27776b9",
+      "sha256": "2479cb3fae1eaebb3987e907d8e1c6da63781d6b14364379b84dfc3161ad961a",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -10326,7 +10326,7 @@
       "rmsDb": -22.175039,
       "truePeakDb": -1.8,
       "bytes": 18081,
-      "sha256": "228a5c8b3928c855b9bae96b7e63287a6c656c0908dff6b68d145f9d377c01da",
+      "sha256": "e2d9f9aa8fd98505bfc52f0df10ada4fd484b66bf497eace0603b14933aa8915",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -10408,7 +10408,7 @@
       "rmsDb": -22.222306,
       "truePeakDb": -2,
       "bytes": 20475,
-      "sha256": "7b8035216757b4500e9ce612782343ce984bd586b241239db31dcb34e1f29977",
+      "sha256": "788fb2c43dc0e31aaef04fc6db82b9a5e1992270817e3926709bf37cbea59cc1",
       "source": {
         "pack": "Kenney Digital SFX Set",
         "packSlug": "kenney-digital-sfx",
@@ -10494,7 +10494,7 @@
       "rmsDb": -18.567276,
       "truePeakDb": -0.9,
       "bytes": 30516,
-      "sha256": "76c4dc640470a64da732f71565ff4304e567a57ac380df1dddd465fc355c0f1b",
+      "sha256": "d8266ecbe6c5bced3816f7d82211c672a85315cba00221632d307c83e8adfd30",
       "source": {
         "pack": "Space Sound Effects (messersm)",
         "packSlug": "space-bfxr",
@@ -10575,7 +10575,7 @@
       "rmsDb": -29.472358,
       "truePeakDb": -2,
       "bytes": 18128,
-      "sha256": "47f2795794a3998f3d8e7c7349b02d39308d1f081e41b32d4af2cbbd356be990",
+      "sha256": "af72c242ca96ee52167f1739e096bf301d3d25b831756ca98feda90911ff38a0",
       "source": {
         "pack": "30 CC0 SFX loops (rubberduck)",
         "packSlug": "rduck-30-loops",
@@ -10661,7 +10661,7 @@
       "rmsDb": -10.545891,
       "truePeakDb": -1.8,
       "bytes": 4985,
-      "sha256": "9ff8c4c9794011f6d6af846147b1c9ff5da7ab2a89b4ab2aa21093493b2b2be8",
+      "sha256": "25cbe4e4b61ace4faff13216a45d4df1bd5b5347c8a100e4bfada0fbe075752f",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -10747,7 +10747,7 @@
       "rmsDb": -16.695117,
       "truePeakDb": -2.1,
       "bytes": 8100,
-      "sha256": "dfbb36b0e945365846715b48ed044489ec70e1d1e5b43345c5432b5b53b9ed88",
+      "sha256": "7ef264f7b58eb7a02223c744de5e18f4afcdf589635a3283bf810cc033476db2",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -10833,7 +10833,7 @@
       "rmsDb": -18.669807,
       "truePeakDb": -1.9,
       "bytes": 7118,
-      "sha256": "697f22bdaa27cb98e24e084d2528239cab01ab456c38d109ed9841ddd6c36fbb",
+      "sha256": "883865620271c18c50662ee13ee2f4440013b1edcc960ea473d39929ffbedca0",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -10916,7 +10916,7 @@
       "rmsDb": -13.602292,
       "truePeakDb": -1.9,
       "bytes": 7726,
-      "sha256": "966c0d3bd7a1b479fd9a688f418885926264675d65b1cc68c4c0113a4979dd7b",
+      "sha256": "84e7f42b99b1bce435b7ba5d572bd236d9e952120bdae6c48857c6e42e172528",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -11003,7 +11003,7 @@
       "rmsDb": -21.860849,
       "truePeakDb": -2.2,
       "bytes": 10441,
-      "sha256": "8272cf70ffe7d0aec014b8b97fb6389a22bb3a27b2c1b8ba6de8caac4de1f3fd",
+      "sha256": "c03a810341832edca26b33137e9689942cec4219e1f4c99e6b5dbaf0050260ef",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -11090,7 +11090,7 @@
       "rmsDb": -21.822942,
       "truePeakDb": -2.2,
       "bytes": 7652,
-      "sha256": "2758df409d654e9f1719d3a70fde3650b8d6ca99ddbbf7d4bb3edf288b5a0ca5",
+      "sha256": "2e4cd95f4ed10c244141c64516c01a01a112a2cef7a104e6fd3eb1c0cd7223ca",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -11177,7 +11177,7 @@
       "rmsDb": -16.531377,
       "truePeakDb": -2,
       "bytes": 6236,
-      "sha256": "6674c3a2ac0d7082678b365e51b9fe9923bd0993c0edc3a003d635d5d9c61a48",
+      "sha256": "23c231c14f77653bb009935ea83c160c614fe3fcf50442f27260a40d490b0a71",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -11263,7 +11263,7 @@
       "rmsDb": -19.923169,
       "truePeakDb": -1.9,
       "bytes": 6711,
-      "sha256": "cf4141893e54b15c6cf8c9503d08477df7ccec642a13ed98dc99dd3eb1196aa0",
+      "sha256": "4af6c576ddcfe9b37486ba638df40e3f5ea3356cdc1a4bcf4300057f8897dd75",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -11349,7 +11349,7 @@
       "rmsDb": -14.953289,
       "truePeakDb": -1.8,
       "bytes": 6852,
-      "sha256": "864f4a88c7296d805f63d8b28919c63b94514ad0830771766f001a4c8e946db9",
+      "sha256": "1560d86363adf282887100a01860d8812a56ae397882ad58de77bb9fece4143c",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -11433,7 +11433,7 @@
       "rmsDb": -24.700473,
       "truePeakDb": -1.7,
       "bytes": 5115,
-      "sha256": "4cbc02332c8a496feb01a3dcf7bbcc53a83d94a3857f403560cc5a141dca3be2",
+      "sha256": "53e32aacc386b2a01eaab5da6c3026d92f2037f16df675e06222a35cffd07474",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -11517,7 +11517,7 @@
       "rmsDb": -26.466997,
       "truePeakDb": -2.3,
       "bytes": 7287,
-      "sha256": "f68c31306af6806f1e1c50426624997f25cf52a06c8ba0498007fb67f9263822",
+      "sha256": "0a0fc07be71a2ba241158e8d43658b1b22428e364941a0647ea57318968484a9",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -11600,7 +11600,7 @@
       "rmsDb": -25.871488,
       "truePeakDb": -2.2,
       "bytes": 8573,
-      "sha256": "628ea80ad0381c52e2bb1319c7a45fd1b2ff2b40a3585e3f9a1079eeefb74d44",
+      "sha256": "a81d40997b8c9c62b110e2e85c5b0a889ef0839ef1781c0cf6ed2d58ff42143f",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -11683,7 +11683,7 @@
       "rmsDb": -21.807151,
       "truePeakDb": -2.8,
       "bytes": 8578,
-      "sha256": "9e2f9f07d22874dbaf2a157bccfe007c4eb70c0f241585c2b6ca867a66cd7361",
+      "sha256": "12e60e576e31eee02c738819e7ba65c2c6a891be9dec9717832a9d811ca1c4e7",
       "source": {
         "pack": "80 CC0 creature SFX (rubberduck)",
         "packSlug": "rduck-80-creature",
@@ -11766,7 +11766,7 @@
       "rmsDb": -12.546274,
       "truePeakDb": -2,
       "bytes": 34458,
-      "sha256": "92d6d5d0c6c79a208c37e86fdba4646fff302d8c95753a7830f838e2a79306c0",
+      "sha256": "088acb06cf4b20b01305eb5896b093f7d99159413a2660dd26363776c44de84d",
       "source": {
         "pack": "Animal or beast sounds (pauliuw)",
         "packSlug": "beast-animals",
@@ -11849,7 +11849,7 @@
       "rmsDb": -13.734284,
       "truePeakDb": -2,
       "bytes": 30229,
-      "sha256": "720538861d2fdeafcc5422447837e597ff1f4052809c783d271cb01437c81819",
+      "sha256": "2f8c0fc4e9d5ca8aa625af94270403029a63242fb677c7605c413714e7d93ad4",
       "source": {
         "pack": "Animal or beast sounds (pauliuw)",
         "packSlug": "beast-animals",
@@ -11932,7 +11932,7 @@
       "rmsDb": -14.290014,
       "truePeakDb": -2.4,
       "bytes": 8944,
-      "sha256": "033d36e7169c19fb49747c1526660d1c7748b4a557d50266a44f7f172e18cb78",
+      "sha256": "4d8cd43dcada87ddc8c08284b0d709e7881bbe63a79d837a754226113ce6c8d6",
       "source": {
         "pack": "Animal or beast sounds (pauliuw)",
         "packSlug": "beast-animals",
@@ -12015,7 +12015,7 @@
       "rmsDb": -14.336899,
       "truePeakDb": -2.2,
       "bytes": 9540,
-      "sha256": "172c59224e68184f2eee3352fd56c385cf0d20b87d42d3a8717c9abbb1e0b272",
+      "sha256": "7928e7e49787a71ed31c750bb527ca21cef4ee9073b69e973c249d5fc297dbbd",
       "source": {
         "pack": "Animal or beast sounds (pauliuw)",
         "packSlug": "beast-animals",
@@ -12099,7 +12099,7 @@
       "rmsDb": -12.52267,
       "truePeakDb": -2.1,
       "bytes": 15269,
-      "sha256": "753a3e3da918594086daa2d1650378589ca7c0cdd2b6d4fec6435c5d47ec5941",
+      "sha256": "db11eb85bf4c49f3b59951a5e523585fabcbc4520a5d104d6ae7c45b87ce3398",
       "source": {
         "pack": "Forest bird sounds (pauliuw)",
         "packSlug": "forest-birds",
@@ -12183,7 +12183,7 @@
       "rmsDb": -20.3289,
       "truePeakDb": -1.3,
       "bytes": 30652,
-      "sha256": "85747ec157da4bb1e13a23723bd5e48a8c23a19251deb06a62481a1b72e9de92",
+      "sha256": "792be6f243d7e30e0ed3ffe895ad56c8ad468cfe8ad46691332a04a1f66f44aa",
       "source": {
         "pack": "Forest bird sounds (pauliuw)",
         "packSlug": "forest-birds",
@@ -12267,7 +12267,7 @@
       "rmsDb": -20.328855,
       "truePeakDb": -2,
       "bytes": 15425,
-      "sha256": "81cea567ecc0cb327aa1798f437eb40d0d187abca3cb243dd4719460247eab17",
+      "sha256": "85ac447e65e4341507574feb01487958dbbf2d56e17046f16d37d0d644163444",
       "source": {
         "pack": "Forest bird sounds (pauliuw)",
         "packSlug": "forest-birds",
@@ -12353,7 +12353,7 @@
       "rmsDb": -15.517976,
       "truePeakDb": -1.6,
       "bytes": 5176,
-      "sha256": "23b7a60c2e5a75dbc944a82f776624b6feff6d7f13bcfba49e860ba705934c02",
+      "sha256": "c60a157665c102f442344bd146e78978585cbb468bc82c1781a3bea1c6bc77f1",
       "source": {
         "pack": "Baby Animals - Sounds Pack (Technopeasant)",
         "packSlug": "baby-animals",
@@ -12439,7 +12439,7 @@
       "rmsDb": -15.761695,
       "truePeakDb": -2.4,
       "bytes": 13287,
-      "sha256": "b04192713c4fb71a315d566c10d00ac9166f1d93e2346ab6b27151057cd7b94c",
+      "sha256": "5f6eb466a0364e0b45305ee4679a1f1f16de0cd0cefa3c2502272b258d6d38e5",
       "source": {
         "pack": "Baby Animals - Sounds Pack (Technopeasant)",
         "packSlug": "baby-animals",
@@ -12525,7 +12525,7 @@
       "rmsDb": -17.521191,
       "truePeakDb": -1.9,
       "bytes": 16169,
-      "sha256": "e1c5996f43f20ab60af1902850a6548273babd58761c05a110999f7691ce3bfe",
+      "sha256": "56d6fe169b41009cf79501a9f25eff54ac6151a1f19c58481f0616a8d0134c09",
       "source": {
         "pack": "Baby Animals - Sounds Pack (Technopeasant)",
         "packSlug": "baby-animals",
@@ -12611,7 +12611,7 @@
       "rmsDb": -17.613697,
       "truePeakDb": -2.3,
       "bytes": 18449,
-      "sha256": "472a5dbf847f880a698716fbb06b26567304abd53fa0461abf7c288c0584c237",
+      "sha256": "b2fda8db1c59ce0ae398e52d54eb0d77f87b17f73c437cf9251446f4f37be478",
       "source": {
         "pack": "Baby Animals - Sounds Pack (Technopeasant)",
         "packSlug": "baby-animals",
@@ -12695,7 +12695,7 @@
       "rmsDb": -16.995909,
       "truePeakDb": -2.4,
       "bytes": 9057,
-      "sha256": "60dc9e0550c7b85b59116113b177c18fbbdafffd6218b7ad7e369ddd9c4b9bff",
+      "sha256": "50b7986e660b4e3845ba6d9df7a6474a3d003ee35cf9c13893dcc390878c27c5",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -12779,7 +12779,7 @@
       "rmsDb": -15.403845,
       "truePeakDb": -1.4,
       "bytes": 9330,
-      "sha256": "e6a44e694bcbb98991c429d7bb788766382d024db0baa63abe95c61dd617c1a5",
+      "sha256": "32376b199afe1d518a59e188c92cb6504d0aa839cbe27952ab026c0d8a3eca6f",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -12863,7 +12863,7 @@
       "rmsDb": -15.638084,
       "truePeakDb": -1.3,
       "bytes": 9092,
-      "sha256": "ab4c9b9edcf26396e347e82f27a290f271ac3f5e9545c40690964d37d73b4f9b",
+      "sha256": "fe14338427b4c78831f13b578ffebc02174c4dcc77037dc3e95248d62f7f6b55",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -12947,7 +12947,7 @@
       "rmsDb": -16.976427,
       "truePeakDb": -1.7,
       "bytes": 9082,
-      "sha256": "7d2d419d6eb86023764fa18fb2575c67b668f13cda30059cc51828f6b577f4c5",
+      "sha256": "2558bd888f002c989c96cd20f1d12279e49760dd53c57e8b5f07bf77b15661ec",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -13031,7 +13031,7 @@
       "rmsDb": -15.005283,
       "truePeakDb": -1,
       "bytes": 9542,
-      "sha256": "a414399574283d5fb030c8f6f794e6c241c5c0c50ea8a77368322b1767c89538",
+      "sha256": "b618029079a026da6e55e2121a1ee295b3d68686b9c92b0596166723b16e1cbc",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -13115,7 +13115,7 @@
       "rmsDb": -15.70159,
       "truePeakDb": -1.5,
       "bytes": 9172,
-      "sha256": "c6217315b2f9ccde977f66e8e8a65e2a6bcfeea2e597df06ef7816a49f4030e2",
+      "sha256": "ddbb566c7b4bd13cd50c196d74aa1cc8cdf4861c664e25c4fa54b47637c74d80",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -13200,7 +13200,7 @@
       "rmsDb": -27.360937,
       "truePeakDb": -1.9,
       "bytes": 10271,
-      "sha256": "2151cd3c1b87a0e543a9ccff7dc81041be2816884e86c729ac749077f6240f44",
+      "sha256": "25143fe0eab75b813d1a289b5b776a28a096090ae5d07c15486c7c7f6df5d74c",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -13285,7 +13285,7 @@
       "rmsDb": -24.959525,
       "truePeakDb": -2.2,
       "bytes": 70307,
-      "sha256": "8b57344f8b6e2a154f6bfc8ce4cea4155effe89e911b7d8c190c70b97d97122c",
+      "sha256": "102d6b10d158e6962ed4ed5950202c1a3b9fd6de43f366a91681eec6c9af71e0",
       "source": {
         "pack": "Kenney Sci-fi Sounds",
         "packSlug": "kenney-scifi-sounds",
@@ -13370,7 +13370,7 @@
       "rmsDb": -14.942131,
       "truePeakDb": -2.2,
       "bytes": 5171,
-      "sha256": "1222dcd3942187b2b4c7f0e5c4741c31fa5ca244ddc5067961957b757512f2b4",
+      "sha256": "43e6d02e5049da5f2ed0ee52bbaf24987d48c2905c451bd247ff1f9d701a3bc6",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
@@ -13455,7 +13455,7 @@
       "rmsDb": -18.59387,
       "truePeakDb": -2,
       "bytes": 15956,
-      "sha256": "a11028b35d9031f232c4de57c37c0bc5cf052707d79c28f8023aa5fca06724d0",
+      "sha256": "83da6bb1bf4a68a09a50a20201e457bc8225cd520377df2a74074140321a31b2",
       "source": {
         "pack": "50 CC0 Sci-Fi SFX (rubberduck)",
         "packSlug": "rduck-50-scifi",
