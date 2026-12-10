@@ -1,0 +1,5 @@
+{
+  "SSE.SettingVolume": "Master volume",
+  "SSE.SettingVolumeHint": "Volume of the sounds this module plays (per client).",
+  "SSE": "Synthetic Sound Effects"
+}

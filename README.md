@@ -24,6 +24,11 @@ sources.json                         one record per source pack (licence, page, 
 provenance/                          the evidence: page snapshots, licence files, hashes, report.md
 raw/                                 the downloaded archives, kept unmodified as proof
 tools/                               fetch, build, verify, audition
+tests/                               smoke test for the Foundry module
+module.json                          Foundry VTT manifest (id: sse)
+scripts/sse.mjs                      the module: Sequencer database + API
+lang/                                en and pt-BR settings strings
+.github/workflows/release.yml        builds module.json and module.zip on a release
 ```
 
 ### Categories
@@ -130,8 +135,44 @@ Nothing was copied from PSFX, JB2A or any other module whose assets cannot be re
 
 ## Using it in Foundry
 
-A standalone folder is not served by Foundry: the files must live inside a system or module. The
-planned `sse` module mounts this library, registers every sound as `sse.<category>.<name>.<nn>` in the
-Sequencer database, and exposes the catalogue and the facet groups so any system can ask for a cue by
-classification rather than by path. Sequencer is optional: without it, playback falls back to
-Foundry's own audio.
+The repository is also a Foundry VTT module (`module.json`, id `sse`). Install it from the manifest of
+the latest release:
+
+```
+https://github.com/luizrcb/synthetic-sound-effects/releases/latest/download/module.json
+```
+
+Publishing a release (tag `v1.0.0`) makes the workflow build `module.json` with the tag's version and
+two ready URLs, and a `module.zip` with **only what the module needs at runtime**: `module.json`,
+`scripts/`, `lang/`, `audio/`, `audio-index.json`, `tags.json`, `README.md`, `LICENSE`,
+`AUDIO-LICENSE.md`. Raw archives, provenance and tooling stay out of the package.
+
+### What the module does
+
+- Registers every group in the Sequencer database as `sse.<category>.<name>`, where the leaf is the
+  array of its files, so Sequencer picks a variant at random:
+  `sse.laser.heavy`, `sse.alarm.klaxon`, `sse.radiation.geiger_med`…
+- When PSFX is active, registers the same tree as `psfx.sse.*` — a separate branch; PSFX's own entries
+  are never touched, so PSFX-only consumers still find these sounds.
+- Sequencer is optional: without it, playback falls back to `foundry.audio.AudioHelper` (no positional
+  sound, but everything plays).
+- Exposes an API on the module, for this or any other system:
+
+```js
+const sse = game.modules.get('sse').api;
+await sse.ready;
+
+sse.find({ domain: 'weapon', role: 'shot', tech: 'fantascience', size: 'small' });
+sse.resolve({ damageType: 'radiant' });        // a sound that fits the cue
+sse.resolve({ moment: 'alarm' });
+sse.play('laser.heavy', { token });            // random variant
+sse.play('sse.laser.heavy.01', { point });     // that exact file
+sse.variants('laser.heavy');                   // ['sse.laser.heavy.01', …]
+sse.path('sse.laser.heavy.01');                // modules/sse/audio/laser/heavy_01.ogg
+```
+
+`resolve(cue)` accepts any facet (`role`, `domain`, `energy`, `tech`, `size`, `intensity`, `shape`,
+`mood`, `material`, `gameplay`, `category`, `loop`) plus `damageType`, `weaponKind` and `moment`, and
+relaxes the filters until something fits.
+
+A master volume setting (per client) sits in the module's configuration.

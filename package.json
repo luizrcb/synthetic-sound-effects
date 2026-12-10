@@ -10,6 +10,7 @@
     "build": "node tools/build.mjs",
     "verify": "node tools/verify.mjs",
     "audition": "node tools/audition.mjs",
-    "all": "npm run build && npm run verify && npm run audition"
+    "all": "npm run build && npm run verify && npm run audition && npm run test",
+    "test": "node tests/module.test.mjs"
   }
 }

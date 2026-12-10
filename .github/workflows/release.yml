@@ -1,0 +1,101 @@
+# Builds the installable module from a published GitHub release.
+#
+# What it publishes:
+#   - module.json  the manifest, with the version, url, manifest and download filled in from the tag
+#   - module.zip   the files the module needs at runtime: code, language files, the catalogue and the
+#                  audio itself. Raw sources, provenance evidence and tooling are NOT shipped.
+#
+# Foundry installs from the latest manifest:
+#   https://github.com/luizrcb/synthetic-sound-effects/releases/latest/download/module.json
+#
+# The tag must be "v<major>.<minor>.<patch>" or "<major>.<minor>.<patch>".
+# The workflow runs on a published release, not on an updated one.
+
+name: Release Module
+
+env:
+  project_url: "https://github.com/${{ github.repository }}"
+  latest_manifest_url: "https://github.com/${{ github.repository }}/releases/latest/download/module.json"
+  release_module_url: "https://github.com/${{ github.repository }}/releases/download/${{ github.event.release.tag_name }}/module.zip"
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract version from tag
+        id: get_version
+        uses: Simply007/get-version-action@v2
+
+      - name: Fill the manifest with release values
+        uses: cschleiden/replace-tokens@v1
+        with:
+          files: 'module.json'
+        env:
+          VERSION: ${{ steps.get_version.outputs.version-without-v }}
+          URL: ${{ env.project_url }}
+          MANIFEST: ${{ env.latest_manifest_url }}
+          DOWNLOAD: ${{ env.release_module_url }}
+
+      - name: Validate the manifest
+        run: |
+          node -e "
+            const manifest = JSON.parse(require('fs').readFileSync('module.json', 'utf8'));
+            const required = ['id', 'title', 'version', 'compatibility', 'esmodules'];
+            for (const key of required) if (!manifest[key]) {
+              console.error('module.json is missing ' + key);
+              process.exit(1);
+            }
+            if (/{{.*}}/.test(JSON.stringify(manifest))) {
+              console.error('module.json still has unreplaced tokens');
+              process.exit(1);
+            }
+            for (const file of manifest.esmodules) {
+              if (!require('fs').existsSync(file)) {
+                console.error('esmodule not found: ' + file);
+                process.exit(1);
+              }
+            }
+            console.log('manifest ' + manifest.id + ' ' + manifest.version + ' is valid');
+          "
+
+      - name: Create module archive
+        run: |
+          zip --recurse-paths ./module.zip \
+            module.json \
+            scripts/ \
+            lang/ \
+            audio/ \
+            audio-index.json \
+            tags.json \
+            README.md \
+            LICENSE \
+            AUDIO-LICENSE.md
+
+      - name: Check the archive
+        run: |
+          unzip -l module.zip
+          for path in module.json scripts/sse.mjs audio-index.json tags.json audio/laser/light_01.ogg; do
+            unzip -l module.zip | grep -q "$path" || { echo "module.zip is missing $path"; exit 1; }
+          done
+
+      - name: Publish the release files
+        uses: ncipollo/release-action@v1
+        with:
+          allowUpdates: true
+          name: ${{ github.event.release.name }}
+          draft: ${{ github.event.release.unpublished }}
+          prerelease: ${{ github.event.release.prerelease }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          artifacts: './module.json, ./module.zip'
+          tag: ${{ github.event.release.tag_name }}
+          body: ${{ github.event.release.body }}

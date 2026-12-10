@@ -44,6 +44,38 @@ function main() {
   const sources = JSON.parse(fs.readFileSync(SOURCES, 'utf8')).sources;
   const bySlug = new Map(sources.map(source => [source.slug, source]));
 
+  if (manifest.namespace !== 'sse' || manifest.idPrefix !== 'sse.') {
+    errors.push('[audio-index.json] namespace or idPrefix is not "sse"');
+  }
+
+  // The Foundry module: its manifest must be valid and its release must ship the runtime files only.
+  const moduleFile = path.join(ROOT, 'module.json');
+  if (!fs.existsSync(moduleFile)) {
+    errors.push('[module.json] missing');
+  } else {
+    const module = JSON.parse(fs.readFileSync(moduleFile, 'utf8'));
+    if (module.id !== 'sse') errors.push(`[module.json] id is "${module.id}", not "sse"`);
+    if (!module.library) warnings.push('[module.json] is not marked as a library');
+    const raw = JSON.stringify(module);
+    for (const token of ['{{VERSION}}', '{{URL}}', '{{MANIFEST}}', '{{DOWNLOAD}}']) {
+      if (!raw.includes(token)) errors.push(`[module.json] missing the ${token} token the release fills in`);
+    }
+    for (const file of module.esmodules ?? []) {
+      if (!fs.existsSync(path.join(ROOT, file))) errors.push(`[module.json] esmodule is missing: ${file}`);
+    }
+    for (const language of module.languages ?? []) {
+      if (!fs.existsSync(path.join(ROOT, language.path))) errors.push(`[module.json] language file is missing: ${language.path}`);
+    }
+    for (const file of ['LICENSE', 'AUDIO-LICENSE.md', 'audio-index.json', 'tags.json']) {
+      if (!fs.existsSync(path.join(ROOT, file))) errors.push(`[module.json] release file is missing: ${file}`);
+    }
+    const archive = fs.readFileSync(path.join(ROOT, '.github', 'workflows', 'release.yml'), 'utf8');
+    for (const file of ['module.json', 'scripts/', 'lang/', 'audio/', 'audio-index.json', 'tags.json', 'LICENSE', 'AUDIO-LICENSE.md']) {
+      if (!archive.includes(file)) errors.push(`[release.yml] the archive does not include ${file}`);
+    }
+    if (/^\s*raw\/\s/m.test(archive)) warnings.push('[release.yml] includes raw/ in the archive');
+  }
+
   const seenIds = new Set();
   const seenFiles = new Set();
   const usedByPack = new Map();

@@ -1,0 +1,336 @@
+/**
+ * SSE — Synthetic Sound Effects.
+ *
+ * Registers the library in the Sequencer database under `sse.<category>.<name>`, where the leaf is an
+ * array of files so Sequencer picks a variant at random (the same shape PSFX uses). When PSFX is
+ * active the same tree is registered as `psfx.sse.*` as a courtesy, so consumers that only look under
+ * `psfx` still find these sounds.
+ *
+ * The catalogue (`audio-index.json`) is the source of truth: every sound carries its facets and its
+ * derived groups, so callers ask for what they need instead of a path:
+ *
+ *   const sse = game.modules.get('sse').api;
+ *   await sse.ready;
+ *   sse.find({ domain: 'weapon', role: 'shot', tech: 'fantascience' });
+ *   sse.resolve({ damageType: 'radiant' });
+ *   sse.play('laser.heavy', { token });
+ *
+ * No system dependency: Sequencer is optional, and playback falls back to Foundry's own audio.
+ */
+
+const MODULE_ID = 'sse';
+const FACETS = [
+  'role',
+  'domain',
+  'energy',
+  'tech',
+  'size',
+  'intensity',
+  'shape',
+  'mood',
+  'material',
+  'gameplay'
+];
+
+/** Damage types mapped to the energy they sound like (used by resolve). */
+const DAMAGE_ENERGY = {
+  blunt: 'kinetic',
+  slashing: 'kinetic',
+  piercing: 'kinetic',
+  acid: 'acid',
+  poison: 'acid',
+  necrotic: 'necrotic',
+  sonic: 'sonic',
+  radiant: 'energy',
+  stuckforce: 'force',
+  electric: 'electric',
+  radiation: 'radiation'
+};
+
+const state = {
+  manifest: null,
+  byId: new Map(),
+  groupIds: new Map(),
+  ready: null
+};
+
+const modulePath = file => `modules/${MODULE_ID}/${file}`;
+
+const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+
+function volumeOf(sound, extra = 1) {
+  let master = 0.8;
+  try {
+    master = Number(game.settings.get(MODULE_ID, 'masterVolume')) || 0.8;
+  } catch {
+    /* settings not ready yet */
+  }
+  const gain = Number(sound?.gainDb ?? 0);
+  return clamp(master * extra * 10 ** (gain / 20), 0, 1);
+}
+
+/* ------------------------------ catalogue ------------------------------ */
+
+async function loadManifest() {
+  const url = `modules/${MODULE_ID}/audio-index.json`;
+  const response =
+    typeof foundry?.utils?.fetchJsonWithTimeout === 'function'
+      ? await foundry.utils.fetchJsonWithTimeout(url)
+      : await (await fetch(url)).json();
+  state.manifest = response;
+  state.byId.clear();
+  state.groupIds.clear();
+  for (const sound of response.sounds ?? []) {
+    state.byId.set(sound.id, sound);
+    if (!state.groupIds.has(sound.group)) state.groupIds.set(sound.group, []);
+    state.groupIds.get(sound.group).push(sound);
+  }
+  return response;
+}
+
+/* ------------------------------ querying ------------------------------ */
+
+const asList = value => (Array.isArray(value) ? value : [value]);
+
+function matches(sound, filters = {}) {
+  for (const facet of FACETS) {
+    const wanted = filters[facet];
+    if (wanted == null || wanted === '') continue;
+    const have = asList(sound.facets?.[facet] ?? []);
+    if (!asList(wanted).some(value => have.includes(value))) return false;
+  }
+  if (filters.category && sound.category !== filters.category) return false;
+  if (filters.group && sound.group !== filters.group) return false;
+  if (filters.loop != null && !!filters.loop !== !!sound.loop) return false;
+  if (filters.playback && sound.playback !== filters.playback) return false;
+  if (filters.tags && !asList(filters.tags).every(tag => sound.tags.includes(tag))) return false;
+  if (filters.anyTags && !asList(filters.anyTags).some(tag => sound.tags.includes(tag))) return false;
+  if (filters.minDuration != null && sound.duration < filters.minDuration) return false;
+  if (filters.maxDuration != null && sound.duration > filters.maxDuration) return false;
+  if (filters.not) {
+    const not = filters.not;
+    if (not.id?.includes(sound.id)) return false;
+    if (not.group?.includes(sound.group)) return false;
+    if (not.tags?.some(tag => sound.tags.includes(tag))) return false;
+  }
+  return true;
+}
+
+function find(filters = {}) {
+  return (state.manifest?.sounds ?? []).filter(sound => matches(sound, filters));
+}
+
+function pickOne(list) {
+  return list.length ? list[Math.floor(Math.random() * list.length)] : null;
+}
+
+/** The facets a cue names, ignoring the ones it does not. */
+function filtersFromCue(cue = {}) {
+  const filters = {};
+  for (const facet of FACETS) if (cue[facet] != null) filters[facet] = cue[facet];
+  if (cue.category) filters.category = cue.category;
+  if (cue.loop != null) filters.loop = cue.loop;
+  if (cue.damageType) filters.energy ??= DAMAGE_ENERGY[cue.damageType] ?? 'kinetic';
+  if (cue.weaponKind === 'laser') {
+    filters.domain ??= 'weapon';
+    filters.role ??= 'shot';
+    filters.energy ??= 'energy';
+    filters.tech ??= 'fantascience';
+  }
+  if (cue.moment === 'alarm') filters.mood ??= 'alarm';
+  return filters;
+}
+
+/**
+ * A sound for a cue, relaxing the filters until something fits: exact, then without size and mood,
+ * then by role and domain alone, then anything. Never returns null unless the catalogue is empty.
+ */
+function resolve(cue = {}) {
+  const base = filtersFromCue(cue);
+  const without = keys => {
+    const copy = { ...base };
+    for (const key of keys) delete copy[key];
+    return copy;
+  };
+  const chain = [
+    base,
+    without(['size', 'intensity', 'material', 'mood', 'shape']),
+    without(['size', 'intensity', 'material', 'mood', 'shape', 'tech']),
+    { role: base.role, domain: base.domain },
+    { role: base.role },
+    {}
+  ];
+  for (const filters of chain) {
+    const list = find(filters);
+    if (list.length) return pickOne(list);
+  }
+  return null;
+}
+
+/* ------------------------------ playback ------------------------------ */
+
+function hasSequencer() {
+  return !!globalThis.Sequencer?.Database;
+}
+
+/**
+ * Plays a catalogue id, a group name or a record.
+ *
+ *   sse.play('sse.laser.heavy.01', { token })
+ *   sse.play('laser.heavy', { point: { x, y }, volume: 0.7 })
+ *   sse.play({ id: 'sse.alarm.klaxon.01' }, { local: true })
+ *
+ * A group plays a random variant; a record plays that exact file.
+ */
+function play(ref, options = {}) {
+  const sound = typeof ref === 'object' && ref ? ref : state.byId.get(ref) ?? null;
+  const group = sound?.group ?? (state.groupIds.has(ref) ? ref : null);
+  if (!sound && !group) return null;
+
+  const record = sound ?? pickOne(state.groupIds.get(group));
+  if (!record) return null;
+
+  const volume = volumeOf(record, options.volume ?? 1);
+  const local = !!options.local;
+  const token = options.token ?? null;
+  const point = options.point ?? null;
+
+  if (hasSequencer()) {
+    try {
+      const sequence = new Sequence({ moduleName: MODULE_ID });
+      // A group goes through the database, so Sequencer picks the variant; a record is that file.
+      const file = sound ? modulePath(record.file) : `${MODULE_ID}.${group}`;
+      let section = sequence.sound().file(file);
+      if (point) section = section.atLocation(point);
+      else if (token) section = section.atLocation(token);
+      if (record.playback === 'global' || (!point && !token)) section = section.globalSound();
+      section = section.volume(volume);
+      if (record.loop && typeof section.loop === 'function') section = section.loop();
+      return sequence.play({ local });
+    } catch (error) {
+      console.warn(`${MODULE_ID} | Sequencer could not play ${record.id}`, error);
+    }
+  }
+
+  try {
+    const src = modulePath(record.file);
+    return foundry.audio.AudioHelper.play(
+      { src, volume, loop: !!record.loop, autoplay: true },
+      false
+    );
+  } catch (error) {
+    console.warn(`${MODULE_ID} | could not play ${record.id}`, error);
+    return null;
+  }
+}
+
+/* ------------------------------ database ------------------------------ */
+
+function databaseTree() {
+  const tree = {};
+  for (const sound of state.manifest?.sounds ?? []) {
+    const [category, name] = sound.group.split('.');
+    tree[category] ??= {};
+    tree[category][name] ??= [];
+    tree[category][name].push(modulePath(sound.file));
+  }
+  return tree;
+}
+
+function registerDatabase() {
+  if (!state.manifest || !globalThis.Sequencer?.Database) return false;
+  const tree = databaseTree();
+  try {
+    Sequencer.Database.registerEntries(MODULE_ID, tree, false, true);
+  } catch (error) {
+    console.warn(`${MODULE_ID} | could not register the Sequencer database`, error);
+    return false;
+  }
+  if (game.modules.get('psfx')?.active) {
+    try {
+      // A separate branch of PSFX's namespace: PSFX's own entries are never touched.
+      Sequencer.Database.registerEntries('psfx', { [MODULE_ID]: databaseTree() }, false, true);
+    } catch (error) {
+      console.warn(`${MODULE_ID} | could not register the PSFX alias`, error);
+    }
+  }
+  return true;
+}
+
+/* ------------------------------ api ------------------------------ */
+
+function createApi() {
+  const api = {
+    moduleId: MODULE_ID,
+    get ready() {
+      return state.ready;
+    },
+    get catalog() {
+      return state.manifest;
+    },
+    get sounds() {
+      return state.manifest?.sounds ?? [];
+    },
+    /** Every group and the ids in it. */
+    groups() {
+      return Object.fromEntries([...state.groupIds.entries()].map(([group, list]) => [group, list.map(sound => sound.id)]));
+    },
+    /** The group a sound belongs to. */
+    group(id) {
+      return state.byId.get(id)?.group ?? null;
+    },
+    /** The variants of a group, in order. */
+    variants(group) {
+      return (state.groupIds.get(group) ?? []).map(sound => sound.id);
+    },
+    /** The file of an id, relative to Foundry's data folder. */
+    path(ref) {
+      const sound = typeof ref === 'object' ? ref : state.byId.get(ref);
+      return sound ? modulePath(sound.file) : null;
+    },
+    /** The Sequencer database path of a group (`sse.laser.heavy`). */
+    databasePath(group) {
+      return `${MODULE_ID}.${group}`;
+    },
+    find,
+    resolve,
+    play,
+    /** Re-reads the catalogue (a module update without a page reload). */
+    async reload() {
+      await loadManifest();
+      registerDatabase();
+      return state.manifest;
+    },
+    /** Registers the database again; safe to call from a macro. */
+    register: registerDatabase
+  };
+  return api;
+}
+
+/* ------------------------------ wiring ------------------------------ */
+
+Hooks.once('init', () => {
+  game.settings.register(MODULE_ID, 'masterVolume', {
+    name: 'SSE.SettingVolume',
+    hint: 'SSE.SettingVolumeHint',
+    scope: 'client',
+    config: true,
+    type: Number,
+    range: { min: 0, max: 1, step: 0.05 },
+    default: 0.8
+  });
+
+  const api = createApi();
+  state.ready = loadManifest()
+    .then(() => registerDatabase())
+    .catch(error => {
+      console.error(`${MODULE_ID} | the catalogue could not be read`, error);
+      return null;
+    });
+
+  const module = game.modules.get(MODULE_ID);
+  if (module) module.api = api;
+
+  Hooks.once('ready', () => registerDatabase());
+  Hooks.on('sequencer.ready', () => registerDatabase());
+});

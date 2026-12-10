@@ -1,0 +1,35 @@
+{
+  "id": "sse",
+  "title": "SSE — Synthetic Sound Effects",
+  "description": "A CC0 library of 160 sci-fi, machine, alarm, radiation, UFO and creature sounds, classified with facets and groups. Registers its sounds in the Sequencer database (sse.*) and exposes a small API any system can use.",
+  "version": "{{VERSION}}",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Luiz Bertoni",
+      "url": "https://github.com/luizrcb"
+    }
+  ],
+  "esmodules": ["scripts/sse.mjs"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
+  "library": true,
+  "license": "MIT",
+  "readme": "README.md",
+  "url": "{{URL}}",
+  "manifest": "{{MANIFEST}}",
+  "download": "{{DOWNLOAD}}"
+}
