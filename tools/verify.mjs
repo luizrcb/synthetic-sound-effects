@@ -65,7 +65,26 @@ function main() {
       if (!fs.existsSync(path.join(ROOT, file))) errors.push(`[module.json] esmodule is missing: ${file}`);
     }
     for (const language of module.languages ?? []) {
-      if (!fs.existsSync(path.join(ROOT, language.path))) errors.push(`[module.json] language file is missing: ${language.path}`);
+      const file = path.join(ROOT, language.path);
+      if (!fs.existsSync(file)) {
+        errors.push(`[module.json] language file is missing: ${language.path}`);
+        continue;
+      }
+      // Foundry expands dotted keys into nested objects: a key that is also the namespace of
+      // another key (a bare "SSE" next to "SSE.SettingVolume") overwrites it and the label
+      // falls back to the raw key.
+      let strings = {};
+      try {
+        strings = JSON.parse(fs.readFileSync(file, 'utf8'));
+      } catch (error) {
+        errors.push(`[${language.path}] is not valid JSON`);
+        continue;
+      }
+      const keys = Object.keys(strings);
+      for (const key of keys) {
+        const namespace = keys.find(other => other.startsWith(`${key}.`));
+        if (namespace) errors.push(`[${language.path}] "${key}" is both a string and the namespace of "${namespace}"`);
+      }
     }
     for (const file of ['LICENSE', 'AUDIO-LICENSE.md', 'audio-index.json', 'tags.json']) {
       if (!fs.existsSync(path.join(ROOT, file))) errors.push(`[module.json] release file is missing: ${file}`);
