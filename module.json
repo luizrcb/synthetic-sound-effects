@@ -27,7 +27,7 @@
     }
   ],
   "library": true,
-  "license": "MIT",
+  "license": "CC0-1.0",
   "readme": "README.md",
   "url": "{{URL}}",
   "manifest": "{{MANIFEST}}",
