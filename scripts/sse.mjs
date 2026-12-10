@@ -2,9 +2,12 @@
  * SSE — Synthetic Sound Effects.
  *
  * Registers the library in the Sequencer database under `sse.<category>.<name>`, where the leaf is an
- * array of files so Sequencer picks a variant at random (the same shape PSFX uses). When PSFX is
- * active the same tree is registered as `psfx.sse.*` as a courtesy, so consumers that only look under
- * `psfx` still find these sounds.
+ * array of files so Sequencer picks a variant at random (the same shape PSFX uses).
+ *
+ * It never writes into PSFX's namespace: Sequencer flattens every path of a module before processing
+ * a registration, so a foreign branch under `psfx` makes PSFX's own `registerEntries` walk a part of
+ * its tree that does not exist and fail. The library is `sse.*`, addressed through this module's api
+ * or its catalogue.
  *
  * The catalogue (`audio-index.json`) is the source of truth: every sound carries its facets and its
  * derived groups, so callers ask for what they need instead of a path:
@@ -49,7 +52,6 @@ const DAMAGE_ENERGY = {
 
 const state = {
   manifest: null,
-  psfxAliasDone: false,
   byId: new Map(),
   groupIds: new Map(),
   ready: null
@@ -251,26 +253,7 @@ function registerDatabase() {
     console.warn(`${MODULE_ID} | could not register the Sequencer database`, error);
     return false;
   }
-  registerPsfxAlias();
   return true;
-}
-
-/**
- * A courtesy branch under PSFX's namespace, so consumers that only look for `psfx.*` find these
- * sounds too. It merges (override: false): registering with override would replace PSFX's whole
- * database, wiping its own sounds. Registered once, since PSFX may load after us.
- */
-function registerPsfxAlias() {
-  if (state.psfxAliasDone) return true;
-  if (!game.modules.get('psfx')?.active || !globalThis.Sequencer?.Database) return false;
-  try {
-    Sequencer.Database.registerEntries('psfx', { [MODULE_ID]: databaseTree() }, false, false);
-    state.psfxAliasDone = true;
-    return true;
-  } catch (error) {
-    console.warn(`${MODULE_ID} | could not register the PSFX alias`, error);
-    return false;
-  }
 }
 
 /* ------------------------------ api ------------------------------ */

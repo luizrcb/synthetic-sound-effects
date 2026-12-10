@@ -152,8 +152,10 @@ two ready URLs, and a `module.zip` with **only what the module needs at runtime*
 - Registers every group in the Sequencer database as `sse.<category>.<name>`, where the leaf is the
   array of its files, so Sequencer picks a variant at random:
   `sse.laser.heavy`, `sse.alarm.klaxon`, `sse.radiation.geiger_med`…
-- When PSFX is active, registers the same tree as `psfx.sse.*` — a separate branch; PSFX's own entries
-  are never touched, so PSFX-only consumers still find these sounds.
+- Never writes into PSFX's namespace. Sequencer flattens a module's paths before processing a
+  registration, so a foreign branch under `psfx` would make PSFX's own `registerEntries` walk a part of
+  its tree that does not exist and fail. Consumers find these sounds under `sse.*`, through the API or
+  the catalogue.
 - Sequencer is optional: without it, playback falls back to `foundry.audio.AudioHelper` (no positional
   sound, but everything plays).
 - Exposes an API on the module, for this or any other system:

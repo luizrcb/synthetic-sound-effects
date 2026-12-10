@@ -116,17 +116,12 @@ assert.equal(entry.tree.laser.light.length, 4, 'the laser light group has four f
 assert.match(entry.tree.laser.light[0], /^modules\/sse\/audio\/laser\/light_01\.ogg$/);
 assert.equal(entry.tree.alarm.klaxon.length, 3);
 
-// With PSFX active, a separate branch of its namespace is added and PSFX's own tree is untouched
+// PSFX being active changes nothing: the module never writes into another module's namespace,
+// because a foreign branch under "psfx" makes PSFX's own registerEntries fail.
 psfxEntry.active = true;
 api.register();
-assert.equal(registered.length, 3, 'its own tree is registered again with the alias');
-assert.equal(registered[1].moduleId, 'sse');
-assert.equal(registered[2].moduleId, 'psfx');
-assert.deepEqual(Object.keys(registered[2].tree), ['sse'], 'only the sse branch is added to psfx');
-assert.equal(registered[2].override, false, 'the alias merges, so PSFX keeps its own sounds');
-
-api.register();
-assert.equal(registered.length, 4, 'the alias is registered once per session');
-assert.equal(registered[3].moduleId, 'sse');
+assert.equal(registered.length, 2, 'only sse is registered');
+assert.ok(registered.every(entry => entry.moduleId === 'sse'), 'psfx is never written to');
+assert.equal(registered[1].override, true, 'a reload replaces only this module\'s own entries');
 
 console.log('module ok');
