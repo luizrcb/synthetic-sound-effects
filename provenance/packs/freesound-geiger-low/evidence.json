@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Geiger counter clicks (LOW)",
+  "slug": "freesound-geiger-low",
+  "author": "cookies policy",
+  "page": "https://freesound.org/people/cookies+policy/sounds/555919/",
+  "fileUrl": "https://cdn.freesound.org/previews/555/555919_10713160-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "freesound/555919.mp3",
+  "bytes": 4145664,
+  "sha256": "34c039a2f9618f08ae9d5a338cdfdd188c3e17fd99dc313e9219c9752cc4e916",
+  "pageSnapshot": "provenance/packs/freesound-geiger-low/page.html",
+  "licenceLines": [
+    "********** PUBLIC -(CC0)- DOMAIN **********",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

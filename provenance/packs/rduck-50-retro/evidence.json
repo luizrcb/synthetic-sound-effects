@@ -1,0 +1,26 @@
+{
+  "pack": "50 CC0 retro / synth SFX (rubberduck)",
+  "slug": "rduck-50-retro",
+  "author": "rubberduck",
+  "page": "https://opengameart.org/content/50-cc0-retro-synth-sfx",
+  "fileUrl": "https://opengameart.org/sites/default/files/50-CC0-retro-synth-SFX.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "rduck-50-retro.zip",
+  "bytes": 1938142,
+  "sha256": "db9370bfbe228d1fc3912ec455ad358129eeec593169fc02701ff48d888db9cb",
+  "pageSnapshot": "provenance/packs/rduck-50-retro/page.html",
+  "licenceLines": [
+    "50 CC0 retro / synth SFX | OpenGameArt.org",
+    "50 CC0 retro / synth SFX",
+    "License(s):",
+    "CC0",
+    "CC0 Audio - Uploader: rubberduck",
+    "SoundFX Library [CC0]",
+    "[Airos] [CC0] SFX",
+    "50-CC0-retro-synth-SFX.zip"
+  ],
+  "licenceFileInside": null
+}

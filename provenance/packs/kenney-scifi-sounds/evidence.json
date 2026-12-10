@@ -1,0 +1,21 @@
+{
+  "pack": "Kenney Sci-fi Sounds",
+  "slug": "kenney-scifi-sounds",
+  "author": "Kenney",
+  "page": "https://opengameart.org/content/sci-fi-sounds",
+  "fileUrl": "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "kenney-scifi-sounds.zip",
+  "bytes": 5875104,
+  "sha256": "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04",
+  "pageSnapshot": "provenance/packs/kenney-scifi-sounds/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "All CC0 - Uploader: Kenney"
+  ],
+  "licenceFileInside": "License.txt"
+}

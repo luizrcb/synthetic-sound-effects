@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Geiger counter clicks (BG, NO RADIATION)",
+  "slug": "freesound-geiger-bg",
+  "author": "cookies policy",
+  "page": "https://freesound.org/people/cookies+policy/sounds/555922/",
+  "fileUrl": "https://cdn.freesound.org/previews/555/555922_10713160-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "freesound/555922.mp3",
+  "bytes": 4087296,
+  "sha256": "15b03af5904145498f439262bf828faec8dcba8f03ae8c52a4ebd68abfb725db",
+  "pageSnapshot": "provenance/packs/freesound-geiger-bg/page.html",
+  "licenceLines": [
+    "********** PUBLIC -(CC0)- DOMAIN **********",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

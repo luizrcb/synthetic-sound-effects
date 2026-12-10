@@ -1,0 +1,20 @@
+{
+  "pack": "Forest bird sounds (pauliuw)",
+  "slug": "forest-birds",
+  "author": "pauliuw",
+  "page": "https://opengameart.org/content/forest-bird-sounds",
+  "fileUrl": "https://opengameart.org/sites/default/files/forest_birds.7z",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "forest-birds.7z",
+  "bytes": 2720502,
+  "sha256": "bf657b75efb920136408860b110142748bd2f84bea009e778d916227bc032460",
+  "pageSnapshot": "provenance/packs/forest-birds/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

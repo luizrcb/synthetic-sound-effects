@@ -1,0 +1,15 @@
+{
+  "name": "synthetic-sound-effects",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CC0 sound effects library for Foundry VTT",
+  "type": "module",
+  "scripts": {
+    "fetch": "node tools/fetch.mjs",
+    "fetch:freesound": "node tools/fetch-freesound.mjs",
+    "build": "node tools/build.mjs",
+    "verify": "node tools/verify.mjs",
+    "audition": "node tools/audition.mjs",
+    "all": "npm run build && npm run verify && npm run audition"
+  }
+}

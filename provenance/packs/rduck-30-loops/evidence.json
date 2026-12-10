@@ -1,0 +1,26 @@
+{
+  "pack": "30 CC0 SFX loops (rubberduck)",
+  "slug": "rduck-30-loops",
+  "author": "rubberduck",
+  "page": "https://opengameart.org/content/30-cc0-sfx-loops",
+  "fileUrl": "https://opengameart.org/sites/default/files/sfx_loops.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "rduck-30-loops.zip",
+  "bytes": 3526706,
+  "sha256": "9c013474c7e56192a0d1b2840535a1e1d8b93166948d4a9f7136bb6c3d5421cd",
+  "pageSnapshot": "provenance/packs/rduck-30-loops/page.html",
+  "licenceLines": [
+    "30 CC0 SFX loops | OpenGameArt.org",
+    "30 CC0 SFX loops",
+    "License(s):",
+    "CC0",
+    "CC0 Audio - Uploader: rubberduck",
+    "CC0 Sound Effects",
+    "SoundFX Library [CC0]",
+    "[Airos] [CC0] SFX"
+  ],
+  "licenceFileInside": null
+}

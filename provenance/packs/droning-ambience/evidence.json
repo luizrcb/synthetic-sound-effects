@@ -1,0 +1,20 @@
+{
+  "pack": "Droning Sound Effects (bretbernhoft)",
+  "slug": "droning-ambience",
+  "author": "bretbernhoft",
+  "page": "https://opengameart.org/content/droning-sound-effects",
+  "fileUrl": "https://opengameart.org/sites/default/files/drone53.wav",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "droning-ambience.wav",
+  "bytes": 21168044,
+  "sha256": "5824fef302e1abc325a488b42a46709179e8940efc02779ef31a4f4aeab10687",
+  "pageSnapshot": "provenance/packs/droning-ambience/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

@@ -1,0 +1,1412 @@
+{
+  "version": 1,
+  "description": "Tag vocabulary and group rules for the Synthetic Sound Effects library. Every sound belongs to one group; its facets are read from 'assign'; its groups are derived by 'rules'. Values must come from the lists in 'facets' (tools/verify.mjs enforces it).",
+  "facets": {
+    "role": [
+      "shot",
+      "cast",
+      "impact",
+      "apply",
+      "loop",
+      "ambient",
+      "moment",
+      "ui",
+      "creature"
+    ],
+    "domain": [
+      "weapon",
+      "machine",
+      "robot",
+      "vehicle",
+      "ufo",
+      "computer",
+      "door",
+      "hazard",
+      "environment",
+      "creature",
+      "body"
+    ],
+    "energy": [
+      "kinetic",
+      "energy",
+      "electric",
+      "radiation",
+      "fire",
+      "cold",
+      "acid",
+      "sonic",
+      "force",
+      "necrotic",
+      "psychic",
+      "light",
+      "neutral"
+    ],
+    "tech": [
+      "primitive",
+      "industrial",
+      "oldtech",
+      "modern",
+      "fantascience",
+      "alien",
+      "organic",
+      "arcane"
+    ],
+    "size": [
+      "tiny",
+      "small",
+      "medium",
+      "large",
+      "huge"
+    ],
+    "intensity": [
+      "subtle",
+      "normal",
+      "strong",
+      "extreme"
+    ],
+    "shape": [
+      "transient",
+      "burst",
+      "sustained",
+      "loop",
+      "swell",
+      "fade"
+    ],
+    "mood": [
+      "calm",
+      "tense",
+      "danger",
+      "alarm",
+      "eerie",
+      "heroic"
+    ],
+    "material": [
+      "metal",
+      "glass",
+      "wood",
+      "stone",
+      "flesh",
+      "plastic",
+      "energy",
+      "air",
+      "liquid",
+      "neutral"
+    ],
+    "gameplay": [
+      "attack",
+      "hit",
+      "miss",
+      "heal",
+      "buff",
+      "debuff",
+      "death",
+      "spawn",
+      "despawn",
+      "travel",
+      "interact",
+      "ambient"
+    ]
+  },
+  "required": [
+    "role",
+    "domain",
+    "energy",
+    "tech",
+    "size",
+    "intensity",
+    "shape",
+    "mood",
+    "material",
+    "gameplay"
+  ],
+  "rules": [
+    "category.{category}",
+    "domain.{domain}",
+    "role.{role}",
+    "energy.{energy}",
+    "tech.{tech}",
+    "size.{size}",
+    "mood.{mood}",
+    "gameplay.{gameplay}",
+    "any.{domain}.{energy}",
+    "any.{role}.{domain}",
+    "any.{domain}.{tech}"
+  ],
+  "assign": {
+    "laser.light": {
+      "role": "shot",
+      "domain": "weapon",
+      "energy": "energy",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "laser",
+        "blaster",
+        "beam",
+        "futuristic"
+      ]
+    },
+    "laser.heavy": {
+      "role": "shot",
+      "domain": "weapon",
+      "energy": "energy",
+      "tech": "fantascience",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "laser",
+        "cannon",
+        "beam",
+        "futuristic"
+      ]
+    },
+    "laser.retro": {
+      "role": "shot",
+      "domain": "weapon",
+      "energy": "energy",
+      "tech": "oldtech",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "laser",
+        "retro",
+        "analog",
+        "ray"
+      ]
+    },
+    "laser.beam": {
+      "role": "shot",
+      "domain": "weapon",
+      "energy": "energy",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "laser",
+        "beam",
+        "synth",
+        "ray"
+      ]
+    },
+    "laser.burst": {
+      "role": "shot",
+      "domain": "weapon",
+      "energy": "energy",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "laser",
+        "burst",
+        "arcade",
+        "blaster"
+      ]
+    },
+    "laser.synth": {
+      "role": "shot",
+      "domain": "weapon",
+      "energy": "energy",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "laser",
+        "synth",
+        "retro",
+        "beam"
+      ]
+    },
+    "laser.pulse": {
+      "role": "shot",
+      "domain": "weapon",
+      "energy": "energy",
+      "tech": "oldtech",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "laser",
+        "pulse",
+        "retro",
+        "analog"
+      ]
+    },
+    "energy.field": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "force",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "force field",
+        "shield",
+        "barrier",
+        "energy"
+      ]
+    },
+    "energy.charge": {
+      "role": "cast",
+      "domain": "weapon",
+      "energy": "energy",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "swell",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "buff"
+      ],
+      "extra": [
+        "charge",
+        "phaser",
+        "charge up",
+        "energy"
+      ]
+    },
+    "energy.zap": {
+      "role": "impact",
+      "domain": "weapon",
+      "energy": "electric",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "zap",
+        "shock",
+        "electric",
+        "energy"
+      ]
+    },
+    "energy.powerup": {
+      "role": "apply",
+      "domain": "machine",
+      "energy": "energy",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "heroic",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "power up",
+        "device",
+        "activation",
+        "energy"
+      ]
+    },
+    "energy.warp": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "energy",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "travel"
+      ],
+      "extra": [
+        "warp",
+        "teleport",
+        "phase",
+        "jump"
+      ]
+    },
+    "impact.blast": {
+      "role": "impact",
+      "domain": "hazard",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "air",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "explosion",
+        "blast",
+        "boom",
+        "impact"
+      ]
+    },
+    "impact.blast_low": {
+      "role": "impact",
+      "domain": "hazard",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "air",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "explosion",
+        "blast",
+        "low",
+        "deep",
+        "impact"
+      ]
+    },
+    "impact.metal": {
+      "role": "impact",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "metal",
+        "clang",
+        "armour",
+        "impact"
+      ]
+    },
+    "impact.space_blast": {
+      "role": "impact",
+      "domain": "hazard",
+      "energy": "kinetic",
+      "tech": "fantascience",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "air",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "explosion",
+        "space",
+        "arcade",
+        "impact"
+      ]
+    },
+    "impact.retro_blast": {
+      "role": "impact",
+      "domain": "hazard",
+      "energy": "kinetic",
+      "tech": "oldtech",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "air",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "explosion",
+        "retro",
+        "arcade",
+        "impact"
+      ]
+    },
+    "vehicle.engine_loop": {
+      "role": "loop",
+      "domain": "vehicle",
+      "energy": "kinetic",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "engine",
+        "hum",
+        "vehicle",
+        "loop"
+      ]
+    },
+    "vehicle.engine_low_loop": {
+      "role": "loop",
+      "domain": "vehicle",
+      "energy": "kinetic",
+      "tech": "fantascience",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "engine",
+        "space",
+        "deep",
+        "loop"
+      ]
+    },
+    "vehicle.engine_mid_loop": {
+      "role": "loop",
+      "domain": "vehicle",
+      "energy": "kinetic",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "engine",
+        "space",
+        "steady",
+        "loop"
+      ]
+    },
+    "vehicle.engine_large_loop": {
+      "role": "loop",
+      "domain": "vehicle",
+      "energy": "kinetic",
+      "tech": "fantascience",
+      "size": "huge",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "engine",
+        "ship",
+        "large",
+        "loop"
+      ]
+    },
+    "vehicle.engine_small_loop": {
+      "role": "loop",
+      "domain": "vehicle",
+      "energy": "kinetic",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "engine",
+        "drone",
+        "small",
+        "loop"
+      ]
+    },
+    "vehicle.thruster": {
+      "role": "moment",
+      "domain": "vehicle",
+      "energy": "fire",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "heroic",
+      "material": "air",
+      "gameplay": [
+        "travel"
+      ],
+      "extra": [
+        "thruster",
+        "boost",
+        "launch",
+        "fire"
+      ]
+    },
+    "machine.hum": {
+      "role": "loop",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "machine",
+        "hum",
+        "industrial",
+        "loop"
+      ]
+    },
+    "machine.pump": {
+      "role": "loop",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "pump",
+        "hydraulic",
+        "machine",
+        "loop"
+      ]
+    },
+    "machine.rolling": {
+      "role": "loop",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient",
+        "travel"
+      ],
+      "extra": [
+        "rolling",
+        "wheels",
+        "cart",
+        "loop"
+      ]
+    },
+    "machine.saw": {
+      "role": "loop",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "loop",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "saw",
+        "cutting",
+        "industrial",
+        "loop"
+      ]
+    },
+    "machine.generator_loop": {
+      "role": "loop",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "generator",
+        "motor",
+        "power",
+        "loop"
+      ]
+    },
+    "machine.loop": {
+      "role": "loop",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "machine",
+        "loop",
+        "industrial"
+      ]
+    },
+    "machine.static": {
+      "role": "loop",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "eerie",
+      "material": "neutral",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "static",
+        "noise",
+        "radio",
+        "loop"
+      ]
+    },
+    "alarm.klaxon": {
+      "role": "moment",
+      "domain": "hazard",
+      "energy": "neutral",
+      "tech": "industrial",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "loop",
+      "mood": "alarm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "alarm",
+        "klaxon",
+        "danger",
+        "warning"
+      ]
+    },
+    "alarm.siren": {
+      "role": "moment",
+      "domain": "hazard",
+      "energy": "neutral",
+      "tech": "modern",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "loop",
+      "mood": "alarm",
+      "material": "air",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "siren",
+        "alarm",
+        "emergency",
+        "danger"
+      ]
+    },
+    "alarm.warning": {
+      "role": "moment",
+      "domain": "hazard",
+      "energy": "neutral",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "alarm",
+      "material": "neutral",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "warning",
+        "tone",
+        "alarm",
+        "computer"
+      ]
+    },
+    "alarm.alert": {
+      "role": "moment",
+      "domain": "hazard",
+      "energy": "neutral",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "neutral",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "alert",
+        "beep",
+        "alarm",
+        "computer"
+      ]
+    },
+    "computer.hum": {
+      "role": "loop",
+      "domain": "computer",
+      "energy": "electric",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "computer",
+        "hum",
+        "terminal",
+        "loop"
+      ]
+    },
+    "computer.terminal": {
+      "role": "ui",
+      "domain": "computer",
+      "energy": "neutral",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "terminal",
+        "data",
+        "typing",
+        "computer"
+      ]
+    },
+    "computer.beep": {
+      "role": "ui",
+      "domain": "computer",
+      "energy": "neutral",
+      "tech": "fantascience",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "beep",
+        "ui",
+        "synth",
+        "computer"
+      ]
+    },
+    "computer.chime": {
+      "role": "ui",
+      "domain": "computer",
+      "energy": "neutral",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "chime",
+        "confirm",
+        "notification",
+        "ui"
+      ]
+    },
+    "computer.notify": {
+      "role": "ui",
+      "domain": "computer",
+      "energy": "neutral",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "notification",
+        "message",
+        "ui",
+        "computer"
+      ]
+    },
+    "radiation.geiger_bg": {
+      "role": "loop",
+      "domain": "hazard",
+      "energy": "radiation",
+      "tech": "modern",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "geiger",
+        "radiation",
+        "gauge",
+        "clicks"
+      ]
+    },
+    "radiation.geiger_low": {
+      "role": "loop",
+      "domain": "hazard",
+      "energy": "radiation",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "tense",
+      "material": "neutral",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "geiger",
+        "radiation",
+        "gauge",
+        "clicks"
+      ]
+    },
+    "radiation.geiger_med": {
+      "role": "loop",
+      "domain": "hazard",
+      "energy": "radiation",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "loop",
+      "mood": "tense",
+      "material": "neutral",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "geiger",
+        "radiation",
+        "gauge",
+        "clicks"
+      ]
+    },
+    "radiation.geiger_high": {
+      "role": "loop",
+      "domain": "hazard",
+      "energy": "radiation",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "loop",
+      "mood": "danger",
+      "material": "neutral",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "geiger",
+        "radiation",
+        "gauge",
+        "clicks"
+      ]
+    },
+    "radiation.geiger_hotspot": {
+      "role": "loop",
+      "domain": "hazard",
+      "energy": "radiation",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "extreme",
+      "shape": "loop",
+      "mood": "danger",
+      "material": "neutral",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "geiger",
+        "radiation",
+        "gauge",
+        "clicks",
+        "hotspot"
+      ]
+    },
+    "ufo.ambient": {
+      "role": "ambient",
+      "domain": "ufo",
+      "energy": "energy",
+      "tech": "alien",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ufo",
+        "ambience",
+        "space",
+        "strange"
+      ]
+    },
+    "ufo.drone": {
+      "role": "ambient",
+      "domain": "ufo",
+      "energy": "energy",
+      "tech": "alien",
+      "size": "huge",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ufo",
+        "drone",
+        "hum",
+        "space"
+      ]
+    },
+    "ufo.signal": {
+      "role": "ui",
+      "domain": "ufo",
+      "energy": "energy",
+      "tech": "alien",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "ufo",
+        "signal",
+        "transmission",
+        "alien"
+      ]
+    },
+    "ufo.warp": {
+      "role": "moment",
+      "domain": "ufo",
+      "energy": "energy",
+      "tech": "alien",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "travel",
+        "despawn"
+      ],
+      "extra": [
+        "warp",
+        "departure",
+        "teleport",
+        "ufo"
+      ]
+    },
+    "ufo.weird": {
+      "role": "ambient",
+      "domain": "ufo",
+      "energy": "energy",
+      "tech": "alien",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ufo",
+        "strange",
+        "weird",
+        "loop"
+      ]
+    },
+    "animal.roar": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "interact"
+      ],
+      "extra": [
+        "animal",
+        "roar",
+        "beast",
+        "creature"
+      ]
+    },
+    "animal.howl": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "animal",
+        "howl",
+        "wolf",
+        "creature"
+      ]
+    },
+    "animal.monster": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "interact"
+      ],
+      "extra": [
+        "monster",
+        "growl",
+        "creature",
+        "beast"
+      ]
+    },
+    "animal.hurt": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "flesh",
+      "gameplay": [
+        "hit",
+        "death"
+      ],
+      "extra": [
+        "animal",
+        "hurt",
+        "wound",
+        "creature"
+      ]
+    },
+    "animal.bug": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "insect",
+        "bug",
+        "chitin",
+        "creature"
+      ]
+    },
+    "animal.alien": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "alien",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "alien",
+        "voice",
+        "xeno",
+        "creature"
+      ]
+    },
+    "animal.growl": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "tense",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "growl",
+        "beast",
+        "creature",
+        "animal"
+      ]
+    },
+    "animal.voice": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "voice",
+        "beast",
+        "creature",
+        "animal"
+      ]
+    },
+    "animal.bird": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "bird",
+        "forest",
+        "nature",
+        "ambient"
+      ]
+    },
+    "animal.pet": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "animal",
+        "pet",
+        "dog",
+        "cat",
+        "farm"
+      ]
+    },
+    "door.open": {
+      "role": "moment",
+      "domain": "door",
+      "energy": "kinetic",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "door",
+        "open",
+        "airlock",
+        "machine"
+      ]
+    },
+    "door.close": {
+      "role": "moment",
+      "domain": "door",
+      "energy": "kinetic",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "door",
+        "close",
+        "airlock",
+        "machine"
+      ]
+    },
+    "misc.slime": {
+      "role": "apply",
+      "domain": "creature",
+      "energy": "acid",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "liquid",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "slime",
+        "goo",
+        "acid",
+        "splash"
+      ]
+    },
+    "misc.teleport": {
+      "role": "moment",
+      "domain": "body",
+      "energy": "energy",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "travel"
+      ],
+      "extra": [
+        "teleport",
+        "recall",
+        "phase",
+        "warp"
+      ]
+    }
+  }
+}

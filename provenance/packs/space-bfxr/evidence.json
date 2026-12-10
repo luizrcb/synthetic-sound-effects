@@ -1,0 +1,20 @@
+{
+  "pack": "Space Sound Effects (messersm)",
+  "slug": "space-bfxr",
+  "author": "messersm",
+  "page": "https://opengameart.org/content/space-sound-effects",
+  "fileUrl": "https://opengameart.org/sites/default/files/SpaceSFX1.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "space-bfxr.zip",
+  "bytes": 134753,
+  "sha256": "9fd82e4cd2f511fa6e0a83d89d4e35c744708b81c7b3d73a105f7f0cf8a0858b",
+  "pageSnapshot": "provenance/packs/space-bfxr/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

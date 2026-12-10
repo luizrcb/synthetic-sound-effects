@@ -1,0 +1,21 @@
+{
+  "pack": "Kenney Digital SFX Set",
+  "slug": "kenney-digital-sfx",
+  "author": "Kenney",
+  "page": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+  "fileUrl": "https://opengameart.org/sites/default/files/Digital_SFX_Set.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "kenney-digital-sfx.zip",
+  "bytes": 1072810,
+  "sha256": "022f0f4b73da55989567fe2b373c8af89d74f5d015257e293cab497ca606d063",
+  "pageSnapshot": "provenance/packs/kenney-digital-sfx/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "All CC0 - Uploader: Kenney"
+  ],
+  "licenceFileInside": "readme.txt"
+}

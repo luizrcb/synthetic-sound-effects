@@ -1,0 +1,20 @@
+{
+  "pack": "Generator (loop) (YCbCr)",
+  "slug": "generator-loop",
+  "author": "YCbCr",
+  "page": "https://opengameart.org/content/generator-loop",
+  "fileUrl": "https://opengameart.org/sites/default/files/loop_generator_1.mp3",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "generator-loop.mp3",
+  "bytes": 60664,
+  "sha256": "c5989e33550cefb84e7e224c531662d02530e0484caa814a7fa7e7bed39f2062",
+  "pageSnapshot": "provenance/packs/generator-loop/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

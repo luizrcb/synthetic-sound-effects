@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Geiger counter clicks (MED)",
+  "slug": "freesound-geiger-med",
+  "author": "cookies policy",
+  "page": "https://freesound.org/people/cookies+policy/sounds/555923/",
+  "fileUrl": "https://cdn.freesound.org/previews/555/555923_10713160-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "freesound/555923.mp3",
+  "bytes": 4346976,
+  "sha256": "29e7585b5a97623d9fff6430bfc7a9f6dec267a30caced018c359634aa96935b",
+  "pageSnapshot": "provenance/packs/freesound-geiger-med/page.html",
+  "licenceLines": [
+    "********** PUBLIC -(CC0)- DOMAIN **********",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

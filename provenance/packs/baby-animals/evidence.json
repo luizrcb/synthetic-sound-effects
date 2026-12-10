@@ -1,0 +1,22 @@
+{
+  "pack": "Baby Animals - Sounds Pack (Technopeasant)",
+  "slug": "baby-animals",
+  "author": "Technopeasant",
+  "page": "https://opengameart.org/content/baby-animals-sounds-pack",
+  "fileUrl": "https://opengameart.org/sites/default/files/baby-animals.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "baby-animals.zip",
+  "bytes": 710834,
+  "sha256": "36cb07449c199192eca294b531efacc1a29f41a507e600ec0e60b7709f873705",
+  "pageSnapshot": "provenance/packs/baby-animals/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "All assets were released under the CC0 license.",
+    "File(s):"
+  ],
+  "licenceFileInside": null
+}

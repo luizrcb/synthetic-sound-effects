@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Geiger counter clicks (EXTREME)",
+  "slug": "freesound-geiger-extreme",
+  "author": "cookies policy",
+  "page": "https://freesound.org/people/cookies+policy/sounds/555921/",
+  "fileUrl": "https://cdn.freesound.org/previews/555/555921_10713160-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "freesound/555921.mp3",
+  "bytes": 5497872,
+  "sha256": "a9efa3e48fca5ce245ffbea7bca14687feee9f3db5e8234b9324de25ef52fb76",
+  "pageSnapshot": "provenance/packs/freesound-geiger-extreme/page.html",
+  "licenceLines": [
+    "********** PUBLIC -(CC0)- DOMAIN **********",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Sirens and Alarm Noise (aquinn)",
+  "slug": "sirens-aquinn",
+  "author": "aquinn",
+  "page": "https://opengameart.org/content/sirens-and-alarm-noise",
+  "fileUrl": "https://opengameart.org/sites/default/files/siren.mp3",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "sirens-aquinn.mp3",
+  "bytes": 661211,
+  "sha256": "fabe96ad2116d310b38acc143780e1c47c3cb27227deda13f84ce8e3cfb2248b",
+  "pageSnapshot": "provenance/packs/sirens-aquinn/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

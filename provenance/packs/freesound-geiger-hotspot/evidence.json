@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Geiger Counter Hotspot (Slow)",
+  "slug": "freesound-geiger-hotspot",
+  "author": "cookies policy",
+  "page": "https://freesound.org/people/cookies+policy/sounds/555930/",
+  "fileUrl": "https://cdn.freesound.org/previews/555/555930_10713160-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "freesound/555930.mp3",
+  "bytes": 527712,
+  "sha256": "41fdd680d252f7a43de9a8077a8b524974de88c3d7b51c8028f576b2745e3c8b",
+  "pageSnapshot": "provenance/packs/freesound-geiger-hotspot/page.html",
+  "licenceLines": [
+    "********** PUBLIC -(CC0)- DOMAIN **********",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

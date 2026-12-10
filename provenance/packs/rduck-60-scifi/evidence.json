@@ -1,0 +1,24 @@
+{
+  "pack": "60 CC0 Sci-Fi SFX (rubberduck)",
+  "slug": "rduck-60-scifi",
+  "author": "rubberduck",
+  "page": "https://opengameart.org/content/60-cc0-sci-fi-sfx",
+  "fileUrl": "https://opengameart.org/sites/default/files/60-sci-fi-sfx_0.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "rduck-60-scifi.zip",
+  "bytes": 9180009,
+  "sha256": "11ebf7d8c4ece445128eeb95c969e0ed36ff34fc2c8ef0e04a154d62e2f938f8",
+  "pageSnapshot": "provenance/packs/rduck-60-scifi/page.html",
+  "licenceLines": [
+    "60 CC0 Sci-Fi SFX | OpenGameArt.org",
+    "60 CC0 Sci-Fi SFX",
+    "License(s):",
+    "CC0",
+    "CC0 Audio - Uploader: rubberduck",
+    "SoundFX Library [CC0]"
+  ],
+  "licenceFileInside": null
+}

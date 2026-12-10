@@ -1,0 +1,24 @@
+{
+  "pack": "Animal or beast sounds (pauliuw)",
+  "slug": "beast-animals",
+  "author": "pauliuw",
+  "page": "https://opengameart.org/content/animal-or-beast-sounds",
+  "fileUrl": "https://opengameart.org/sites/default/files/beast_or_animal.7z",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-10",
+  "archive": "beast-animals.7z",
+  "bytes": 849709,
+  "sha256": "5b7a47df7c02e2ce67e8be35abe7bb6363531be03caeed73a108b8156bc6fc08",
+  "pageSnapshot": "provenance/packs/beast-animals/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "CC0 Music",
+    "cc0 music",
+    "CC0 Sound FX",
+    "CC0 Sounds Library"
+  ],
+  "licenceFileInside": null
+}
