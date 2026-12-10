@@ -49,6 +49,7 @@ const DAMAGE_ENERGY = {
 
 const state = {
   manifest: null,
+  psfxAliasDone: false,
   byId: new Map(),
   groupIds: new Map(),
   ready: null
@@ -205,7 +206,11 @@ function play(ref, options = {}) {
       else if (token) section = section.atLocation(token);
       if (record.playback === 'global' || (!point && !token)) section = section.globalSound();
       section = section.volume(volume);
-      if (record.loop && typeof section.loop === 'function') section = section.loop();
+      if (record.loop) {
+        // Sequencer has no .loop(); a persistent sound with loops: 0 repeats until stopped.
+        section = section.persist(true);
+        if (typeof section.loopOptions === 'function') section = section.loopOptions({ loops: 0 });
+      }
       return sequence.play({ local });
     } catch (error) {
       console.warn(`${MODULE_ID} | Sequencer could not play ${record.id}`, error);
@@ -239,22 +244,33 @@ function databaseTree() {
 
 function registerDatabase() {
   if (!state.manifest || !globalThis.Sequencer?.Database) return false;
-  const tree = databaseTree();
   try {
-    Sequencer.Database.registerEntries(MODULE_ID, tree, false, true);
+    // Our own namespace: replacing it wholesale is the point (a reload must not stack entries).
+    Sequencer.Database.registerEntries(MODULE_ID, databaseTree(), false, true);
   } catch (error) {
     console.warn(`${MODULE_ID} | could not register the Sequencer database`, error);
     return false;
   }
-  if (game.modules.get('psfx')?.active) {
-    try {
-      // A separate branch of PSFX's namespace: PSFX's own entries are never touched.
-      Sequencer.Database.registerEntries('psfx', { [MODULE_ID]: databaseTree() }, false, true);
-    } catch (error) {
-      console.warn(`${MODULE_ID} | could not register the PSFX alias`, error);
-    }
-  }
+  registerPsfxAlias();
   return true;
+}
+
+/**
+ * A courtesy branch under PSFX's namespace, so consumers that only look for `psfx.*` find these
+ * sounds too. It merges (override: false): registering with override would replace PSFX's whole
+ * database, wiping its own sounds. Registered once, since PSFX may load after us.
+ */
+function registerPsfxAlias() {
+  if (state.psfxAliasDone) return true;
+  if (!game.modules.get('psfx')?.active || !globalThis.Sequencer?.Database) return false;
+  try {
+    Sequencer.Database.registerEntries('psfx', { [MODULE_ID]: databaseTree() }, false, false);
+    state.psfxAliasDone = true;
+    return true;
+  } catch (error) {
+    console.warn(`${MODULE_ID} | could not register the PSFX alias`, error);
+    return false;
+  }
 }
 
 /* ------------------------------ api ------------------------------ */
@@ -331,6 +347,8 @@ Hooks.once('init', () => {
   const module = game.modules.get(MODULE_ID);
   if (module) module.api = api;
 
+  // Every module script has run before init, so Sequencer is there by now if it is active; ready is
+  // a second attempt for anything that finished late.
+  registerDatabase();
   Hooks.once('ready', () => registerDatabase());
-  Hooks.on('sequencer.ready', () => registerDatabase());
 });

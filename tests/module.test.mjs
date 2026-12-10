@@ -123,5 +123,10 @@ assert.equal(registered.length, 3, 'its own tree is registered again with the al
 assert.equal(registered[1].moduleId, 'sse');
 assert.equal(registered[2].moduleId, 'psfx');
 assert.deepEqual(Object.keys(registered[2].tree), ['sse'], 'only the sse branch is added to psfx');
+assert.equal(registered[2].override, false, 'the alias merges, so PSFX keeps its own sounds');
+
+api.register();
+assert.equal(registered.length, 4, 'the alias is registered once per session');
+assert.equal(registered[3].moduleId, 'sse');
 
 console.log('module ok');
