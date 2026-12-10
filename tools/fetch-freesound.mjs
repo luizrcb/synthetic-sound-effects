@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { sanitizeHtml } from './lib/sanitize.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = path.join(ROOT, 'raw', 'freesound');
@@ -57,7 +58,7 @@ async function main() {
     process.stdout.write(`${sound.slug} … `);
 
     const html = await get(sound.page);
-    fs.writeFileSync(path.join(dir, 'page.html'), html);
+    fs.writeFileSync(path.join(dir, 'page.html'), sanitizeHtml(html));
     const pageText = text(html);
 
     const cc0 = /creative commons 0|cc0|public domain/i.test(pageText);

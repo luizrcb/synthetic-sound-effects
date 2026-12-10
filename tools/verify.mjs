@@ -18,6 +18,7 @@ import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { facetsOf, groupsOf, banned } from './lib/tags.mjs';
+import { looksSecret } from './lib/sanitize.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const MANIFEST = path.join(ROOT, 'audio-index.json');
@@ -164,6 +165,16 @@ function main() {
   };
   walk(path.join(ROOT, 'audio'));
   for (const file of seen) if (!seenFiles.has(file)) errors.push(`[audio] unproven file: ${file}`);
+
+  // Snapshots are proof of the licence, not a copy of the site: they must not carry a credential.
+  const packsDir = path.join(ROOT, 'provenance', 'packs');
+  for (const slug of fs.existsSync(packsDir) ? fs.readdirSync(packsDir) : []) {
+    const snapshot = path.join(packsDir, slug, 'page.html');
+    if (!fs.existsSync(snapshot)) continue;
+    if (looksSecret(fs.readFileSync(snapshot, 'utf8'))) {
+      errors.push(`[${slug}] the page snapshot carries something that looks like a credential`);
+    }
+  }
 
   // Archives: the evidence hash proves we still hold the exact artifact we took files from.
   const archiveStatus = new Map();

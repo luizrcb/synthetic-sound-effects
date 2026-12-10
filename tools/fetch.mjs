@@ -18,6 +18,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { sanitizeHtml } from './lib/sanitize.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = path.join(ROOT, 'raw');
@@ -202,7 +203,7 @@ async function main() {
     process.stdout.write(`${pack.slug} … `);
 
     const html = await get(pack.page);
-    fs.writeFileSync(path.join(dir, 'page.html'), html);
+    fs.writeFileSync(path.join(dir, 'page.html'), sanitizeHtml(html));
     const text = htmlToText(html);
     const lines = licenceLines(text);
     fs.writeFileSync(path.join(dir, 'page.txt'), `${pack.pack}\n${pack.page}\n\n${lines.join('\n')}\n`);
