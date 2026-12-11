@@ -85,9 +85,11 @@ SDM already ships its own adapter at `module/integrations/sse.mjs`. It uses only
 - `api.path(record.id)` for the file when Sequencer is absent
 - `api.groups()` for the Sound settings suggestions
 
-SSE keeps those calls unchanged, so new categories and groups show up in SDM automatically. The
-system already has its own `module/integrations/automatedAnimations.mjs`; leave SSE's optional
-**Automated Animations bridge** off when running SDM to avoid double sounds.
+SSE keeps those calls unchanged, so new categories and groups show up in SDM automatically. SDM's
+sound suggestions include both group paths (`sse.misc.teleport`) and exact ids
+(`sse.misc.teleport.02`); the exact id resolves to that single file. The system already has its own
+`module/integrations/automatedAnimations.mjs`; leave SSE's optional **Automated Animations bridge**
+off when running SDM to avoid double sounds.
 
 For other systems, keep the call in the system's own sound/animation layer. Do not import SSE
 internals, do not write to `sse.*` and do not rely on SSE being enabled.
