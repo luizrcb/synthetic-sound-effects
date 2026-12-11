@@ -3,22 +3,37 @@ const WINDOW_ID = 'sse-soundboard';
 
 const auditionUrl = () => `modules/${MODULE_ID}/audition.html`;
 
+const FRAME_STYLE = 'width:100%;height:75vh;min-height:520px;border:0;border-radius:4px;background:#14161a';
+const FRAME_HOST = 'sse-soundboard-host';
+
 /** The iframe that hosts the same page as the repository's audition.html. */
-const frameHtml = () => `<iframe
-    src="${auditionUrl()}"
-    title="SSE Soundboard"
-    allow="autoplay"
-    style="width:100%;height:75vh;min-height:520px;border:0;border-radius:4px;background:#14161a"
-  ></iframe>`;
+const frameHtml = () =>
+  `<iframe src="${auditionUrl()}" title="SSE Soundboard" allow="autoplay" style="${FRAME_STYLE}"></iframe>`;
 
 /**
- * A DIV around the frame, for DialogV2: v14 sanitizes string content without a user and would
- * sandbox the iframe without allow-scripts; a DIV element is passed through as it is.
+ * The frame as an element, appended after the window is rendered. v14 cleans a DialogV2's string
+ * content without a user and would sandbox its iframes without allow-scripts; a frame created here
+ * never passes through the sanitizer.
  */
 function frameElement() {
-  const div = document.createElement('div');
-  div.innerHTML = frameHtml();
-  return div;
+  const frame = document.createElement('iframe');
+  frame.src = auditionUrl();
+  frame.title = 'SSE Soundboard';
+  frame.allow = 'autoplay';
+  frame.style.cssText = FRAME_STYLE;
+  return frame;
+}
+
+/** Puts the frame in the rendered window, replacing the fallback link. */
+function mountFrame(app) {
+  const element = app?.element;
+  const host =
+    element?.querySelector(`.${FRAME_HOST}`) ??
+    element?.querySelector('.dialog-content') ??
+    element?.querySelector('.window-content');
+  if (!host) return false;
+  host.replaceChildren(frameElement());
+  return true;
 }
 
 /**
@@ -40,7 +55,8 @@ export function openSoundboard() {
     const dialog = new V2({
       window: { title: 'SSE Soundboard', resizable: true },
       position: { width, height },
-      content: frameElement(),
+      // A harmless host: the frame is mounted after render, so no sanitizer touches it
+      content: `<div class="${FRAME_HOST}"><p class="notes"><a href="${auditionUrl()}" target="_blank" rel="noopener">Open in a new tab</a></p></div>`,
       buttons: [
         {
           action: 'close',
@@ -50,7 +66,7 @@ export function openSoundboard() {
         }
       ]
     });
-    dialog.render({ force: true });
+    dialog.render({ force: true }).then(() => mountFrame(dialog));
     return dialog;
   }
 
