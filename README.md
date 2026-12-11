@@ -7,7 +7,7 @@ back to the page and archive it came from.
 
 - **832 sounds**, 49 categories, ~27.1 MB
 - mono 44.1 kHz Ogg Vorbis, quality 4
-- one-shots peak-normalised to −2 dBFS, loops to −24 dBFS RMS
+- one-shots peak-normalised to −2 dBFS, loops to −24 dBFS RMS, AI speech/glitch capped at −20 LUFS
 - catalogue: [`audio-index.json`](audio-index.json) · vocabulary: [`tags.json`](tags.json) · sources: [`sources.json`](sources.json) · proof: [`provenance/`](provenance/)
 
 ## Listen to it

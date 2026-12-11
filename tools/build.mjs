@@ -6,7 +6,8 @@
  * the data the system reads later (role, theme, damage type, weapon kind, tech tier, loop…).
  *
  * The source files are processed to mono 44.1 kHz Vorbis. One-shots are peak-normalised to -2 dBFS,
- * loops to -24 dBFS RMS (never above -2 peak), trimmed (one-shots) or faded and left long (loops).
+ * loops to -24 dBFS RMS (never above -2 peak), and the dense AI category is capped at -20 LUFS.
+ * One-shots are trimmed and loops are faded and left long.
  * The catalogue records the measured levels, the duration, the hash of the built file and the hash of
  * the source it came from.
  *
@@ -123,7 +124,8 @@ function group({
   start = null,
   seconds = null,
   slice = '',
-  labelFormat = ''
+  labelFormat = '',
+  maxLufs = null
 }) {
   files.forEach((file, index) => {
     const source = typeof file === 'string' ? file : file.file;
@@ -149,7 +151,9 @@ function group({
       fadeMs,
       start,
       seconds,
-      slice
+      slice,
+      // AI speech/glitch is dense and can sit 10-15 LU louder than the rest at the same peak.
+      maxLufs: maxLufs ?? (category === 'ai' ? -20 : null)
     });
   });
 }
@@ -1904,6 +1908,21 @@ function normalize(entry, wav) {
   return out;
 }
 
+/**
+ * Caps perceived loudness (integrated LUFS) without boosting. Peak/RMS normalisation alone lets a
+ * dense, heavily compressed clip feel much louder than its peak suggests.
+ */
+function capLoudness(entry, wav) {
+  if (entry.maxLufs == null) return wav;
+  const loud = measure(wav);
+  if (!Number.isFinite(loud.lufs) || loud.lufs <= entry.maxLufs) return wav;
+  const gain = entry.maxLufs - loud.lufs;
+  const out = path.join(TMP, `${entry.id}.lufs.wav`);
+  run('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-af', `volume=${gain.toFixed(2)}dB`, '-ac', '1', '-ar', '44100', out]);
+  fs.rmSync(wav, { force: true });
+  return out;
+}
+
 function encode(entry, wav) {
   const seconds = Number(probe(wav));
   const out = path.join(AUDIO, `${entry.category}/${entry.name}_${String(entry.variant).padStart(2, '0')}.ogg`);
@@ -1976,7 +1995,7 @@ function main() {
       entry.start = window.start;
       entry.seconds = window.seconds;
     }
-    const processed = normalize(entry, toWav(entry, source));
+    const processed = capLoudness(entry, normalize(entry, toWav(entry, source)));
     const ogg = encode(entry, processed);
     const relative = path.relative(ROOT, ogg).split(path.sep).join('/');
     const fileBytes = fs.readFileSync(ogg);
