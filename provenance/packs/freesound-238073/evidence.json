@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Noisy Nightmare Drone.wav",
+  "slug": "freesound-238073",
+  "author": "reacthor",
+  "page": "https://freesound.org/people/reacthor/sounds/238073/",
+  "fileUrl": "https://cdn.freesound.org/previews/238/238073_2092908-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/238073.mp3",
+  "bytes": 830108,
+  "sha256": "e2bcc9056960ee6d49565e6d399cf08025f24b87316339a1daf1330b20da2c67",
+  "pageSnapshot": "provenance/packs/freesound-238073/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

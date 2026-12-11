@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: JM_FX_Fireball 02",
+  "slug": "freesound-fireball-jm",
+  "author": "Julien_Matthey",
+  "page": "https://freesound.org/people/Julien_Matthey/sounds/346917/",
+  "fileUrl": "https://cdn.freesound.org/previews/346/346917_1535323-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/346917.mp3",
+  "bytes": 42792,
+  "sha256": "f38422b49d672328079f67051813cd133b2fa1adbbe6b3f1b8665d566f356db1",
+  "pageSnapshot": "provenance/packs/freesound-fireball-jm/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

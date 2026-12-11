@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Crowd cheer 2.wav",
+  "slug": "freesound-346689",
+  "author": "deleted_user_2104797",
+  "page": "https://freesound.org/people/deleted_user_2104797/sounds/346689/",
+  "fileUrl": "https://cdn.freesound.org/previews/346/346689_2104797-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/346689.mp3",
+  "bytes": 583104,
+  "sha256": "7c3375d4282dc0358ad440aba89434c44a2299d5555c22d77f33f63d07750e05",
+  "pageSnapshot": "provenance/packs/freesound-346689/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

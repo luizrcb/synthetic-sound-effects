@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: PianoDream",
+  "slug": "freesound-657367",
+  "author": "gmortizwavs",
+  "page": "https://freesound.org/people/gmortizwavs/sounds/657367/",
+  "fileUrl": "https://cdn.freesound.org/previews/657/657367_6603437-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/657367.mp3",
+  "bytes": 144552,
+  "sha256": "515e0cbbe89d3cc439187abf771a5f6290b1485d77a323f0bd8a9910ebc42608",
+  "pageSnapshot": "provenance/packs/freesound-657367/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

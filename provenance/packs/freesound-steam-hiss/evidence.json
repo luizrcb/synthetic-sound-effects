@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Steam",
+  "slug": "freesound-steam-hiss",
+  "author": "SukritSen",
+  "page": "https://freesound.org/people/SukritSen/sounds/398077/",
+  "fileUrl": "https://cdn.freesound.org/previews/398/398077_6996854-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/398077.mp3",
+  "bytes": 96336,
+  "sha256": "29fbe8960ac06a4d5b058e812e1c3a0c6a1f36b06c28d31d83058de4c92eb674",
+  "pageSnapshot": "provenance/packs/freesound-steam-hiss/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

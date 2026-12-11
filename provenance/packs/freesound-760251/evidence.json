@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Vampire fangs coming out and clicking",
+  "slug": "freesound-760251",
+  "author": "Cerise_Virtuelle",
+  "page": "https://freesound.org/people/Cerise_Virtuelle/sounds/760251/",
+  "fileUrl": "https://cdn.freesound.org/previews/760/760251_16331384-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/760251.mp3",
+  "bytes": 36363,
+  "sha256": "1bd6f94ca452c0933287071abfcd916a17b00be1e50da361e37acdc9fdbc38f6",
+  "pageSnapshot": "provenance/packs/freesound-760251/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

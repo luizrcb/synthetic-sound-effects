@@ -1,0 +1,21 @@
+{
+  "pack": "Ogazuhl sound effects (yd)",
+  "slug": "yd-ogazuhl",
+  "author": "yd",
+  "page": "https://opengameart.org/content/ogazuhl-sound-effects",
+  "fileUrl": "https://opengameart.org/sites/default/files/ogazuhl_sndfx.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/ogazuhl.zip",
+  "bytes": 1136773,
+  "sha256": "fffc38a60edee2541962a9ead3b2bcb90a3c167c71724b22264d6996d155b3f8",
+  "pageSnapshot": "provenance/packs/yd-ogazuhl/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "All CC0 - Uploader: yd"
+  ],
+  "licenceFileInside": null
+}

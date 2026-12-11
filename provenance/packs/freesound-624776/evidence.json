@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Pouring water into a mug",
+  "slug": "freesound-624776",
+  "author": "augustclaire2211",
+  "page": "https://freesound.org/people/augustclaire2211/sounds/624776/",
+  "fileUrl": "https://cdn.freesound.org/previews/624/624776_12041996-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/624776.mp3",
+  "bytes": 211161,
+  "sha256": "87c9a2b9cb67b702d99ede21b8e9f0db49517718119c0995a7a4f1a61d6cbdf4",
+  "pageSnapshot": "provenance/packs/freesound-624776/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

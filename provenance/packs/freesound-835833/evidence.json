@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: wine-glasses-clinking",
+  "slug": "freesound-835833",
+  "author": "BogumilaMerc",
+  "page": "https://freesound.org/people/BogumilaMerc/sounds/835833/",
+  "fileUrl": "https://cdn.freesound.org/previews/835/835833_18186550-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/835833.mp3",
+  "bytes": 16608,
+  "sha256": "3beed626b386428673b521013684633cd695e1f3cd151c1989177bad51e446f3",
+  "pageSnapshot": "provenance/packs/freesound-835833/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

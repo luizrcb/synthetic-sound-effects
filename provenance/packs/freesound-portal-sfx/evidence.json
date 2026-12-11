@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Portal SFX",
+  "slug": "freesound-portal-sfx",
+  "author": "hedonfire",
+  "page": "https://freesound.org/people/hedonfire/sounds/647448/",
+  "fileUrl": "https://cdn.freesound.org/previews/647/647448_12409941-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/647448.mp3",
+  "bytes": 555888,
+  "sha256": "95c97b83f091fc2cf9dc1e2fe960d9fa7cd6aa3ff25e57b99c47b3ab67decc03",
+  "pageSnapshot": "provenance/packs/freesound-portal-sfx/page.html",
+  "licenceLines": [
+    "All my recordings are uploaded to public domain, free to use without credit. If you want to make a donation or buy me a coffee, I'd appreciate it ^.^",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

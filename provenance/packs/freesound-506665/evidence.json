@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Wood Creak Single V10",
+  "slug": "freesound-506665",
+  "author": "Rudmer_Rotteveel",
+  "page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/506665/",
+  "fileUrl": "https://cdn.freesound.org/previews/506/506665_4921277-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/506665.mp3",
+  "bytes": 25982,
+  "sha256": "11975c80e5dcf3937eded1a4b31927061fb632d925e8118af4de3f6e96d51306",
+  "pageSnapshot": "provenance/packs/freesound-506665/page.html",
+  "licenceLines": [
+    "CC0, so no need to give credit. If you want, let me know what you used the sounds for as I really like hearing about other people's projects :)",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Ooh Fantasy deep Vocal Fantasy Ambient SFX 20200929.wav",
+  "slug": "freesound-537087",
+  "author": "szegvari",
+  "page": "https://freesound.org/people/szegvari/sounds/537087/",
+  "fileUrl": "https://cdn.freesound.org/previews/537/537087_2282212-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/537087.mp3",
+  "bytes": 250023,
+  "sha256": "a4aa4c1a32b3e1ff0de49a21e56bcdc08d46e32845571e7f2f4966305ddc652f",
+  "pageSnapshot": "provenance/packs/freesound-537087/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

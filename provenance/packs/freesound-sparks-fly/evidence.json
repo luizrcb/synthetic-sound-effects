@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: SparksFly8",
+  "slug": "freesound-sparks-fly",
+  "author": "_bliind",
+  "page": "https://freesound.org/people/_bliind/sounds/524589/",
+  "fileUrl": "https://cdn.freesound.org/previews/524/524589_2329414-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/524589.mp3",
+  "bytes": 62688,
+  "sha256": "82c25430031e22fc6da10c2f72b26aa1da8050696bfbd7b5e90a1f5f58737c5e",
+  "pageSnapshot": "provenance/packs/freesound-sparks-fly/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

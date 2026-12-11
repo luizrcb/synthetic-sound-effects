@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Wood Creak.wav",
+  "slug": "freesound-346140",
+  "author": "claretcanelon",
+  "page": "https://freesound.org/people/claretcanelon/sounds/346140/",
+  "fileUrl": "https://cdn.freesound.org/previews/346/346140_1096807-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/346140.mp3",
+  "bytes": 609600,
+  "sha256": "63c521d9b6a1c7a32323ea9f6f59cce2f2aed41f5c0b252e21bdbab611d9126a",
+  "pageSnapshot": "provenance/packs/freesound-346140/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

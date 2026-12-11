@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Mech Power-up",
+  "slug": "freesound-557593",
+  "author": "Breviceps",
+  "page": "https://freesound.org/people/Breviceps/sounds/557593/",
+  "fileUrl": "https://cdn.freesound.org/previews/557/557593_9159316-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/557593.mp3",
+  "bytes": 88260,
+  "sha256": "dc14acfa6004203f2666784d2228454ded6733130d202c901f65a451db371e04",
+  "pageSnapshot": "provenance/packs/freesound-557593/page.html",
+  "licenceLines": [
+    "As always: My sounds are Public Domain (CC0) and for everyone to use.",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

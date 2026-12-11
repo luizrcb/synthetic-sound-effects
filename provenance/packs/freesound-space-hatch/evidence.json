@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: door, open, space hatch, hydraulic",
+  "slug": "freesound-space-hatch",
+  "author": "pointparkcinema",
+  "page": "https://freesound.org/people/pointparkcinema/sounds/402500/",
+  "fileUrl": "https://cdn.freesound.org/previews/402/402500_7237186-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/402500.mp3",
+  "bytes": 47712,
+  "sha256": "518de55669c655d2172698bd13c15b26f4d67a6457fdeb19856b71fd2720db8f",
+  "pageSnapshot": "provenance/packs/freesound-space-hatch/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

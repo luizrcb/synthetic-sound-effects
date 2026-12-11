@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Air (or steam) pressure release",
+  "slug": "freesound-steam-release",
+  "author": "brunoboselli",
+  "page": "https://freesound.org/people/brunoboselli/sounds/457294/",
+  "fileUrl": "https://cdn.freesound.org/previews/457/457294_300738-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/457294.mp3",
+  "bytes": 405723,
+  "sha256": "c515dc4a80d13b85576862a3af25e8dcb98209998f80a19fb5575a43de2d39e9",
+  "pageSnapshot": "provenance/packs/freesound-steam-release/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

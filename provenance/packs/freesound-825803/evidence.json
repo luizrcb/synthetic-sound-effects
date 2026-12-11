@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Glass Bottle Shatter",
+  "slug": "freesound-825803",
+  "author": "decadylan",
+  "page": "https://freesound.org/people/decadylan/sounds/825803/",
+  "fileUrl": "https://cdn.freesound.org/previews/825/825803_17840216-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/825803.mp3",
+  "bytes": 36946,
+  "sha256": "28b3f7bc6d03584d9276a5676686248ed3c5654385918d63d84613713ae191fc",
+  "pageSnapshot": "provenance/packs/freesound-825803/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

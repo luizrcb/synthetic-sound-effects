@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Ice Magic Arrow_type 01",
+  "slug": "freesound-ice-arrow",
+  "author": "lotteria001",
+  "page": "https://freesound.org/people/lotteria001/sounds/709888/",
+  "fileUrl": "https://cdn.freesound.org/previews/709/709888_4690400-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/709888.mp3",
+  "bytes": 56352,
+  "sha256": "171667da1f5564c3bfcea4c234d88fd8815367fb65122db04f70f28543c0d5aa",
+  "pageSnapshot": "provenance/packs/freesound-ice-arrow/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: UI click",
+  "slug": "freesound-488534",
+  "author": "Ranner",
+  "page": "https://freesound.org/people/Ranner/sounds/488534/",
+  "fileUrl": "https://cdn.freesound.org/previews/488/488534_5382295-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/488534.mp3",
+  "bytes": 17014,
+  "sha256": "935eacff4e0011927efb57975b609e8c14893ce11a2c5505aab0289e289fc390",
+  "pageSnapshot": "provenance/packs/freesound-488534/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

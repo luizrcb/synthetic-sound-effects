@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: MOTRSrvo_Robotic Servo Short Arm Movement",
+  "slug": "freesound-servo-arm",
+  "author": "harrisonlace",
+  "page": "https://freesound.org/people/harrisonlace/sounds/875419/",
+  "fileUrl": "https://cdn.freesound.org/previews/875/875419_9839964-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/875419.mp3",
+  "bytes": 27342,
+  "sha256": "daf902dfd8093f408a973832c663f2c0907b51a3a7ee591b9728cb2bdf9698a9",
+  "pageSnapshot": "provenance/packs/freesound-servo-arm/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

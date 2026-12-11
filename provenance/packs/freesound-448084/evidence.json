@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Cute Kitten Meow",
+  "slug": "freesound-448084",
+  "author": "Breviceps",
+  "page": "https://freesound.org/people/Breviceps/sounds/448084/",
+  "fileUrl": "https://cdn.freesound.org/previews/448/448084_9159316-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/448084.mp3",
+  "bytes": 16490,
+  "sha256": "78eaf5b601a30543905418c53a61df5e53dd93c3dfee5f7c06ae1db11876e844",
+  "pageSnapshot": "provenance/packs/freesound-448084/page.html",
+  "licenceLines": [
+    "As always: My sounds are Public Domain (CC0) and for everyone to use.",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

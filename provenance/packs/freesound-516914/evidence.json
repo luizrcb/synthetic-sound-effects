@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Explosion, Medium Blast",
+  "slug": "freesound-516914",
+  "author": "Kinoton",
+  "page": "https://freesound.org/people/Kinoton/sounds/516914/",
+  "fileUrl": "https://cdn.freesound.org/previews/516/516914_2247456-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/516914.mp3",
+  "bytes": 118632,
+  "sha256": "da9731967a5c6c02766f0a7f6497ed29e090181af02679d2f6a6b2ad3bcae5fa",
+  "pageSnapshot": "provenance/packs/freesound-516914/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: iceSpell",
+  "slug": "freesound-ice-spell",
+  "author": "Relenzo2",
+  "page": "https://freesound.org/people/Relenzo2/sounds/160420/",
+  "fileUrl": "https://cdn.freesound.org/previews/160/160420_2319653-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/160420.mp3",
+  "bytes": 16075,
+  "sha256": "4fb22f4acaa1bf58e3b1e78f1e7eabc4553f873afedf6cd4a10050a1271e1669",
+  "pageSnapshot": "provenance/packs/freesound-ice-spell/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

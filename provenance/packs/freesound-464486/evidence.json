@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Male Grunting In Pain",
+  "slug": "freesound-464486",
+  "author": "elynch0901",
+  "page": "https://freesound.org/people/elynch0901/sounds/464486/",
+  "fileUrl": "https://cdn.freesound.org/previews/464/464486_4814007-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/464486.mp3",
+  "bytes": 12528,
+  "sha256": "ad2727f3bc69029b479e657b3daf4add0f2448a045d1664343ed056c88eb5b68",
+  "pageSnapshot": "provenance/packs/freesound-464486/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

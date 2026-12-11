@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Unreal Whispers",
+  "slug": "freesound-698722",
+  "author": "IENBA",
+  "page": "https://freesound.org/people/IENBA/sounds/698722/",
+  "fileUrl": "https://cdn.freesound.org/previews/698/698722_9616576-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/698722.mp3",
+  "bytes": 252202,
+  "sha256": "635959e2cf7332589bfc7a2e4d2890985e3e165286856fd0449faaa32ba68acb",
+  "pageSnapshot": "provenance/packs/freesound-698722/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

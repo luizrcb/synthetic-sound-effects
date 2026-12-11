@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Apple Bite",
+  "slug": "freesound-250106",
+  "author": "phatcorns",
+  "page": "https://freesound.org/people/phatcorns/sounds/250106/",
+  "fileUrl": "https://cdn.freesound.org/previews/250/250106_2772007-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/250106.mp3",
+  "bytes": 24676,
+  "sha256": "554ba26f1a767647a917e00534c984918bbac02ec4af58787e1ec784fbe9c204",
+  "pageSnapshot": "provenance/packs/freesound-250106/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

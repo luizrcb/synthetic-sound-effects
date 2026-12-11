@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Rain Ambience",
+  "slug": "freesound-735359",
+  "author": "bbrownmuse",
+  "page": "https://freesound.org/people/bbrownmuse/sounds/735359/",
+  "fileUrl": "https://cdn.freesound.org/previews/735/735359_15903677-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/735359.mp3",
+  "bytes": 1185696,
+  "sha256": "aa1095a092bd37b5a1aa4c903122f5b08d1cb83316b8a9943923dada7122a07f",
+  "pageSnapshot": "provenance/packs/freesound-735359/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

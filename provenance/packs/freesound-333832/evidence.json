@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Demonic Woman Scream.wav",
+  "slug": "freesound-333832",
+  "author": "nick121087",
+  "page": "https://freesound.org/people/nick121087/sounds/333832/",
+  "fileUrl": "https://cdn.freesound.org/previews/333/333832_3840537-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/333832.mp3",
+  "bytes": 98784,
+  "sha256": "41d739208ea5af992d3e8ef8191e98ee23d25c4c1def6ad8f2bc8dc0d5756020",
+  "pageSnapshot": "provenance/packs/freesound-333832/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

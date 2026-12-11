@@ -1,0 +1,20 @@
+{
+  "pack": "Electricity Game Sound Pack: ground hit (faxcorp)",
+  "slug": "faxcorp-electricity-groundhit",
+  "author": "faxcorp",
+  "page": "https://opengameart.org/content/electricity-game-sound-pack",
+  "fileUrl": "https://opengameart.org/sites/default/files/groundhit.wav",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/electricity-ground-hit.wav",
+  "bytes": 50304,
+  "sha256": "34b04cf82aa1323dbb241567b0b4a1b64669984670f42f155b552860a9554174",
+  "pageSnapshot": "provenance/packs/faxcorp-electricity-groundhit/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

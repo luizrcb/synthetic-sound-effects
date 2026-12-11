@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: apple - bite 01.wav",
+  "slug": "freesound-398756",
+  "author": "Anthousai",
+  "page": "https://freesound.org/people/Anthousai/sounds/398756/",
+  "fileUrl": "https://cdn.freesound.org/previews/398/398756_5923045-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/398756.mp3",
+  "bytes": 52032,
+  "sha256": "95a330ee74e126ed2578488fdc97869362620fbff17e3c04ab8b440ffffe975c",
+  "pageSnapshot": "provenance/packs/freesound-398756/page.html",
+  "licenceLines": [
+    "This is what it's all about - HQ, CC0 - THANK YOU!",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

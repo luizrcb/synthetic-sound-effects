@@ -1,0 +1,20 @@
+{
+  "pack": "Electricity Game Sound Pack: teleport (faxcorp)",
+  "slug": "faxcorp-electricity-teleport",
+  "author": "faxcorp",
+  "page": "https://opengameart.org/content/electricity-game-sound-pack",
+  "fileUrl": "https://opengameart.org/sites/default/files/teleport_1.wav",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/electricity-teleport.wav",
+  "bytes": 138768,
+  "sha256": "93d6e931e26b93827a8980a21f203d8ca9d03ccc6dc19129e3241b900c11de49",
+  "pageSnapshot": "provenance/packs/faxcorp-electricity-teleport/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

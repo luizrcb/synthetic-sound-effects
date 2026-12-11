@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Cat's short purr",
+  "slug": "freesound-528949",
+  "author": "fthgurdy",
+  "page": "https://freesound.org/people/fthgurdy/sounds/528949/",
+  "fileUrl": "https://cdn.freesound.org/previews/528/528949_3302313-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/528949.mp3",
+  "bytes": 45974,
+  "sha256": "032b3c039c2bb87ef574fddf3946ce0bfb2ce65dc71b089fb9a5f6a17468f669",
+  "pageSnapshot": "provenance/packs/freesound-528949/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

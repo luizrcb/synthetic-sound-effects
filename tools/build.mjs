@@ -10,7 +10,8 @@
  * The catalogue records the measured levels, the duration, the hash of the built file and the hash of
  * the source it came from.
  *
- *   node tools/build.mjs
+ *   node tools/build.mjs                 # all entries
+ *   node tools/build.mjs fire water      # only these categories (or `category.group`)
  */
 
 import fs from 'node:fs';
@@ -19,6 +20,10 @@ import crypto from 'node:crypto';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { facetsOf, groupsOf, flatTags } from './lib/tags.mjs';
+import { extraGroups } from './extra-groups.mjs';
+import { shortGroups } from './short-groups.mjs';
+import { packGroups } from './pack-groups.mjs';
+import { packShortGroups } from './pack-short-groups.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SCRATCH = path.join(ROOT, '_scratch', 'packs');
@@ -45,8 +50,43 @@ const PACK_DIRS = {
   'freesound-geiger-med': path.join(ROOT, 'raw', 'freesound'),
   'freesound-geiger-extreme': path.join(ROOT, 'raw', 'freesound'),
   'freesound-geiger-bg': path.join(ROOT, 'raw', 'freesound'),
-  'freesound-geiger-hotspot': path.join(ROOT, 'raw', 'freesound')
+  'freesound-geiger-hotspot': path.join(ROOT, 'raw', 'freesound'),
+  'rduck-80-rpg': path.join(SCRATCH, 'rduck-80-rpg'),
+  'rduck-40-water': path.join(SCRATCH, 'rduck-40-water'),
+  'qubodup-bottle': path.join(SCRATCH, 'qubodup-bottle'),
+  'bart-ice-spells': path.join(SCRATCH, 'bart-ice-spells'),
+  'ignasd-wind': path.join(SCRATCH, 'ignasd-wind'),
+  'qubodup-power-drain': path.join(SCRATCH, 'qubodup-power-drain'),
+  'yd-ogazuhl': path.join(SCRATCH, 'yd-ogazuhl'),
+  'funnydude-light-switch': path.join(SCRATCH, 'funnydude-light-switch'),
+  'themightyglider-catching-fire': path.join(ROOT, 'raw'),
+  'artisticdude-freeze': path.join(ROOT, 'raw'),
+  'pagdev-fireplace': path.join(ROOT, 'raw'),
+  'antumdeluge-fire-crackling': path.join(ROOT, 'raw'),
+  'remaxim-short-wind': path.join(ROOT, 'raw'),
+  'faxcorp-electricity-charge': path.join(ROOT, 'raw'),
+  'faxcorp-electricity-start': path.join(ROOT, 'raw'),
+  'faxcorp-electricity-hit': path.join(ROOT, 'raw'),
+  'faxcorp-electricity-groundhit': path.join(ROOT, 'raw'),
+  'faxcorp-electricity-crackle': path.join(ROOT, 'raw'),
+  'faxcorp-electricity-powerup': path.join(ROOT, 'raw'),
+  'faxcorp-electricity-powerdown': path.join(ROOT, 'raw'),
+  'faxcorp-electricity-shield': path.join(ROOT, 'raw'),
+  'faxcorp-electricity-teleport': path.join(ROOT, 'raw'),
+  'themightyglider-buzz': path.join(ROOT, 'raw'),
+  'jaggedstone-magic-1': path.join(ROOT, 'raw'),
+  'jaggedstone-magic-2': path.join(ROOT, 'raw'),
+  'jaggedstone-magic-4': path.join(ROOT, 'raw'),
+  'jaggedstone-magic-5': path.join(ROOT, 'raw')
 };
+
+// Freesound previews (and any other single-file source) live under raw/; derive their pack
+// directory from the recorded archive path instead of listing every slug by hand.
+for (const source of SOURCES) {
+  if (!PACK_DIRS[source.slug] && source.archive?.startsWith('raw/')) {
+    PACK_DIRS[source.slug] = path.join(ROOT, path.dirname(source.archive));
+  }
+}
 
 /** The archive each single-file source was taken from, relative to the repository root. */
 const PACK_ARCHIVE = Object.fromEntries(SOURCES.map(source => [source.slug, source.archive]));
@@ -86,9 +126,10 @@ function group({
   labelFormat = ''
 }) {
   files.forEach((file, index) => {
+    const source = typeof file === 'string' ? file : file.file;
     entries.push({
-      pack,
-      source: file,
+      pack: typeof file === 'string' ? pack : file.pack ?? pack,
+      source,
       category,
       name,
       variant: index + 1,
@@ -843,6 +884,938 @@ group({
   labelFormat: 'Teleport {n}'
 });
 
+/* ------------------------------ potion ------------------------------ */
+
+group({
+  pack: 'qubodup-bottle',
+  category: 'potion',
+  name: 'uncork',
+  files: [
+    'qubodup-bottle-and-drink-sounds/bottle-open-01.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-open-02.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-open-03.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-open-04.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-open-05.flac'
+  ],
+  role: 'apply',
+  theme: 'arcane',
+  gainDb: -1,
+  tags: ['potion', 'bottle', 'uncork', 'cork', 'open', 'liquid'],
+  labelFormat: 'Potion uncork {n}'
+});
+group({
+  pack: 'qubodup-bottle',
+  category: 'potion',
+  name: 'cork',
+  files: [
+    'qubodup-bottle-and-drink-sounds/bottle-close-01.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-close-02.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-close-03.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-close-04.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-close-05.flac'
+  ],
+  role: 'apply',
+  theme: 'arcane',
+  gainDb: -1,
+  tags: ['potion', 'bottle', 'cork', 'close', 'liquid'],
+  labelFormat: 'Potion cork {n}'
+});
+group({
+  pack: 'qubodup-bottle',
+  category: 'potion',
+  name: 'shake',
+  files: [
+    'qubodup-bottle-and-drink-sounds/bottle-shake-05.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-shake-06.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-shake-07.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-shake-08.flac',
+    'qubodup-bottle-and-drink-sounds/bottle-shake-10.flac'
+  ],
+  role: 'apply',
+  theme: 'arcane',
+  gainDb: -2,
+  tags: ['potion', 'bottle', 'shake', 'mix', 'brew', 'liquid'],
+  labelFormat: 'Potion shake {n}'
+});
+group({
+  pack: 'qubodup-bottle',
+  category: 'potion',
+  name: 'drink',
+  files: [
+    'qubodup-bottle-and-drink-sounds/swallow-01.flac',
+    'qubodup-bottle-and-drink-sounds/swallow-02.flac',
+    'qubodup-bottle-and-drink-sounds/swallow-03.flac',
+    'qubodup-bottle-and-drink-sounds/swallow-04.flac',
+    'qubodup-bottle-and-drink-sounds/swallow-05.flac'
+  ],
+  role: 'apply',
+  theme: 'arcane',
+  gainDb: -1,
+  tags: ['potion', 'drink', 'swallow', 'gulp', 'liquid'],
+  labelFormat: 'Potion drink {n}'
+});
+
+/* ------------------------------ fire ------------------------------ */
+
+group({
+  pack: 'rduck-80-rpg',
+  category: 'fire',
+  name: 'burst',
+  files: [
+    'spell_fire_01.ogg',
+    'spell_fire_02.ogg',
+    'spell_fire_03.ogg',
+    'spell_fire_04.ogg',
+    'spell_fire_05.ogg',
+    'spell_fire_06.ogg',
+    'spell_fire_07.ogg'
+  ],
+  role: 'cast',
+  theme: 'fire',
+  damageType: 'fire',
+  gainDb: 0,
+  tags: ['fire', 'spell', 'burst', 'flame', 'burn'],
+  labelFormat: 'Fire burst {n}'
+});
+group({
+  pack: 'antumdeluge-fire-crackling',
+  category: 'fire',
+  name: 'crackle',
+  files: ['fire-crackling.ogg'],
+  role: 'ambient',
+  theme: 'fire',
+  gainDb: -4,
+  tags: ['fire', 'crackle', 'flame', 'burn', 'ambient'],
+  label: 'Fire crackle'
+});
+group({
+  pack: 'pagdev-fireplace',
+  category: 'fire',
+  name: 'loop',
+  files: ['fireplace-loop.wav', 'fireplace-loop.wav'],
+  role: 'loop',
+  theme: 'fire',
+  loop: true,
+  gainDb: -9,
+  start: [2, 14],
+  seconds: 12,
+  tags: ['fire', 'fireplace', 'campfire', 'loop', 'ambient'],
+  labelFormat: 'Fireplace loop {n}'
+});
+/* ------------------------------ light ------------------------------ */
+
+group({
+  pack: 'yd-ogazuhl',
+  category: 'light',
+  name: 'torch',
+  files: ['ogazuhl_sndfx/torchBurning.ogg', 'ogazuhl_sndfx/torchBurning.ogg'],
+  role: 'loop',
+  theme: 'fire',
+  loop: true,
+  gainDb: 0,
+  start: [5, 50],
+  seconds: 12,
+  tags: ['light', 'torch', 'lantern', 'flame', 'loop', 'ambient'],
+  labelFormat: 'Torch loop {n}'
+});
+group({
+  pack: 'yd-ogazuhl',
+  category: 'light',
+  name: 'lantern',
+  files: ['ogazuhl_sndfx/torchBurning.ogg', 'ogazuhl_sndfx/torchBurning.ogg'],
+  role: 'loop',
+  theme: 'fire',
+  loop: true,
+  gainDb: 0,
+  start: [20, 70],
+  seconds: 12,
+  tags: ['light', 'lantern', 'torch', 'flame', 'loop', 'ambient'],
+  labelFormat: 'Lantern loop {n}'
+});
+group({
+  pack: 'funnydude-light-switch',
+  category: 'light',
+  name: 'lamp_on',
+  files: ['light_switch_turn_on.mp3'],
+  role: 'moment',
+  theme: 'tech',
+  gainDb: 0,
+  trim: false,
+  tags: ['light', 'lamp', 'switch', 'on', 'electric'],
+  label: 'Lamp on'
+});
+group({
+  pack: 'funnydude-light-switch',
+  category: 'light',
+  name: 'lamp_off',
+  files: ['light_switch_turn_off.mp3'],
+  role: 'moment',
+  theme: 'tech',
+  gainDb: 0,
+  trim: false,
+  tags: ['light', 'lamp', 'switch', 'off', 'electric'],
+  label: 'Lamp off'
+});
+group({
+  pack: 'themightyglider-catching-fire',
+  category: 'light',
+  name: 'ignite',
+  files: ['catching-fire.ogg'],
+  role: 'moment',
+  theme: 'fire',
+  gainDb: 0,
+  tags: ['light', 'ignite', 'flame', 'fire', 'match'],
+  label: 'Ignite'
+});
+
+/* ------------------------------ water ------------------------------ */
+
+group({
+  pack: 'rduck-40-water',
+  category: 'water',
+  name: 'splash',
+  files: ['splash_01.ogg', 'splash_02.ogg', 'splash_03.ogg', 'splash_04.ogg', 'splash_05.ogg', 'splash_06.ogg'],
+  role: 'impact',
+  theme: 'water',
+  gainDb: -1,
+  tags: ['water', 'splash', 'impact', 'liquid', 'wet'],
+  labelFormat: 'Water splash {n}'
+});
+group({
+  pack: 'rduck-40-water',
+  category: 'water',
+  name: 'bubble',
+  files: ['bubble_01.ogg', 'bubble_02.ogg', 'bubble_03.ogg'],
+  role: 'ambient',
+  theme: 'water',
+  gainDb: -3,
+  tags: ['water', 'bubble', 'ambient', 'liquid'],
+  labelFormat: 'Water bubble {n}'
+});
+group({
+  pack: 'rduck-40-water',
+  category: 'water',
+  name: 'loop',
+  files: ['loop_water_01.ogg', 'loop_water_02.ogg', 'loop_water_03.ogg'],
+  role: 'loop',
+  theme: 'water',
+  loop: true,
+  gainDb: -9,
+  tags: ['water', 'stream', 'loop', 'ambient', 'liquid'],
+  labelFormat: 'Water loop {n}'
+});
+group({
+  pack: 'rduck-40-water',
+  category: 'water',
+  name: 'rain',
+  files: ['loop_rain.ogg'],
+  role: 'ambient',
+  theme: 'water',
+  loop: true,
+  gainDb: -10,
+  tags: ['water', 'rain', 'loop', 'ambient', 'weather'],
+  label: 'Rain loop'
+});
+
+/* ------------------------------ ice ------------------------------ */
+
+group({
+  pack: 'artisticdude-freeze',
+  category: 'ice',
+  name: 'freeze',
+  files: [
+    { pack: 'artisticdude-freeze', file: 'freeze-spell.wav' },
+    { pack: 'bart-ice-spells', file: 'coldsnap.wav' }
+  ],
+  role: 'cast',
+  theme: 'ice',
+  damageType: 'cold',
+  gainDb: 0,
+  tags: ['ice', 'freeze', 'cold', 'spell', 'snap'],
+  labelFormat: 'Freeze spell {n}'
+});
+group({
+  pack: 'bart-ice-spells',
+  category: 'ice',
+  name: 'shatter',
+  files: ['ice.wav'],
+  role: 'impact',
+  theme: 'ice',
+  damageType: 'cold',
+  gainDb: 0,
+  tags: ['ice', 'shatter', 'crack', 'cold', 'impact'],
+  label: 'Ice shatter'
+});
+
+/* ------------------------------ lightning ------------------------------ */
+
+group({
+  pack: 'faxcorp-electricity-charge',
+  category: 'lightning',
+  name: 'charge',
+  files: [
+    { pack: 'faxcorp-electricity-charge', file: 'electricity-charge.wav' },
+    { pack: 'faxcorp-electricity-start', file: 'electricity-charge-start.wav' }
+  ],
+  role: 'cast',
+  theme: 'electric',
+  damageType: 'electric',
+  gainDb: 0,
+  start: [0, 0],
+  seconds: 6,
+  tags: ['lightning', 'electric', 'charge', 'spell', 'energy'],
+  labelFormat: 'Lightning charge {n}'
+});
+group({
+  pack: 'faxcorp-electricity-hit',
+  category: 'lightning',
+  name: 'strike',
+  files: [
+    { pack: 'faxcorp-electricity-hit', file: 'electricity-hit.wav' },
+    { pack: 'faxcorp-electricity-groundhit', file: 'electricity-ground-hit.wav' }
+  ],
+  role: 'impact',
+  theme: 'electric',
+  damageType: 'electric',
+  gainDb: 0,
+  tags: ['lightning', 'strike', 'shock', 'electric', 'impact'],
+  labelFormat: 'Lightning strike {n}'
+});
+group({
+  pack: 'faxcorp-electricity-crackle',
+  category: 'lightning',
+  name: 'crackle',
+  files: [
+    { pack: 'faxcorp-electricity-crackle', file: 'electricity-crackle-loop.wav' },
+    { pack: 'themightyglider-buzz', file: 'electric-buzz.ogg' }
+  ],
+  role: 'ambient',
+  theme: 'electric',
+  damageType: 'electric',
+  gainDb: -2,
+  tags: ['lightning', 'crackle', 'buzz', 'electric', 'energy'],
+  labelFormat: 'Electric crackle {n}'
+});
+
+/* ------------------------------ air ------------------------------ */
+
+group({
+  pack: 'remaxim-short-wind',
+  category: 'air',
+  name: 'gust',
+  files: [
+    { pack: 'remaxim-short-wind', file: 'short-wind.wav' },
+    { pack: 'ignasd-wind', file: 'wind/Wind3.ogg' }
+  ],
+  role: 'cast',
+  theme: 'air',
+  gainDb: -2,
+  tags: ['air', 'wind', 'gust', 'whoosh', 'blow'],
+  labelFormat: 'Wind gust {n}'
+});
+group({
+  pack: 'ignasd-wind',
+  category: 'air',
+  name: 'loop',
+  files: ['wind/Wind.ogg', 'wind/Wind2.ogg'],
+  role: 'loop',
+  theme: 'air',
+  loop: true,
+  gainDb: -9,
+  tags: ['air', 'wind', 'loop', 'ambient', 'weather'],
+  labelFormat: 'Wind loop {n}'
+});
+
+/* ------------------------------ aura ------------------------------ */
+
+group({
+  pack: 'jaggedstone-magic-1',
+  category: 'aura',
+  name: 'shimmer',
+  files: [
+    { pack: 'jaggedstone-magic-1', file: 'magical-1.ogg' },
+    { pack: 'jaggedstone-magic-2', file: 'magical-2.ogg' }
+  ],
+  role: 'apply',
+  theme: 'arcane',
+  gainDb: -2,
+  tags: ['aura', 'magic', 'shimmer', 'buff', 'spell'],
+  labelFormat: 'Aura shimmer {n}'
+});
+group({
+  pack: 'jaggedstone-magic-4',
+  category: 'aura',
+  name: 'pulse',
+  files: [
+    { pack: 'jaggedstone-magic-4', file: 'magical-4.ogg' },
+    { pack: 'jaggedstone-magic-5', file: 'magical-5.ogg' }
+  ],
+  role: 'cast',
+  theme: 'arcane',
+  gainDb: -1,
+  tags: ['aura', 'magic', 'pulse', 'spell', 'energy'],
+  labelFormat: 'Aura pulse {n}'
+});
+group({
+  pack: 'qubodup-power-drain',
+  category: 'aura',
+  name: 'drain',
+  files: ['qubodup-PowerDrain/ogg/qubodup-PowerDrain.ogg'],
+  role: 'apply',
+  theme: 'arcane',
+  damageType: 'necrotic',
+  gainDb: 0,
+  tags: ['aura', 'drain', 'necrotic', 'debuff', 'magic'],
+  label: 'Aura drain'
+});
+
+/* ------------------------------ shapeshift ------------------------------ */
+
+group({
+  pack: 'rduck-80-rpg',
+  category: 'shapeshift',
+  name: 'morph',
+  files: ['spell_01.ogg', 'spell_02.ogg'],
+  role: 'apply',
+  theme: 'nature',
+  gainDb: -1,
+  tags: ['shapeshift', 'morph', 'transform', 'polymorph', 'magic'],
+  labelFormat: 'Shapeshift {n}'
+});
+group({
+  pack: 'rduck-80-rpg',
+  category: 'shapeshift',
+  name: 'squelch',
+  files: [
+    'creature_slime_01.ogg',
+    'creature_slime_02.ogg',
+    'creature_slime_03.ogg',
+    'creature_slime_04.ogg'
+  ],
+  role: 'apply',
+  theme: 'acid',
+  gainDb: -1,
+  tags: ['shapeshift', 'slime', 'squelch', 'flesh', 'transform'],
+  labelFormat: 'Shapeshift squelch {n}'
+});
+group({
+  pack: 'rduck-40-water',
+  category: 'shapeshift',
+  name: 'ooze',
+  files: ['slime_01.ogg', 'slime_02.ogg', 'slime_03.ogg'],
+  role: 'apply',
+  theme: 'acid',
+  gainDb: -1,
+  tags: ['shapeshift', 'slime', 'ooze', 'goo', 'flesh'],
+  labelFormat: 'Shapeshift ooze {n}'
+});
+
+/* ------------------------------ technomagic ------------------------------ */
+
+group({
+  pack: 'faxcorp-electricity-powerup',
+  category: 'technomagic',
+  name: 'surge',
+  files: [
+    { pack: 'faxcorp-electricity-powerup', file: 'electricity-power-up.wav' },
+    { pack: 'faxcorp-electricity-powerdown', file: 'electricity-power-down.wav' }
+  ],
+  role: 'apply',
+  theme: 'electric',
+  damageType: 'electric',
+  gainDb: 0,
+  tags: ['technomagic', 'surge', 'power', 'electric', 'energy'],
+  labelFormat: 'Technomagic surge {n}'
+});
+group({
+  pack: 'faxcorp-electricity-shield',
+  category: 'technomagic',
+  name: 'shield',
+  files: ['electricity-shield-loop.wav'],
+  role: 'apply',
+  theme: 'electric',
+  gainDb: -2,
+  tags: ['technomagic', 'shield', 'barrier', 'electric', 'buff'],
+  label: 'Technomagic shield'
+});
+group({
+  pack: 'faxcorp-electricity-teleport',
+  category: 'technomagic',
+  name: 'teleport',
+  files: ['electricity-teleport.wav'],
+  role: 'moment',
+  moment: 'recall',
+  theme: 'electric',
+  gainDb: 0,
+  tags: ['technomagic', 'teleport', 'phase', 'electric', 'travel'],
+  label: 'Technomagic teleport'
+});
+
+/* ------------------------------ realistic energy ------------------------------ */
+
+group({
+  pack: 'freesound-mains-hum',
+  category: 'energy',
+  name: 'mains_hum',
+  files: ['733737.mp3'],
+  role: 'loop',
+  theme: 'electric',
+  loop: true,
+  gainDb: -6,
+  tags: ['hum', 'mains', 'electric', 'transformer', 'realistic', 'loop'],
+  label: 'Mains hum'
+});
+group({
+  pack: 'freesound-transformer-hum',
+  category: 'energy',
+  name: 'transformer',
+  files: ['648726.mp3'],
+  role: 'loop',
+  theme: 'electric',
+  loop: true,
+  gainDb: -6,
+  tags: ['hum', 'transformer', 'electric', 'industrial', 'realistic', 'loop'],
+  label: 'Transformer hum'
+});
+group({
+  pack: 'freesound-streetlamp-hum',
+  category: 'energy',
+  name: 'streetlamp',
+  files: ['637854.mp3'],
+  role: 'loop',
+  theme: 'electric',
+  loop: true,
+  gainDb: -8,
+  start: 10,
+  seconds: 12,
+  tags: ['hum', 'street lamp', 'electric', 'urban', 'realistic', 'loop'],
+  label: 'Street lamp hum'
+});
+group({
+  pack: 'freesound-tesla-coil',
+  category: 'energy',
+  name: 'tesla',
+  files: ['362975.mp3'],
+  role: 'ambient',
+  theme: 'electric',
+  loop: true,
+  gainDb: -6,
+  start: 5,
+  seconds: 12,
+  tags: ['tesla', 'arc', 'electric', 'high voltage', 'realistic', 'loop'],
+  label: 'Tesla coil'
+});
+group({
+  pack: 'freesound-hv-discharge',
+  category: 'energy',
+  name: 'discharge',
+  files: ['415962.mp3'],
+  role: 'impact',
+  theme: 'electric',
+  damageType: 'electric',
+  gainDb: 0,
+  tags: ['discharge', 'arc', 'electric', 'high voltage', 'impact', 'realistic'],
+  label: 'High-voltage discharge'
+});
+group({
+  pack: 'freesound-jacobs-ladder',
+  category: 'energy',
+  name: 'arc',
+  files: ['449013.mp3'],
+  role: 'loop',
+  theme: 'electric',
+  loop: true,
+  gainDb: -6,
+  start: 8,
+  seconds: 12,
+  tags: ['arc', 'jacobs ladder', 'electric', 'realistic', 'loop'],
+  label: 'Jacobs ladder arc'
+});
+group({
+  pack: 'freesound-electric-sparks',
+  category: 'energy',
+  name: 'sparks',
+  files: ['396470.mp3'],
+  role: 'impact',
+  theme: 'electric',
+  damageType: 'electric',
+  gainDb: -2,
+  tags: ['sparks', 'electric', 'impact', 'realistic'],
+  label: 'Electric sparks'
+});
+group({
+  pack: 'freesound-breaker-switch',
+  category: 'energy',
+  name: 'breaker',
+  files: ['131599.mp3'],
+  role: 'moment',
+  theme: 'electric',
+  gainDb: 0,
+  tags: ['breaker', 'switch', 'electric', 'power', 'realistic'],
+  label: 'Breaker switch'
+});
+group({
+  pack: 'freesound-rising-hum',
+  category: 'energy',
+  name: 'rising',
+  files: ['616084.mp3'],
+  role: 'cast',
+  theme: 'electric',
+  gainDb: -2,
+  start: 0,
+  seconds: 6,
+  tags: ['rising', 'hum', 'charge', 'electric', 'realistic'],
+  label: 'Rising electric hum'
+});
+group({
+  pack: 'freesound-tesla-hum',
+  category: 'energy',
+  name: 'arc_hum',
+  files: ['675760.mp3'],
+  role: 'loop',
+  theme: 'electric',
+  loop: true,
+  gainDb: -6,
+  start: 3,
+  seconds: 12,
+  tags: ['tesla', 'arc', 'hum', 'electric', 'realistic', 'loop'],
+  label: 'Tesla arc loop'
+});
+
+/* ------------------------------ realistic doors ------------------------------ */
+
+group({
+  pack: 'freesound-auto-door-mall',
+  category: 'door',
+  name: 'auto',
+  files: [
+    { pack: 'freesound-auto-door-mall', file: '232957.mp3' },
+    { pack: 'freesound-auto-door-glass', file: '369500.mp3' },
+    { pack: 'freesound-auto-door-campus', file: '377891.mp3' }
+  ],
+  role: 'moment',
+  moment: 'door',
+  theme: 'tech',
+  gainDb: 0,
+  tags: ['door', 'automatic', 'sliding', 'glass', 'realistic'],
+  labelFormat: 'Automatic door {n}'
+});
+group({
+  pack: 'freesound-glass-slide-1',
+  category: 'door',
+  name: 'slide',
+  files: [
+    { pack: 'freesound-glass-slide-1', file: '378865.mp3' },
+    { pack: 'freesound-glass-slide-2', file: '378866.mp3' },
+    { pack: 'freesound-metal-track-door', file: '509114.mp3' }
+  ],
+  role: 'moment',
+  moment: 'door',
+  theme: 'tech',
+  gainDb: 0,
+  start: [0, 0, 0],
+  seconds: 10,
+  tags: ['door', 'sliding', 'glass', 'metal', 'realistic'],
+  labelFormat: 'Sliding door {n}'
+});
+group({
+  pack: 'freesound-pressurized-door',
+  category: 'door',
+  name: 'airlock',
+  files: [
+    { pack: 'freesound-pressurized-door', file: '425090.mp3' },
+    { pack: 'freesound-forgotten-airlock', file: '663390.mp3' },
+    { pack: 'freesound-space-hatch', file: '402500.mp3' }
+  ],
+  role: 'moment',
+  moment: 'door',
+  theme: 'tech',
+  gainDb: 0,
+  start: [0, 0, 0],
+  seconds: 8,
+  tags: ['door', 'airlock', 'hatch', 'pressurized', 'scifi', 'realistic'],
+  labelFormat: 'Airlock door {n}'
+});
+group({
+  pack: 'freesound-hydraulic-door',
+  category: 'door',
+  name: 'hydraulic',
+  files: [
+    { pack: 'freesound-hydraulic-door', file: '841192.mp3' },
+    { pack: 'freesound-hydraulic-door-2002', file: '83887.mp3' },
+    { pack: 'freesound-servo-door', file: '543058.mp3' }
+  ],
+  role: 'moment',
+  moment: 'door',
+  theme: 'tech',
+  gainDb: 0,
+  start: [0, 0, 0],
+  seconds: 8,
+  tags: ['door', 'hydraulic', 'servo', 'mechanical', 'scifi', 'realistic'],
+  labelFormat: 'Hydraulic door {n}'
+});
+
+/* ------------------------------ realistic misc ------------------------------ */
+
+group({
+  pack: 'freesound-metal-clank',
+  category: 'misc',
+  name: 'metal',
+  files: [
+    { pack: 'freesound-metal-clank', file: '741356.mp3' },
+    { pack: 'freesound-metal-clanking', file: '864409.mp3' },
+    { pack: 'freesound-metal-concrete', file: '345080.mp3' }
+  ],
+  role: 'impact',
+  theme: 'tech',
+  gainDb: -1,
+  tags: ['metal', 'clank', 'foley', 'realistic'],
+  labelFormat: 'Metal clank {n}'
+});
+group({
+  pack: 'freesound-steam-release',
+  category: 'misc',
+  name: 'steam',
+  files: [
+    { pack: 'freesound-steam-release', file: '457294.mp3' },
+    { pack: 'freesound-steam-hiss', file: '398077.mp3' },
+    { pack: 'freesound-air-hiss', file: '234782.mp3' }
+  ],
+  role: 'moment',
+  theme: 'tech',
+  gainDb: -2,
+  tags: ['steam', 'hiss', 'pressure', 'foley', 'realistic'],
+  labelFormat: 'Steam release {n}'
+});
+group({
+  pack: 'freesound-hydraulics',
+  category: 'misc',
+  name: 'hydraulic',
+  files: ['212941.mp3'],
+  role: 'ambient',
+  theme: 'tech',
+  gainDb: -4,
+  tags: ['hydraulic', 'machine', 'foley', 'realistic'],
+  label: 'Hydraulic machinery'
+});
+group({
+  pack: 'freesound-servo-motor',
+  category: 'misc',
+  name: 'servo',
+  files: [
+    { pack: 'freesound-servo-motor', file: '723999.mp3' },
+    { pack: 'freesound-servo-arm', file: '875419.mp3' },
+    { pack: 'freesound-spaceship-servo', file: '675726.mp3' }
+  ],
+  role: 'moment',
+  theme: 'tech',
+  gainDb: -3,
+  tags: ['servo', 'motor', 'robot', 'foley', 'realistic'],
+  labelFormat: 'Servo motor {n}'
+});
+group({
+  pack: 'freesound-latch-switch',
+  category: 'misc',
+  name: 'switch',
+  files: [
+    { pack: 'freesound-latch-switch', file: '815493.mp3' },
+    { pack: 'freesound-switch-flip', file: '278205.mp3' }
+  ],
+  role: 'moment',
+  theme: 'tech',
+  gainDb: -1,
+  tags: ['switch', 'latch', 'click', 'foley', 'realistic'],
+  labelFormat: 'Switch {n}'
+});
+group({
+  pack: 'freesound-crossbar-relays',
+  category: 'misc',
+  name: 'relay',
+  files: ['513818.mp3'],
+  role: 'ambient',
+  theme: 'electric',
+  loop: true,
+  gainDb: -6,
+  start: 4,
+  seconds: 12,
+  tags: ['relay', 'switch', 'electric', 'loop', 'realistic'],
+  label: 'Relay rack'
+});
+group({
+  pack: 'freesound-glass-breaks',
+  category: 'misc',
+  name: 'glass',
+  files: [
+    { pack: 'freesound-glass-breaks', file: '574882.mp3' },
+    { pack: 'freesound-glass-break', file: '199906.mp3' },
+    { pack: 'freesound-glass-shatter', file: '560768.mp3' }
+  ],
+  role: 'impact',
+  theme: 'tech',
+  gainDb: 0,
+  tags: ['glass', 'break', 'shatter', 'foley', 'realistic'],
+  labelFormat: 'Glass break {n}'
+});
+group({
+  pack: 'freesound-sparks-fly',
+  category: 'misc',
+  name: 'sparks',
+  files: [
+    { pack: 'freesound-sparks-fly', file: '524589.mp3' },
+    { pack: 'freesound-small-sparks', file: '655812.mp3' }
+  ],
+  role: 'impact',
+  theme: 'electric',
+  damageType: 'electric',
+  gainDb: 0,
+  tags: ['sparks', 'electric', 'foley', 'realistic'],
+  labelFormat: 'Sparks {n}'
+});
+
+/* ------------------------------ fantasy ------------------------------ */
+
+group({
+  pack: 'freesound-magic-cast',
+  category: 'fantasy',
+  name: 'cast',
+  files: [
+    { pack: 'freesound-magic-cast', file: '864540.mp3' },
+    { pack: 'freesound-magic-invocation', file: '522699.mp3' },
+    { pack: 'freesound-magic-cliche', file: '817466.mp3' },
+    { pack: 'freesound-fairy-dust', file: '683323.mp3' }
+  ],
+  role: 'cast',
+  theme: 'arcane',
+  gainDb: 0,
+  start: [0, 0, 0, 0],
+  seconds: 10,
+  tags: ['fantasy', 'magic', 'spell', 'cast', 'arcane'],
+  labelFormat: 'Spell cast {n}'
+});
+group({
+  pack: 'freesound-fireball-woosh',
+  category: 'fantasy',
+  name: 'fire',
+  files: [
+    { pack: 'freesound-fireball-woosh', file: '522705.mp3' },
+    { pack: 'freesound-fireball-jm', file: '346917.mp3' },
+    { pack: 'freesound-fireball-explosion', file: '431174.mp3' }
+  ],
+  role: 'cast',
+  theme: 'fire',
+  damageType: 'fire',
+  gainDb: 0,
+  tags: ['fantasy', 'magic', 'fireball', 'fire', 'spell'],
+  labelFormat: 'Fireball {n}'
+});
+group({
+  pack: 'freesound-ice-arrow',
+  category: 'fantasy',
+  name: 'ice',
+  files: [
+    { pack: 'freesound-ice-arrow', file: '709888.mp3' },
+    { pack: 'freesound-ice-freeze', file: '880760.mp3' },
+    { pack: 'freesound-ice-spell', file: '160420.mp3' }
+  ],
+  role: 'cast',
+  theme: 'ice',
+  damageType: 'cold',
+  gainDb: 0,
+  tags: ['fantasy', 'magic', 'ice', 'frost', 'spell'],
+  labelFormat: 'Ice spell {n}'
+});
+group({
+  pack: 'freesound-electro-hit',
+  category: 'fantasy',
+  name: 'lightning',
+  files: ['535955.mp3'],
+  role: 'cast',
+  theme: 'electric',
+  damageType: 'electric',
+  gainDb: 0,
+  tags: ['fantasy', 'magic', 'lightning', 'electric', 'spell'],
+  label: 'Lightning spell'
+});
+group({
+  pack: 'freesound-portal-gate',
+  category: 'fantasy',
+  name: 'portal',
+  files: [
+    { pack: 'freesound-portal-gate', file: '768664.mp3' },
+    { pack: 'freesound-portal-sfx', file: '647448.mp3' },
+    { pack: 'freesound-air-portal', file: '329028.mp3' }
+  ],
+  role: 'moment',
+  moment: 'recall',
+  theme: 'arcane',
+  gainDb: 0,
+  start: [0, 0, 0],
+  seconds: 10,
+  tags: ['fantasy', 'magic', 'portal', 'warp', 'arcane'],
+  labelFormat: 'Portal {n}'
+});
+group({
+  pack: 'freesound-invisibility',
+  category: 'fantasy',
+  name: 'enchant',
+  files: [
+    { pack: 'freesound-invisibility', file: '467697.mp3' },
+    { pack: 'freesound-misty-step', file: '516081.mp3' },
+    { pack: 'freesound-chronomancy', file: '467693.mp3' },
+    { pack: 'freesound-dispell', file: '817464.mp3' }
+  ],
+  role: 'apply',
+  theme: 'arcane',
+  gainDb: 0,
+  start: [0, 0, 0, 0],
+  seconds: 12,
+  tags: ['fantasy', 'magic', 'enchant', 'spell', 'arcane'],
+  labelFormat: 'Enchantment {n}'
+});
+group({
+  pack: 'freesound-fairy',
+  category: 'fantasy',
+  name: 'ambient',
+  files: [
+    { pack: 'freesound-fairy', file: '410259.mp3' },
+    { pack: 'freesound-arcane-temple', file: '351900.mp3' },
+    { pack: 'freesound-arcane-chant', file: '553453.mp3' }
+  ],
+  role: 'ambient',
+  theme: 'arcane',
+  loop: true,
+  gainDb: -8,
+  start: [2, 20, 10],
+  seconds: 12,
+  tags: ['fantasy', 'magic', 'arcane', 'ambient', 'loop'],
+  labelFormat: 'Arcane ambience {n}'
+});
+group({
+  pack: 'freesound-creation-blast',
+  category: 'fantasy',
+  name: 'blast',
+  files: [
+    { pack: 'freesound-creation-blast', file: '814044.mp3' },
+    { pack: 'freesound-fantasy-implosion', file: '814047.mp3' },
+    { pack: 'freesound-mirror-blast', file: '814051.mp3' }
+  ],
+  role: 'cast',
+  theme: 'arcane',
+  damageType: 'force',
+  gainDb: 0,
+  start: [0, 0, 0],
+  seconds: 8,
+  tags: ['fantasy', 'magic', 'blast', 'spell', 'arcane'],
+  labelFormat: 'Magic blast {n}'
+});
+
+/* ------------------------------ generated extra groups ------------------------------ */
+
+for (const spec of extraGroups) group(spec);
+for (const spec of shortGroups) group(spec);
+for (const spec of packGroups) group(spec);
+for (const spec of packShortGroups) group(spec);
+
 /* ------------------------------ processing ------------------------------ */
 
 const LIMIT_SECONDS = 6;
@@ -980,7 +1953,17 @@ function main() {
   fs.mkdirSync(TMP, { recursive: true });
   const built = [];
 
-  entries.forEach((entry, index) => {
+  // Positional arguments limit a rebuild to those categories or groups, leaving the rest of the
+  // catalogue and its existing files untouched: `node tools/build.mjs fire water`.
+  const wanted = process.argv.slice(2).filter(arg => !arg.startsWith('-'));
+  const categoriesWanted = new Set(wanted.filter(arg => !arg.includes('.')));
+  const groupsWanted = new Set(wanted.filter(arg => arg.includes('.')));
+  const selected = wanted.length
+    ? entries.filter(entry => categoriesWanted.has(entry.category) || groupsWanted.has(`${entry.category}.${entry.name}`))
+    : entries;
+  if (!selected.length) throw new Error(`no entry matches ${wanted.join(', ')}`);
+
+  selected.forEach((entry, index) => {
     entry.id = `sse.${entry.category}.${entry.name}.${String(entry.variant).padStart(2, '0')}`;
     // Slices share a source file: keep each variant's own offset
     if (Array.isArray(entry.start)) entry.start = entry.start[entry.variant - 1];
@@ -1042,11 +2025,23 @@ function main() {
         attributionRequired: false
       }
     });
-    process.stdout.write(`\r${index + 1}/${entries.length} ${entry.id.padEnd(30)}`);
+    process.stdout.write(`\r${index + 1}/${selected.length} ${entry.id.padEnd(30)}`);
   });
 
+  // A partial build keeps the sounds outside the requested categories/groups, and their files,
+  // exactly as they were.
+  const manifestFile = path.join(ROOT, 'audio-index.json');
+  let sounds = built;
+  if (wanted.length && fs.existsSync(manifestFile)) {
+    const previous = JSON.parse(fs.readFileSync(manifestFile, 'utf8')).sounds ?? [];
+    const kept = previous.filter(
+      sound => !categoriesWanted.has(sound.category) && !groupsWanted.has(sound.group)
+    );
+    sounds = [...kept, ...built];
+  }
+
   const categories = {};
-  for (const sound of built) categories[sound.category] = (categories[sound.category] ?? 0) + 1;
+  for (const sound of sounds) categories[sound.category] = (categories[sound.category] ?? 0) + 1;
 
   const manifest = {
     version: '1',
@@ -1056,12 +2051,12 @@ function main() {
     generated: new Date().toISOString().slice(0, 10),
     licence: 'CC0-1.0',
     format: { codec: 'vorbis', sampleRate: 44100, channels: 1, quality: 4, oneShotPeakDb: -2, loopRmsDb: -24, loopPeakCapDb: -2 },
-    count: built.length,
+    count: sounds.length,
     categories,
-    sounds: built
+    sounds
   };
-  fs.writeFileSync(path.join(ROOT, 'audio-index.json'), `${JSON.stringify(manifest, null, 2)}\n`);
-  console.log(`\n${built.length} sounds in ${Object.keys(categories).length} categories`);
+  fs.writeFileSync(manifestFile, `${JSON.stringify(manifest, null, 2)}\n`);
+  console.log(`\n${built.length} built, ${sounds.length} sounds in ${Object.keys(categories).length} categories`);
 }
 
 main();

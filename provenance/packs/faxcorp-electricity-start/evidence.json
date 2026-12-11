@@ -1,0 +1,20 @@
+{
+  "pack": "Electricity Game Sound Pack: charge start (faxcorp)",
+  "slug": "faxcorp-electricity-start",
+  "author": "faxcorp",
+  "page": "https://opengameart.org/content/electricity-game-sound-pack",
+  "fileUrl": "https://opengameart.org/sites/default/files/chargestart.wav",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/electricity-charge-start.wav",
+  "bytes": 713406,
+  "sha256": "af02239346e70f3a7d75113e19d0bf5c6605c1b3bc3cc3f38fffab2b1f731210",
+  "pageSnapshot": "provenance/packs/faxcorp-electricity-start/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

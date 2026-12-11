@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Creation Magic Blast",
+  "slug": "freesound-creation-blast",
+  "author": "qubodup",
+  "page": "https://freesound.org/people/qubodup/sounds/814044/",
+  "fileUrl": "https://cdn.freesound.org/previews/814/814044_71257-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/814044.mp3",
+  "bytes": 170606,
+  "sha256": "a17bd3c3200172140718eafc9ea022b9fa8129988fe259012e852b43e3dcf41e",
+  "pageSnapshot": "provenance/packs/freesound-creation-blast/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

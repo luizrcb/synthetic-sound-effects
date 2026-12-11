@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Magic vines",
+  "slug": "freesound-760512",
+  "author": "Cerise_Virtuelle",
+  "page": "https://freesound.org/people/Cerise_Virtuelle/sounds/760512/",
+  "fileUrl": "https://cdn.freesound.org/previews/760/760512_16331384-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/760512.mp3",
+  "bytes": 195877,
+  "sha256": "10c7bfa024e987c16deb15ef357a723eee3ef787f07c94e4d84c85394e0316c9",
+  "pageSnapshot": "provenance/packs/freesound-760512/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

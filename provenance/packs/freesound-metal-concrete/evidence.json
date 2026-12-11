@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: FX METAL CLANKING ON CONCRETE 501",
+  "slug": "freesound-metal-concrete",
+  "author": "metrostock99",
+  "page": "https://freesound.org/people/metrostock99/sounds/345080/",
+  "fileUrl": "https://cdn.freesound.org/previews/345/345080_1256155-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/345080.mp3",
+  "bytes": 69026,
+  "sha256": "baa0c4d583484058ecb8b575c1ef4d275c6b74b50f3546873c598ac6228066eb",
+  "pageSnapshot": "provenance/packs/freesound-metal-concrete/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

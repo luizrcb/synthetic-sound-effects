@@ -1,0 +1,22 @@
+{
+  "pack": "Freesound: Key Locking and Unlocking Door",
+  "slug": "freesound-192057",
+  "author": "qubodup",
+  "page": "https://freesound.org/people/qubodup/sounds/192057/",
+  "fileUrl": "https://cdn.freesound.org/previews/192/192057_71257-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/192057.mp3",
+  "bytes": 559008,
+  "sha256": "384ccc6f6d81b848170fb432788f8992a2f139e406ffe0c867312474f3afeb63",
+  "pageSnapshot": "provenance/packs/freesound-192057/page.html",
+  "licenceLines": [
+    "This is not a public domain sound! This sound requires attribution!",
+    "You should probably re-upload this as CC BY 4.0. You uploaded it as CC0, public domain.",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

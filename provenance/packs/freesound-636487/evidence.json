@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Trumpet5.wav",
+  "slug": "freesound-636487",
+  "author": "KhalDrogo12",
+  "page": "https://freesound.org/people/KhalDrogo12/sounds/636487/",
+  "fileUrl": "https://cdn.freesound.org/previews/636/636487_13907221-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/636487.mp3",
+  "bytes": 63696,
+  "sha256": "965c0e91b60e6563677e0a3bc5c0f8080b98afdee606c0d39634c78c156b9e2c",
+  "pageSnapshot": "provenance/packs/freesound-636487/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

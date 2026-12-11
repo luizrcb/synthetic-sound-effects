@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Hisss.m4a",
+  "slug": "freesound-578483",
+  "author": "Zeval34",
+  "page": "https://freesound.org/people/Zeval34/sounds/578483/",
+  "fileUrl": "https://cdn.freesound.org/previews/578/578483_13049071-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/578483.mp3",
+  "bytes": 120840,
+  "sha256": "70c695c1cf3aff6a68670fd70695a1f9ebf49931639fa37a332eec4a8c2cf867",
+  "pageSnapshot": "provenance/packs/freesound-578483/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

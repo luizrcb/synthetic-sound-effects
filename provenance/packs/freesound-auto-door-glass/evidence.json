@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Automatic Door",
+  "slug": "freesound-auto-door-glass",
+  "author": "Stroms",
+  "page": "https://freesound.org/people/Stroms/sounds/369500/",
+  "fileUrl": "https://cdn.freesound.org/previews/369/369500_2827752-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/369500.mp3",
+  "bytes": 28464,
+  "sha256": "34490c13cea12233d0569f65774c80c45c4b4e4d5e5e0760640dfc5023646ceb",
+  "pageSnapshot": "provenance/packs/freesound-auto-door-glass/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

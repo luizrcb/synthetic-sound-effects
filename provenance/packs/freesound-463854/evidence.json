@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: snd_footsteps_grass.wav",
+  "slug": "freesound-463854",
+  "author": "drowsyprincess",
+  "page": "https://freesound.org/people/drowsyprincess/sounds/463854/",
+  "fileUrl": "https://cdn.freesound.org/previews/463/463854_4839973-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/463854.mp3",
+  "bytes": 152976,
+  "sha256": "d0f85ff811094e91d3422c0694d9838f409bcdba6b02373d0272e7eb4ebe5f9a",
+  "pageSnapshot": "provenance/packs/freesound-463854/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Snake hissing.mp3",
+  "slug": "freesound-540162",
+  "author": "schreibsel",
+  "page": "https://freesound.org/people/schreibsel/sounds/540162/",
+  "fileUrl": "https://cdn.freesound.org/previews/540/540162_7898982-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/540162.mp3",
+  "bytes": 71382,
+  "sha256": "2666f5949ed34aa6b963b86e4bfbc1b73faeaa360be1224bbaf6dfe7ffed7b50",
+  "pageSnapshot": "provenance/packs/freesound-540162/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

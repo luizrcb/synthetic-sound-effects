@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Sausage in oily frying pan sizzling.wav",
+  "slug": "freesound-432151",
+  "author": "pooky1",
+  "page": "https://freesound.org/people/pooky1/sounds/432151/",
+  "fileUrl": "https://cdn.freesound.org/previews/432/432151_2339776-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/432151.mp3",
+  "bytes": 823680,
+  "sha256": "c7f17ea068dae7fccb75e4e48b3af5fd7676cfbac61820ec9cb95dc0574e339a",
+  "pageSnapshot": "provenance/packs/freesound-432151/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

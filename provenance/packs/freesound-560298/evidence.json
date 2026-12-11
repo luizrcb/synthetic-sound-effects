@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Glass Clink1.m4a",
+  "slug": "freesound-560298",
+  "author": "RoyalRose",
+  "page": "https://freesound.org/people/RoyalRose/sounds/560298/",
+  "fileUrl": "https://cdn.freesound.org/previews/560/560298_12560866-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/560298.mp3",
+  "bytes": 35480,
+  "sha256": "5cf65a117281fcb5c44d9bde625fc4001f61be3559808ed8248353fb3bff2471",
+  "pageSnapshot": "provenance/packs/freesound-560298/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

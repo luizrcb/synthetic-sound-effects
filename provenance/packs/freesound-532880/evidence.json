@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Sawing Wood.mp3",
+  "slug": "freesound-532880",
+  "author": "Bricklover",
+  "page": "https://freesound.org/people/Bricklover/sounds/532880/",
+  "fileUrl": "https://cdn.freesound.org/previews/532/532880_8919922-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/532880.mp3",
+  "bytes": 176399,
+  "sha256": "a754ee78ec0fb6a77e6ab63eccf7d83419bbc6c290884676027929997ef9b969",
+  "pageSnapshot": "provenance/packs/freesound-532880/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

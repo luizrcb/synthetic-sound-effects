@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Arcane temple",
+  "slug": "freesound-arcane-temple",
+  "author": "Gotan1990",
+  "page": "https://freesound.org/people/Gotan1990/sounds/351900/",
+  "fileUrl": "https://cdn.freesound.org/previews/351/351900_6484149-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/351900.mp3",
+  "bytes": 3615394,
+  "sha256": "3284bb665eb4d5f5649d1deeb2c2d1de579b280def9183211f23495d3ffdf564",
+  "pageSnapshot": "provenance/packs/freesound-arcane-temple/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

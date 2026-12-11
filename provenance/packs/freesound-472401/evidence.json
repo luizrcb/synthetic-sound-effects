@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: 21_Lobo_gruñendo.wav",
+  "slug": "freesound-472401",
+  "author": "JoseAgudelo",
+  "page": "https://freesound.org/people/JoseAgudelo/sounds/472401/",
+  "fileUrl": "https://cdn.freesound.org/previews/472/472401_9934646-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/472401.mp3",
+  "bytes": 253183,
+  "sha256": "6242616ba732166cf0b1c3545394b3e8d3dafce3487bf1d0568310e57da6ddce",
+  "pageSnapshot": "provenance/packs/freesound-472401/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: inside the robot - lxd55 servo bandpass.wav",
+  "slug": "freesound-390610",
+  "author": "parabolix",
+  "page": "https://freesound.org/people/parabolix/sounds/390610/",
+  "fileUrl": "https://cdn.freesound.org/previews/390/390610_1036771-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/390610.mp3",
+  "bytes": 697887,
+  "sha256": "a9ba9e7e43ae8ec759abb9f39fed92470d53b90f4abde59eadddc3cac328e4ac",
+  "pageSnapshot": "provenance/packs/freesound-390610/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

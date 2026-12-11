@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Vampire.wav",
+  "slug": "freesound-474427",
+  "author": "Nebulo9",
+  "page": "https://freesound.org/people/Nebulo9/sounds/474427/",
+  "fileUrl": "https://cdn.freesound.org/previews/474/474427_6404768-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/474427.mp3",
+  "bytes": 646277,
+  "sha256": "51743d3174d9d1570b637cff74011cc0863796e7f0040ad81cee9952fe98790d",
+  "pageSnapshot": "provenance/packs/freesound-474427/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,5 @@
+Metal hit_1(sword, hammer, blacksmith).wav
+https://freesound.org/people/o_ciz/sounds/475416/
+
+Creative Commons 0
+You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author.

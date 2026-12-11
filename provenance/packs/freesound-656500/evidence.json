@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Cat purr",
+  "slug": "freesound-656500",
+  "author": "druulian",
+  "page": "https://freesound.org/people/druulian/sounds/656500/",
+  "fileUrl": "https://cdn.freesound.org/previews/656/656500_6497685-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/656500.mp3",
+  "bytes": 185428,
+  "sha256": "a38f51e42f23ac30aaf6e0414197597766b2a94dc43acfcca7fe85875c812d58",
+  "pageSnapshot": "provenance/packs/freesound-656500/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

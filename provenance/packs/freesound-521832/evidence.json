@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Middle Ages War Cry 2.wav",
+  "slug": "freesound-521832",
+  "author": "joelcarrsound",
+  "page": "https://freesound.org/people/joelcarrsound/sounds/521832/",
+  "fileUrl": "https://cdn.freesound.org/previews/521/521832_3718141-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/521832.mp3",
+  "bytes": 27024,
+  "sha256": "fbe1feb3a046f0f1663aadf0e62e63683f8a903f61d699c7b9f1d0e850c56bc5",
+  "pageSnapshot": "provenance/packs/freesound-521832/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

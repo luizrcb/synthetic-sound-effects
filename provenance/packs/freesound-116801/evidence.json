@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: ImpossibleDream1_A.wav",
+  "slug": "freesound-116801",
+  "author": "cormi",
+  "page": "https://freesound.org/people/cormi/sounds/116801/",
+  "fileUrl": "https://cdn.freesound.org/previews/116/116801_1267745-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/116801.mp3",
+  "bytes": 8350801,
+  "sha256": "ed9c9d7b572f193b4e0494dd38c3d211322bd3805d3fd496b2c51639deb33002",
+  "pageSnapshot": "provenance/packs/freesound-116801/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

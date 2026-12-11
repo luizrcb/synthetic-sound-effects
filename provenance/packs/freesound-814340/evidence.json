@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Angelic Vocals FX",
+  "slug": "freesound-814340",
+  "author": "CVLTIV8R",
+  "page": "https://freesound.org/people/CVLTIV8R/sounds/814340/",
+  "fileUrl": "https://cdn.freesound.org/previews/814/814340_2520418-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/814340.mp3",
+  "bytes": 644552,
+  "sha256": "830bc7cd0bfed3ee9c53e021aa76fb46e2b9e266f29037cf782441a35873d17b",
+  "pageSnapshot": "provenance/packs/freesound-814340/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

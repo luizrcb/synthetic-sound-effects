@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Shotgun 02.wav",
+  "slug": "freesound-544676",
+  "author": "Clueless79",
+  "page": "https://freesound.org/people/Clueless79/sounds/544676/",
+  "fileUrl": "https://cdn.freesound.org/previews/544/544676_11376051-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/544676.mp3",
+  "bytes": 97679,
+  "sha256": "34a76d1332a97c8b70f492af0beed605ba6fbf8557f81431ab93f46ad363070a",
+  "pageSnapshot": "provenance/packs/freesound-544676/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

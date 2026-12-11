@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Electro_Hit_01",
+  "slug": "freesound-electro-hit",
+  "author": "doudar41",
+  "page": "https://freesound.org/people/doudar41/sounds/535955/",
+  "fileUrl": "https://cdn.freesound.org/previews/535/535955_2393492-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/535955.mp3",
+  "bytes": 72816,
+  "sha256": "9b741255d2c49113bdf782b0dcf79255cf700d60f2e4fbf974cc7f18c44297db",
+  "pageSnapshot": "provenance/packs/freesound-electro-hit/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

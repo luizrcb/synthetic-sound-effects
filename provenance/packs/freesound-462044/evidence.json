@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: small bell_2.wav",
+  "slug": "freesound-462044",
+  "author": "15HVojta_Michael",
+  "page": "https://freesound.org/people/15HVojta_Michael/sounds/462044/",
+  "fileUrl": "https://cdn.freesound.org/previews/462/462044_9683636-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/462044.mp3",
+  "bytes": 99504,
+  "sha256": "c9b19cd07ac06fbd0351e6192cf97306a60a3bf8b948cb73d3ee6079e4c84a98",
+  "pageSnapshot": "provenance/packs/freesound-462044/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

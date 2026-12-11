@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Robot Malfunction Wind Down",
+  "slug": "freesound-881751",
+  "author": "Qvantor",
+  "page": "https://freesound.org/people/Qvantor/sounds/881751/",
+  "fileUrl": "https://cdn.freesound.org/previews/881/881751_19512113-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/881751.mp3",
+  "bytes": 73824,
+  "sha256": "be46377c7153a18e877b3fa4b29caf0c2acf3beab5767d1aa68b573f08af978b",
+  "pageSnapshot": "provenance/packs/freesound-881751/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

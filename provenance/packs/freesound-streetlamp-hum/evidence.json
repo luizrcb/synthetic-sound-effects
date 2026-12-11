@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: street lamp incandescent electric hum before all LEDs",
+  "slug": "freesound-streetlamp-hum",
+  "author": "kyles",
+  "page": "https://freesound.org/people/kyles/sounds/637854/",
+  "fileUrl": "https://cdn.freesound.org/previews/637/637854_612689-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/637854.mp3",
+  "bytes": 1714152,
+  "sha256": "98bca2b41da092ccc112187b4a7861d63aaae28685047ba8f77fb86a3c250ee0",
+  "pageSnapshot": "provenance/packs/freesound-streetlamp-hum/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Creepy Dungeon Ambience (Elementary Memories version).mp3",
+  "slug": "freesound-606970",
+  "author": "AmaezingNooby",
+  "page": "https://freesound.org/people/AmaezingNooby/sounds/606970/",
+  "fileUrl": "https://cdn.freesound.org/previews/606/606970_13418598-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/606970.mp3",
+  "bytes": 260640,
+  "sha256": "1d717906abbe075f1003b8891307a5d355a0aa650a1d51f2ba1f06d37926cec0",
+  "pageSnapshot": "provenance/packs/freesound-606970/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

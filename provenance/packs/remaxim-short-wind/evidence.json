@@ -1,0 +1,21 @@
+{
+  "pack": "Short wind sound (remaxim)",
+  "slug": "remaxim-short-wind",
+  "author": "remaxim",
+  "page": "https://opengameart.org/content/short-wind-sound",
+  "fileUrl": "https://opengameart.org/sites/default/files/short%20wind%20sound.wav",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/short-wind.wav",
+  "bytes": 747196,
+  "sha256": "4435f5ad1baf171f21f876f778d0a8a7447becea0c4955bb2566e0c63ab20f41",
+  "pageSnapshot": "provenance/packs/remaxim-short-wind/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "I put it under CC0, but still am happy if I get to notice that it is used"
+  ],
+  "licenceFileInside": null
+}

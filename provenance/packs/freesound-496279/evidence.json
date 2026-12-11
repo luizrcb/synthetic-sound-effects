@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: 8_Cat, eating granules.wav",
+  "slug": "freesound-496279",
+  "author": "16GPanskaZlochova_Eliska",
+  "page": "https://freesound.org/people/16GPanskaZlochova_Eliska/sounds/496279/",
+  "fileUrl": "https://cdn.freesound.org/previews/496/496279_10774386-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/496279.mp3",
+  "bytes": 170976,
+  "sha256": "22966b9e845de6720b68c103c67d33a2a55ab2a72baffdb337afdb9b655e61e7",
+  "pageSnapshot": "provenance/packs/freesound-496279/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

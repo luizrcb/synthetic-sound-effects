@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: wolves.wav",
+  "slug": "freesound-158780",
+  "author": "Paresh",
+  "page": "https://freesound.org/people/Paresh/sounds/158780/",
+  "fileUrl": "https://cdn.freesound.org/previews/158/158780_229952-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/158780.mp3",
+  "bytes": 768954,
+  "sha256": "29aaeaeca02d40d98905805fa52995a0d03273a7c77418c245687bf525dfe9e8",
+  "pageSnapshot": "provenance/packs/freesound-158780/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

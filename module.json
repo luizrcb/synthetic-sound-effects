@@ -1,7 +1,7 @@
 {
   "id": "sse",
   "title": "SSE — Synthetic Sound Effects",
-  "description": "A CC0 library of 160 sci-fi, machine, alarm, radiation, UFO and creature sounds, classified with facets and groups. Registers its sounds in the Sequencer database (sse.*) and exposes a small API any system can use.",
+  "description": "A CC0 library of 832 sci-fi, machine, creature, undead, robot, AI, fantasy, nature and modern foley sounds — including realistic doors, energy, firearms, explosives, instruments, footsteps, ambience, glass, UI, dream and psychedelic textures — classified with facets and groups. Registers its sounds in the Sequencer database (sse.*) and exposes a small API any system can use.",
   "version": "{{VERSION}}",
   "compatibility": {
     "minimum": "13",

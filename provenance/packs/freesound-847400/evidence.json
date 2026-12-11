@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Zombie idle sounds",
+  "slug": "freesound-847400",
+  "author": "Mr_Maple2678",
+  "page": "https://freesound.org/people/Mr_Maple2678/sounds/847400/",
+  "fileUrl": "https://cdn.freesound.org/previews/847/847400_18553277-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/847400.mp3",
+  "bytes": 668496,
+  "sha256": "66eb5e6e556e1425a90ed637faa802587e1e29ef77e17313e1dfa95966aeb373",
+  "pageSnapshot": "provenance/packs/freesound-847400/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

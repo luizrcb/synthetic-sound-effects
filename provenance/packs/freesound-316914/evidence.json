@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Cats Fighting",
+  "slug": "freesound-316914",
+  "author": "Rudmer_Rotteveel",
+  "page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/316914/",
+  "fileUrl": "https://cdn.freesound.org/previews/316/316914_4921277-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/316914.mp3",
+  "bytes": 394463,
+  "sha256": "79f589fd4abe619a0183a80c5d63d6b3a98ccb3c6b93de95d7fb1ef8512577ee",
+  "pageSnapshot": "provenance/packs/freesound-316914/page.html",
+  "licenceLines": [
+    "CC0, so no hassle with giving credit.",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

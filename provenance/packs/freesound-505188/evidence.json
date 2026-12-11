@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: ghoul-ish monster",
+  "slug": "freesound-505188",
+  "author": "Darsycho",
+  "page": "https://freesound.org/people/Darsycho/sounds/505188/",
+  "fileUrl": "https://cdn.freesound.org/previews/505/505188_2194110-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/505188.mp3",
+  "bytes": 428184,
+  "sha256": "8c2666b30e099040d62c51f995fd9839d0fa0ba5b3b154dcd48f4090d04f90d7",
+  "pageSnapshot": "provenance/packs/freesound-505188/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

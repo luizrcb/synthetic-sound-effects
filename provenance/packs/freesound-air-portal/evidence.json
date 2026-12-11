@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Air portal",
+  "slug": "freesound-air-portal",
+  "author": "humanoide9000",
+  "page": "https://freesound.org/people/humanoide9000/sounds/329028/",
+  "fileUrl": "https://cdn.freesound.org/previews/329/329028_4361321-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/329028.mp3",
+  "bytes": 634656,
+  "sha256": "9b20a8306f665c308a84253c75aba4fbee32dddfb2be30ebd2550aa0d06f07ba",
+  "pageSnapshot": "provenance/packs/freesound-air-portal/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

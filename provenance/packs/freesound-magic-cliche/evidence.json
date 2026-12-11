@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Cliche Magic Spell Sound",
+  "slug": "freesound-magic-cliche",
+  "author": "qubodup",
+  "page": "https://freesound.org/people/qubodup/sounds/817466/",
+  "fileUrl": "https://cdn.freesound.org/previews/817/817466_71257-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/817466.mp3",
+  "bytes": 53854,
+  "sha256": "36d951736776288334ca6a88a8d4afaafc159c6aca28fbeffe0b70804eb125d1",
+  "pageSnapshot": "provenance/packs/freesound-magic-cliche/page.html",
+  "licenceLines": [
+    "cc0",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

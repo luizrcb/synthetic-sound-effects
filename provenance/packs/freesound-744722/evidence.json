@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Thunder 07",
+  "slug": "freesound-744722",
+  "author": "Emulius",
+  "page": "https://freesound.org/people/Emulius/sounds/744722/",
+  "fileUrl": "https://cdn.freesound.org/previews/744/744722_10934718-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/744722.mp3",
+  "bytes": 188208,
+  "sha256": "024cfca9563ab8d911707111d689275e04e404fb8bfaef4d00834590278d0819",
+  "pageSnapshot": "provenance/packs/freesound-744722/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

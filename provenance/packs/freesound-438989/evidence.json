@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Demonic Whisper",
+  "slug": "freesound-438989",
+  "author": "Magnesus",
+  "page": "https://freesound.org/people/Magnesus/sounds/438989/",
+  "fileUrl": "https://cdn.freesound.org/previews/438/438989_2008500-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/438989.mp3",
+  "bytes": 100499,
+  "sha256": "2e7f82875caa76ce974cd8873c3b8ba0a640c5adf3f927caf53a0e0cf131144d",
+  "pageSnapshot": "provenance/packs/freesound-438989/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

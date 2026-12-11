@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: cat fight.wav",
+  "slug": "freesound-647307",
+  "author": "jess90",
+  "page": "https://freesound.org/people/jess90/sounds/647307/",
+  "fileUrl": "https://cdn.freesound.org/previews/647/647307_4627588-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/647307.mp3",
+  "bytes": 85545,
+  "sha256": "7cc8fec26a5b2432becc895a705b30cd96480e7ce31f77bf488bd6e7c08d999d",
+  "pageSnapshot": "provenance/packs/freesound-647307/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

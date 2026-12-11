@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: hydraulicdoorsnd",
+  "slug": "freesound-hydraulic-door-2002",
+  "author": "Jedimichael",
+  "page": "https://freesound.org/people/Jedimichael/sounds/83887/",
+  "fileUrl": "https://cdn.freesound.org/previews/83/83887_1281618-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/83887.mp3",
+  "bytes": 93984,
+  "sha256": "1ab207355533ea785c5e9e7fea559bda413ff6e4c74aa16dd6a81a32edf75113",
+  "pageSnapshot": "provenance/packs/freesound-hydraulic-door-2002/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

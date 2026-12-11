@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Robot Talking Gibberish",
+  "slug": "freesound-883516",
+  "author": "Qvantor",
+  "page": "https://freesound.org/people/Qvantor/sounds/883516/",
+  "fileUrl": "https://cdn.freesound.org/previews/883/883516_19512113-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/883516.mp3",
+  "bytes": 95808,
+  "sha256": "3c5c0df37c3783d74f80363e2352ed98b988dcf8b8643b8002a3e1697ccd0342",
+  "pageSnapshot": "provenance/packs/freesound-883516/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

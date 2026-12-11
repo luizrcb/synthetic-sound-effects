@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Battle Mech walks (fast & slow sequence)",
+  "slug": "freesound-557594",
+  "author": "Breviceps",
+  "page": "https://freesound.org/people/Breviceps/sounds/557594/",
+  "fileUrl": "https://cdn.freesound.org/previews/557/557594_9159316-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/557594.mp3",
+  "bytes": 166875,
+  "sha256": "47e868d3c965eb86335f0f390db6636eb40d3d95fcb08205283e7bf1d2ebdf22",
+  "pageSnapshot": "provenance/packs/freesound-557594/page.html",
+  "licenceLines": [
+    "As always: My sounds are Public Domain (CC0) and for everyone to use.",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

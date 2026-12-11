@@ -1,0 +1,22 @@
+{
+  "pack": "Energy Drain (qubodup)",
+  "slug": "qubodup-power-drain",
+  "author": "qubodup",
+  "page": "https://opengameart.org/content/energy-drain",
+  "fileUrl": "https://opengameart.org/sites/default/files/qubodup-PowerDrain.7z",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/power-drain.7z",
+  "bytes": 356406,
+  "sha256": "e0038bfa31ba777feb71ac5f4c0f2457155253761e8d5f61851738eeb032fd34",
+  "pageSnapshot": "provenance/packs/qubodup-power-drain/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "qubodup Audio (CC0)",
+    "2024-06-23: terms changed to CC0. Restrictions in the 7z file can be ignored."
+  ],
+  "licenceFileInside": "qubodup-PowerDrain/license.txt"
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Sawing Wood",
+  "slug": "freesound-519661",
+  "author": "Mateusz_Chenc",
+  "page": "https://freesound.org/people/Mateusz_Chenc/sounds/519661/",
+  "fileUrl": "https://cdn.freesound.org/previews/519/519661_10756146-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/519661.mp3",
+  "bytes": 87873,
+  "sha256": "e8b533834c438c96cc119c2ffc7d19f17c1e763e022fcfa7ab58135fc23cae2f",
+  "pageSnapshot": "provenance/packs/freesound-519661/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: glass breaks various 08.mp3",
+  "slug": "freesound-575211",
+  "author": "TRP",
+  "page": "https://freesound.org/people/TRP/sounds/575211/",
+  "fileUrl": "https://cdn.freesound.org/previews/575/575211_97550-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/575211.mp3",
+  "bytes": 196390,
+  "sha256": "f1c23eb27df6b31147f660c614fe2422e979bd99c11d3396f16997715c8020f0",
+  "pageSnapshot": "provenance/packs/freesound-575211/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Android Keypad Dialing.mp3",
+  "slug": "freesound-646540",
+  "author": "dangerbabe",
+  "page": "https://freesound.org/people/dangerbabe/sounds/646540/",
+  "fileUrl": "https://cdn.freesound.org/previews/646/646540_7813-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/646540.mp3",
+  "bytes": 62705,
+  "sha256": "e07c3d8a9ed426387bbce9fa86c4739f72b6e710b85b736fd267789123c7c1ad",
+  "pageSnapshot": "provenance/packs/freesound-646540/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

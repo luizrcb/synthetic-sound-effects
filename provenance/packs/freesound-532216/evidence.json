@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: cat eating.wav",
+  "slug": "freesound-532216",
+  "author": "patchytherat",
+  "page": "https://freesound.org/people/patchytherat/sounds/532216/",
+  "fileUrl": "https://cdn.freesound.org/previews/532/532216_5911297-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/532216.mp3",
+  "bytes": 248448,
+  "sha256": "9d3610372f5ebaf169c7f0dc3f82f4631d2272f8acf31fd16604e74e9f5c4f4c",
+  "pageSnapshot": "provenance/packs/freesound-532216/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

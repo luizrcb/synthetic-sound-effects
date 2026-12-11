@@ -1407,6 +1407,5813 @@
         "phase",
         "warp"
       ]
+    },
+    "potion.uncork": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "neutral",
+      "tech": "arcane",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "heal",
+        "interact"
+      ],
+      "extra": [
+        "potion",
+        "bottle",
+        "uncork",
+        "cork",
+        "open",
+        "liquid"
+      ]
+    },
+    "potion.cork": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "neutral",
+      "tech": "arcane",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "potion",
+        "bottle",
+        "cork",
+        "close",
+        "liquid"
+      ]
+    },
+    "potion.shake": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "kinetic",
+      "tech": "arcane",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "buff",
+        "interact"
+      ],
+      "extra": [
+        "potion",
+        "bottle",
+        "shake",
+        "mix",
+        "brew",
+        "liquid"
+      ]
+    },
+    "potion.drink": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "neutral",
+      "tech": "arcane",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "heal",
+        "buff"
+      ],
+      "extra": [
+        "potion",
+        "drink",
+        "swallow",
+        "gulp",
+        "liquid"
+      ]
+    },
+    "fire.burst": {
+      "role": "cast",
+      "domain": "weapon",
+      "energy": "fire",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "fire",
+        "spell",
+        "burst",
+        "flame",
+        "burn"
+      ]
+    },
+    "fire.crackle": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "fire",
+        "crackle",
+        "flame",
+        "burn",
+        "ambient"
+      ]
+    },
+    "fire.loop": {
+      "role": "loop",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "fire",
+        "fireplace",
+        "campfire",
+        "loop",
+        "ambient"
+      ]
+    },
+    "light.torch": {
+      "role": "loop",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient",
+        "interact"
+      ],
+      "extra": [
+        "light",
+        "torch",
+        "lantern",
+        "flame",
+        "loop",
+        "ambient"
+      ]
+    },
+    "light.lantern": {
+      "role": "loop",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient",
+        "interact"
+      ],
+      "extra": [
+        "light",
+        "lantern",
+        "torch",
+        "flame",
+        "loop",
+        "ambient"
+      ]
+    },
+    "light.lamp_on": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "light",
+      "tech": "modern",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "light",
+        "lamp",
+        "switch",
+        "on",
+        "electric"
+      ]
+    },
+    "light.lamp_off": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "light",
+      "tech": "modern",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "light",
+        "lamp",
+        "switch",
+        "off",
+        "electric"
+      ]
+    },
+    "light.ignite": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "light",
+        "ignite",
+        "flame",
+        "fire",
+        "match"
+      ]
+    },
+    "water.splash": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "hit",
+        "interact"
+      ],
+      "extra": [
+        "water",
+        "splash",
+        "impact",
+        "liquid",
+        "wet"
+      ]
+    },
+    "water.bubble": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "water",
+        "bubble",
+        "ambient",
+        "liquid"
+      ]
+    },
+    "water.loop": {
+      "role": "loop",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "water",
+        "stream",
+        "loop",
+        "ambient",
+        "liquid"
+      ]
+    },
+    "water.rain": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "water",
+        "rain",
+        "loop",
+        "ambient",
+        "weather"
+      ]
+    },
+    "ice.freeze": {
+      "role": "cast",
+      "domain": "weapon",
+      "energy": "cold",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "debuff"
+      ],
+      "extra": [
+        "ice",
+        "freeze",
+        "cold",
+        "spell",
+        "snap"
+      ]
+    },
+    "ice.shatter": {
+      "role": "impact",
+      "domain": "weapon",
+      "energy": "cold",
+      "tech": "arcane",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "glass",
+      "gameplay": [
+        "hit",
+        "debuff"
+      ],
+      "extra": [
+        "ice",
+        "shatter",
+        "crack",
+        "cold",
+        "impact"
+      ]
+    },
+    "lightning.charge": {
+      "role": "cast",
+      "domain": "weapon",
+      "energy": "electric",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "swell",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "buff"
+      ],
+      "extra": [
+        "lightning",
+        "electric",
+        "charge",
+        "spell",
+        "energy"
+      ]
+    },
+    "lightning.strike": {
+      "role": "impact",
+      "domain": "weapon",
+      "energy": "electric",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "extreme",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "lightning",
+        "strike",
+        "shock",
+        "electric",
+        "impact"
+      ]
+    },
+    "lightning.crackle": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "fantascience",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "lightning",
+        "crackle",
+        "buzz",
+        "electric",
+        "energy"
+      ]
+    },
+    "air.gust": {
+      "role": "cast",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "attack",
+        "miss"
+      ],
+      "extra": [
+        "air",
+        "wind",
+        "gust",
+        "whoosh",
+        "blow"
+      ]
+    },
+    "air.loop": {
+      "role": "loop",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "air",
+        "wind",
+        "loop",
+        "ambient",
+        "weather"
+      ]
+    },
+    "aura.shimmer": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "aura",
+        "magic",
+        "shimmer",
+        "buff",
+        "spell"
+      ]
+    },
+    "aura.pulse": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "buff",
+        "debuff"
+      ],
+      "extra": [
+        "aura",
+        "magic",
+        "pulse",
+        "spell",
+        "energy"
+      ]
+    },
+    "aura.drain": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "necrotic",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "aura",
+        "drain",
+        "necrotic",
+        "debuff",
+        "magic"
+      ]
+    },
+    "shapeshift.morph": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "swell",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "buff",
+        "spawn"
+      ],
+      "extra": [
+        "shapeshift",
+        "morph",
+        "transform",
+        "polymorph",
+        "magic"
+      ]
+    },
+    "shapeshift.squelch": {
+      "role": "apply",
+      "domain": "creature",
+      "energy": "acid",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "hit",
+        "debuff"
+      ],
+      "extra": [
+        "shapeshift",
+        "slime",
+        "squelch",
+        "flesh",
+        "transform"
+      ]
+    },
+    "shapeshift.ooze": {
+      "role": "apply",
+      "domain": "creature",
+      "energy": "acid",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "liquid",
+      "gameplay": [
+        "hit",
+        "debuff"
+      ],
+      "extra": [
+        "shapeshift",
+        "slime",
+        "ooze",
+        "goo",
+        "flesh"
+      ]
+    },
+    "technomagic.surge": {
+      "role": "apply",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "swell",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "buff",
+        "debuff"
+      ],
+      "extra": [
+        "technomagic",
+        "surge",
+        "power",
+        "electric",
+        "energy"
+      ]
+    },
+    "technomagic.shield": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "force",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "technomagic",
+        "shield",
+        "barrier",
+        "electric",
+        "buff"
+      ]
+    },
+    "technomagic.teleport": {
+      "role": "moment",
+      "domain": "body",
+      "energy": "energy",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "travel"
+      ],
+      "extra": [
+        "technomagic",
+        "teleport",
+        "phase",
+        "electric",
+        "travel"
+      ]
+    },
+    "energy.mains_hum": {
+      "role": "loop",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "hum",
+        "mains",
+        "electric",
+        "transformer",
+        "realistic",
+        "loop"
+      ]
+    },
+    "energy.transformer": {
+      "role": "loop",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "hum",
+        "transformer",
+        "electric",
+        "industrial",
+        "realistic",
+        "loop"
+      ]
+    },
+    "energy.streetlamp": {
+      "role": "loop",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "hum",
+        "street lamp",
+        "electric",
+        "urban",
+        "realistic",
+        "loop"
+      ]
+    },
+    "energy.tesla": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "loop",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "tesla",
+        "arc",
+        "electric",
+        "high voltage",
+        "realistic",
+        "loop"
+      ]
+    },
+    "energy.discharge": {
+      "role": "impact",
+      "domain": "weapon",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "extreme",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "discharge",
+        "arc",
+        "electric",
+        "high voltage",
+        "impact",
+        "realistic"
+      ]
+    },
+    "energy.arc": {
+      "role": "loop",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "loop",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "arc",
+        "jacobs ladder",
+        "electric",
+        "realistic",
+        "loop"
+      ]
+    },
+    "energy.sparks": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "sparks",
+        "electric",
+        "impact",
+        "realistic"
+      ]
+    },
+    "energy.breaker": {
+      "role": "moment",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "breaker",
+        "switch",
+        "electric",
+        "power",
+        "realistic"
+      ]
+    },
+    "energy.rising": {
+      "role": "cast",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "swell",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "rising",
+        "hum",
+        "charge",
+        "electric",
+        "realistic"
+      ]
+    },
+    "energy.arc_hum": {
+      "role": "loop",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "loop",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "tesla",
+        "arc",
+        "hum",
+        "electric",
+        "realistic",
+        "loop"
+      ]
+    },
+    "door.auto": {
+      "role": "moment",
+      "domain": "door",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "door",
+        "automatic",
+        "sliding",
+        "glass",
+        "realistic"
+      ]
+    },
+    "door.slide": {
+      "role": "moment",
+      "domain": "door",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "door",
+        "sliding",
+        "glass",
+        "metal",
+        "realistic"
+      ]
+    },
+    "door.airlock": {
+      "role": "moment",
+      "domain": "door",
+      "energy": "kinetic",
+      "tech": "fantascience",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "door",
+        "airlock",
+        "hatch",
+        "pressurized",
+        "scifi",
+        "realistic"
+      ]
+    },
+    "door.hydraulic": {
+      "role": "moment",
+      "domain": "door",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "door",
+        "hydraulic",
+        "servo",
+        "mechanical",
+        "scifi",
+        "realistic"
+      ]
+    },
+    "misc.metal": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "hit",
+        "interact"
+      ],
+      "extra": [
+        "metal",
+        "clank",
+        "foley",
+        "realistic"
+      ]
+    },
+    "misc.steam": {
+      "role": "moment",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "steam",
+        "hiss",
+        "pressure",
+        "foley",
+        "realistic"
+      ]
+    },
+    "misc.hydraulic": {
+      "role": "ambient",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "hydraulic",
+        "machine",
+        "foley",
+        "realistic"
+      ]
+    },
+    "misc.servo": {
+      "role": "moment",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "servo",
+        "motor",
+        "robot",
+        "foley",
+        "realistic"
+      ]
+    },
+    "misc.switch": {
+      "role": "moment",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "switch",
+        "latch",
+        "click",
+        "foley",
+        "realistic"
+      ]
+    },
+    "misc.relay": {
+      "role": "ambient",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "relay",
+        "switch",
+        "electric",
+        "loop",
+        "realistic"
+      ]
+    },
+    "misc.glass": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "glass",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "glass",
+        "break",
+        "shatter",
+        "foley",
+        "realistic"
+      ]
+    },
+    "misc.sparks": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "tiny",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "sparks",
+        "electric",
+        "foley",
+        "realistic"
+      ]
+    },
+    "fantasy.cast": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "buff",
+        "attack"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "spell",
+        "cast",
+        "arcane"
+      ]
+    },
+    "fantasy.fire": {
+      "role": "cast",
+      "domain": "weapon",
+      "energy": "fire",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "fireball",
+        "fire",
+        "spell"
+      ]
+    },
+    "fantasy.ice": {
+      "role": "cast",
+      "domain": "weapon",
+      "energy": "cold",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "debuff"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "ice",
+        "frost",
+        "spell"
+      ]
+    },
+    "fantasy.lightning": {
+      "role": "cast",
+      "domain": "weapon",
+      "energy": "electric",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "lightning",
+        "electric",
+        "spell"
+      ]
+    },
+    "fantasy.portal": {
+      "role": "moment",
+      "domain": "body",
+      "energy": "energy",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "swell",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "travel"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "portal",
+        "warp",
+        "arcane"
+      ]
+    },
+    "fantasy.enchant": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "buff",
+        "debuff"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "enchant",
+        "spell",
+        "arcane"
+      ]
+    },
+    "fantasy.ambient": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "arcane",
+        "ambient",
+        "loop"
+      ]
+    },
+    "fantasy.blast": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "extreme",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "blast",
+        "spell",
+        "arcane"
+      ]
+    },
+    "cat.meow": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "cat",
+        "meow",
+        "feline",
+        "realistic"
+      ]
+    },
+    "cat.kitten": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "cat",
+        "kitten",
+        "meow",
+        "realistic"
+      ]
+    },
+    "cat.purr": {
+      "role": "ambient",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "cat",
+        "purr",
+        "content",
+        "realistic"
+      ]
+    },
+    "cat.hiss": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "cat",
+        "hiss",
+        "warning",
+        "realistic"
+      ]
+    },
+    "cat.growl": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "cat",
+        "growl",
+        "angry",
+        "realistic"
+      ]
+    },
+    "cat.yowl": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "debuff"
+      ],
+      "extra": [
+        "cat",
+        "yowl",
+        "cry",
+        "realistic"
+      ]
+    },
+    "cat.chirp": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "burst",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "cat",
+        "chirp",
+        "trill",
+        "realistic"
+      ]
+    },
+    "cat.fight": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "extreme",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "cat",
+        "fight",
+        "scream",
+        "realistic"
+      ]
+    },
+    "cat.beg": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "cat",
+        "beg",
+        "food",
+        "realistic"
+      ]
+    },
+    "cat.eat": {
+      "role": "ambient",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "cat",
+        "eating",
+        "food",
+        "realistic"
+      ]
+    },
+    "wolf.howl": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "ambient"
+      ],
+      "extra": [
+        "wolf",
+        "howl",
+        "pack",
+        "realistic"
+      ]
+    },
+    "wolf.growl": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "wolf",
+        "growl",
+        "snarl",
+        "realistic"
+      ]
+    },
+    "wolf.call": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "large",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "wolf",
+        "call",
+        "howl",
+        "realistic"
+      ]
+    },
+    "snake.hiss": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "snake",
+        "hiss",
+        "reptile",
+        "realistic"
+      ]
+    },
+    "snake.rattle": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "alarm",
+      "material": "flesh",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "snake",
+        "rattlesnake",
+        "rattle",
+        "warning",
+        "realistic"
+      ]
+    },
+    "bat.screech": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "bat",
+        "screech",
+        "sonar",
+        "realistic"
+      ]
+    },
+    "bat.wings": {
+      "role": "ambient",
+      "domain": "creature",
+      "energy": "kinetic",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "bat",
+        "wings",
+        "flutter",
+        "realistic"
+      ]
+    },
+    "dragon.roar": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "huge",
+      "intensity": "extreme",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "dragon",
+        "roar",
+        "beast",
+        "fantasy"
+      ]
+    },
+    "dragon.fire": {
+      "role": "cast",
+      "domain": "creature",
+      "energy": "fire",
+      "tech": "organic",
+      "size": "huge",
+      "intensity": "extreme",
+      "shape": "sustained",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "dragon",
+        "fire",
+        "breath",
+        "fantasy"
+      ]
+    },
+    "dragon.wings": {
+      "role": "ambient",
+      "domain": "creature",
+      "energy": "kinetic",
+      "tech": "organic",
+      "size": "huge",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "danger",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "dragon",
+        "wings",
+        "flap",
+        "fantasy"
+      ]
+    },
+    "undead.zombie": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "undead",
+        "zombie",
+        "moan",
+        "horror"
+      ]
+    },
+    "undead.skeleton": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "undead",
+        "skeleton",
+        "bones",
+        "rattle"
+      ]
+    },
+    "undead.vampire": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "debuff"
+      ],
+      "extra": [
+        "undead",
+        "vampire",
+        "fangs",
+        "bite"
+      ]
+    },
+    "undead.ghost": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "undead",
+        "ghost",
+        "ghoul",
+        "haunt"
+      ]
+    },
+    "angelic.choir": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "light",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "loop",
+      "mood": "heroic",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "angelic",
+        "choir",
+        "heaven",
+        "holy"
+      ]
+    },
+    "angelic.light": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "light",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "heroic",
+      "material": "energy",
+      "gameplay": [
+        "heal",
+        "buff"
+      ],
+      "extra": [
+        "angelic",
+        "holy",
+        "light",
+        "blessing"
+      ]
+    },
+    "angelic.fanfare": {
+      "role": "moment",
+      "domain": "body",
+      "energy": "light",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "heroic",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "angelic",
+        "fanfare",
+        "divine"
+      ]
+    },
+    "demonic.voice": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "demonic",
+        "voice",
+        "whisper",
+        "horror"
+      ]
+    },
+    "demonic.laugh": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "demonic",
+        "laugh",
+        "horror"
+      ]
+    },
+    "demonic.growl": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "extreme",
+      "shape": "sustained",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "demonic",
+        "growl",
+        "scream",
+        "horror"
+      ]
+    },
+    "shamanic.drum": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "tense",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "shaman",
+        "drum",
+        "ritual",
+        "tribal"
+      ]
+    },
+    "shamanic.chant": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "air",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "shaman",
+        "chant",
+        "ritual",
+        "voice"
+      ]
+    },
+    "shamanic.ritual": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "shaman",
+        "ritual",
+        "fire",
+        "ambience"
+      ]
+    },
+    "nature.forest": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "huge",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "nature",
+        "forest",
+        "ambience",
+        "woods"
+      ]
+    },
+    "nature.leaves": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "nature",
+        "leaves",
+        "rustle",
+        "wind"
+      ]
+    },
+    "nature.wood": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "nature",
+        "wood",
+        "creak",
+        "tree"
+      ]
+    },
+    "nature.vines": {
+      "role": "cast",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "wood",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "nature",
+        "vine",
+        "plant",
+        "roots"
+      ]
+    },
+    "nature.stream": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "nature",
+        "water",
+        "stream",
+        "forest"
+      ]
+    },
+    "nature.druid": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "buff",
+        "attack"
+      ],
+      "extra": [
+        "nature",
+        "druid",
+        "magic",
+        "spell"
+      ]
+    },
+    "robot.movement": {
+      "role": "ambient",
+      "domain": "robot",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "robot",
+        "mech",
+        "servo",
+        "movement"
+      ]
+    },
+    "robot.droid": {
+      "role": "ui",
+      "domain": "robot",
+      "energy": "sonic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "burst",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "robot",
+        "droid",
+        "beeps",
+        "astromech"
+      ]
+    },
+    "robot.android": {
+      "role": "creature",
+      "domain": "robot",
+      "energy": "sonic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "robot",
+        "android",
+        "voice",
+        "synthetic"
+      ]
+    },
+    "robot.mech": {
+      "role": "moment",
+      "domain": "robot",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "robot",
+        "mech",
+        "step",
+        "power"
+      ]
+    },
+    "ai.voice": {
+      "role": "ui",
+      "domain": "computer",
+      "energy": "sonic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "energy",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "ai",
+        "voice",
+        "system",
+        "synthetic"
+      ]
+    },
+    "ai.glitch": {
+      "role": "ambient",
+      "domain": "computer",
+      "energy": "sonic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "ai",
+        "glitch",
+        "corrupted",
+        "malfunction"
+      ]
+    },
+    "ai.speak": {
+      "role": "ui",
+      "domain": "computer",
+      "energy": "sonic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "ai",
+        "robot",
+        "voice",
+        "speech"
+      ]
+    },
+    "shout.warcry": {
+      "role": "creature",
+      "domain": "body",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "heroic",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "buff"
+      ],
+      "extra": [
+        "shout",
+        "warcry",
+        "battle",
+        "human"
+      ]
+    },
+    "shout.effort": {
+      "role": "creature",
+      "domain": "body",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "shout",
+        "grunt",
+        "effort",
+        "human"
+      ]
+    },
+    "shout.crowd": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "heroic",
+      "material": "air",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "crowd",
+        "cheer",
+        "victory",
+        "human"
+      ]
+    },
+    "energy.transformer_short": {
+      "role": "ambient",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "hum",
+        "transformer",
+        "electric",
+        "industrial",
+        "realistic",
+        "loop",
+        "short"
+      ]
+    },
+    "energy.streetlamp_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "hum",
+        "street lamp",
+        "electric",
+        "urban",
+        "realistic",
+        "loop",
+        "short"
+      ]
+    },
+    "energy.tesla_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "tesla",
+        "arc",
+        "electric",
+        "high voltage",
+        "realistic",
+        "loop",
+        "short"
+      ]
+    },
+    "energy.discharge_short": {
+      "role": "impact",
+      "domain": "weapon",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "extreme",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "discharge",
+        "arc",
+        "electric",
+        "high voltage",
+        "impact",
+        "realistic",
+        "short"
+      ]
+    },
+    "energy.arc_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "arc",
+        "jacobs ladder",
+        "electric",
+        "realistic",
+        "loop",
+        "short"
+      ]
+    },
+    "energy.sparks_short": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "sparks",
+        "electric",
+        "impact",
+        "realistic",
+        "short"
+      ]
+    },
+    "energy.rising_short": {
+      "role": "cast",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "rising",
+        "hum",
+        "charge",
+        "electric",
+        "realistic",
+        "short"
+      ]
+    },
+    "energy.arc_hum_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "tesla",
+        "arc",
+        "hum",
+        "electric",
+        "realistic",
+        "loop",
+        "short"
+      ]
+    },
+    "angelic.choir_short": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "light",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "heroic",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "angelic",
+        "choir",
+        "heaven",
+        "holy",
+        "short"
+      ]
+    },
+    "angelic.light_short": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "light",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "heroic",
+      "material": "energy",
+      "gameplay": [
+        "heal",
+        "buff"
+      ],
+      "extra": [
+        "angelic",
+        "holy",
+        "light",
+        "blessing",
+        "short"
+      ]
+    },
+    "angelic.fanfare_short": {
+      "role": "moment",
+      "domain": "body",
+      "energy": "light",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "heroic",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "angelic",
+        "fanfare",
+        "divine",
+        "short"
+      ]
+    },
+    "shamanic.drum_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "shaman",
+        "drum",
+        "ritual",
+        "tribal",
+        "short"
+      ]
+    },
+    "shamanic.chant_short": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "air",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "shaman",
+        "chant",
+        "ritual",
+        "voice",
+        "short"
+      ]
+    },
+    "shamanic.ritual_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "shaman",
+        "ritual",
+        "fire",
+        "ambience",
+        "short"
+      ]
+    },
+    "nature.forest_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "huge",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "nature",
+        "forest",
+        "ambience",
+        "woods",
+        "short"
+      ]
+    },
+    "nature.leaves_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "nature",
+        "leaves",
+        "rustle",
+        "wind",
+        "short"
+      ]
+    },
+    "nature.wood_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "nature",
+        "wood",
+        "creak",
+        "tree",
+        "short"
+      ]
+    },
+    "nature.vines_short": {
+      "role": "cast",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "wood",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "nature",
+        "vine",
+        "plant",
+        "roots",
+        "short"
+      ]
+    },
+    "nature.stream_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "nature",
+        "water",
+        "stream",
+        "forest",
+        "short"
+      ]
+    },
+    "nature.druid_short": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "buff",
+        "attack"
+      ],
+      "extra": [
+        "nature",
+        "druid",
+        "magic",
+        "spell",
+        "short"
+      ]
+    },
+    "energy.mains_hum_short": {
+      "role": "ambient",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "hum",
+        "mains",
+        "electric",
+        "transformer",
+        "realistic",
+        "loop",
+        "short"
+      ]
+    },
+    "door.slide_short": {
+      "role": "moment",
+      "domain": "door",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "door",
+        "sliding",
+        "glass",
+        "metal",
+        "realistic",
+        "short"
+      ]
+    },
+    "door.airlock_short": {
+      "role": "moment",
+      "domain": "door",
+      "energy": "kinetic",
+      "tech": "fantascience",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "door",
+        "airlock",
+        "hatch",
+        "pressurized",
+        "scifi",
+        "realistic",
+        "short"
+      ]
+    },
+    "door.hydraulic_short": {
+      "role": "moment",
+      "domain": "door",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "door",
+        "hydraulic",
+        "servo",
+        "mechanical",
+        "scifi",
+        "realistic",
+        "short"
+      ]
+    },
+    "misc.metal_short": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "hit",
+        "interact"
+      ],
+      "extra": [
+        "metal",
+        "clank",
+        "foley",
+        "realistic",
+        "short"
+      ]
+    },
+    "misc.steam_short": {
+      "role": "moment",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "steam",
+        "hiss",
+        "pressure",
+        "foley",
+        "realistic",
+        "short"
+      ]
+    },
+    "misc.hydraulic_short": {
+      "role": "ambient",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "hydraulic",
+        "machine",
+        "foley",
+        "realistic",
+        "short"
+      ]
+    },
+    "misc.servo_short": {
+      "role": "moment",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "servo",
+        "motor",
+        "robot",
+        "foley",
+        "realistic",
+        "short"
+      ]
+    },
+    "misc.relay_short": {
+      "role": "ambient",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "relay",
+        "switch",
+        "electric",
+        "loop",
+        "realistic",
+        "short"
+      ]
+    },
+    "misc.glass_short": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "glass",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "glass",
+        "break",
+        "shatter",
+        "foley",
+        "realistic",
+        "short"
+      ]
+    },
+    "misc.sparks_short": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "tiny",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "sparks",
+        "electric",
+        "foley",
+        "realistic",
+        "short"
+      ]
+    },
+    "fantasy.cast_short": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "buff",
+        "attack"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "spell",
+        "cast",
+        "arcane",
+        "short"
+      ]
+    },
+    "fantasy.fire_short": {
+      "role": "cast",
+      "domain": "weapon",
+      "energy": "fire",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "fireball",
+        "fire",
+        "spell",
+        "short"
+      ]
+    },
+    "fantasy.portal_short": {
+      "role": "moment",
+      "domain": "body",
+      "energy": "energy",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "travel"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "portal",
+        "warp",
+        "arcane",
+        "short"
+      ]
+    },
+    "fantasy.enchant_short": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "buff",
+        "debuff"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "enchant",
+        "spell",
+        "arcane",
+        "short"
+      ]
+    },
+    "fantasy.ambient_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "arcane",
+        "ambient",
+        "loop",
+        "short"
+      ]
+    },
+    "fantasy.blast_short": {
+      "role": "cast",
+      "domain": "body",
+      "energy": "force",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "extreme",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "fantasy",
+        "magic",
+        "blast",
+        "spell",
+        "arcane",
+        "short"
+      ]
+    },
+    "cat.kitten_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "cat",
+        "kitten",
+        "meow",
+        "realistic",
+        "short"
+      ]
+    },
+    "cat.growl_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "cat",
+        "growl",
+        "angry",
+        "realistic",
+        "short"
+      ]
+    },
+    "cat.yowl_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "debuff"
+      ],
+      "extra": [
+        "cat",
+        "yowl",
+        "cry",
+        "realistic",
+        "short"
+      ]
+    },
+    "cat.chirp_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "cat",
+        "chirp",
+        "trill",
+        "realistic",
+        "short"
+      ]
+    },
+    "cat.fight_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "extreme",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "cat",
+        "fight",
+        "scream",
+        "realistic",
+        "short"
+      ]
+    },
+    "cat.beg_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "cat",
+        "beg",
+        "food",
+        "realistic",
+        "short"
+      ]
+    },
+    "cat.eat_short": {
+      "role": "ambient",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "cat",
+        "eating",
+        "food",
+        "realistic",
+        "short"
+      ]
+    },
+    "wolf.howl_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "ambient"
+      ],
+      "extra": [
+        "wolf",
+        "howl",
+        "pack",
+        "realistic",
+        "short"
+      ]
+    },
+    "wolf.growl_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "wolf",
+        "growl",
+        "snarl",
+        "realistic",
+        "short"
+      ]
+    },
+    "wolf.call_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "large",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "wolf",
+        "call",
+        "howl",
+        "realistic",
+        "short"
+      ]
+    },
+    "snake.rattle_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "alarm",
+      "material": "flesh",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "snake",
+        "rattlesnake",
+        "rattle",
+        "warning",
+        "realistic",
+        "short"
+      ]
+    },
+    "bat.screech_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "bat",
+        "screech",
+        "sonar",
+        "realistic",
+        "short"
+      ]
+    },
+    "bat.wings_short": {
+      "role": "ambient",
+      "domain": "creature",
+      "energy": "kinetic",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "bat",
+        "wings",
+        "flutter",
+        "realistic",
+        "short"
+      ]
+    },
+    "dragon.roar_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "huge",
+      "intensity": "extreme",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "dragon",
+        "roar",
+        "beast",
+        "fantasy",
+        "short"
+      ]
+    },
+    "dragon.fire_short": {
+      "role": "cast",
+      "domain": "creature",
+      "energy": "fire",
+      "tech": "organic",
+      "size": "huge",
+      "intensity": "extreme",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "dragon",
+        "fire",
+        "breath",
+        "fantasy",
+        "short"
+      ]
+    },
+    "dragon.wings_short": {
+      "role": "ambient",
+      "domain": "creature",
+      "energy": "kinetic",
+      "tech": "organic",
+      "size": "huge",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "dragon",
+        "wings",
+        "flap",
+        "fantasy",
+        "short"
+      ]
+    },
+    "undead.zombie_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "undead",
+        "zombie",
+        "moan",
+        "horror",
+        "short"
+      ]
+    },
+    "undead.skeleton_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "undead",
+        "skeleton",
+        "bones",
+        "rattle",
+        "short"
+      ]
+    },
+    "undead.ghost_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "undead",
+        "ghost",
+        "ghoul",
+        "haunt",
+        "short"
+      ]
+    },
+    "demonic.voice_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "demonic",
+        "voice",
+        "whisper",
+        "horror",
+        "short"
+      ]
+    },
+    "demonic.growl_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "extreme",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "energy",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "demonic",
+        "growl",
+        "scream",
+        "horror",
+        "short"
+      ]
+    },
+    "robot.movement_short": {
+      "role": "ambient",
+      "domain": "robot",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "robot",
+        "mech",
+        "servo",
+        "movement",
+        "short"
+      ]
+    },
+    "robot.droid_short": {
+      "role": "ui",
+      "domain": "robot",
+      "energy": "sonic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "robot",
+        "droid",
+        "beeps",
+        "astromech",
+        "short"
+      ]
+    },
+    "robot.android_short": {
+      "role": "creature",
+      "domain": "robot",
+      "energy": "sonic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "robot",
+        "android",
+        "voice",
+        "synthetic",
+        "short"
+      ]
+    },
+    "ai.glitch_short": {
+      "role": "ambient",
+      "domain": "computer",
+      "energy": "sonic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "ai",
+        "glitch",
+        "corrupted",
+        "malfunction",
+        "short"
+      ]
+    },
+    "ai.speak_short": {
+      "role": "ui",
+      "domain": "computer",
+      "energy": "sonic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "ai",
+        "robot",
+        "voice",
+        "speech",
+        "short"
+      ]
+    },
+    "shout.warcry_short": {
+      "role": "creature",
+      "domain": "body",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "heroic",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "buff"
+      ],
+      "extra": [
+        "shout",
+        "warcry",
+        "battle",
+        "human",
+        "short"
+      ]
+    },
+    "shout.effort_short": {
+      "role": "creature",
+      "domain": "body",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "shout",
+        "grunt",
+        "effort",
+        "human",
+        "short"
+      ]
+    },
+    "shout.crowd_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "heroic",
+      "material": "air",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "crowd",
+        "cheer",
+        "victory",
+        "human",
+        "short"
+      ]
+    },
+    "cat.purr_short": {
+      "role": "ambient",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "cat",
+        "purr",
+        "content",
+        "realistic",
+        "short"
+      ]
+    },
+    "undead.vampire_short": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "necrotic",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "debuff"
+      ],
+      "extra": [
+        "undead",
+        "vampire",
+        "fangs",
+        "bite",
+        "short"
+      ]
+    },
+    "machine.generator_loop_short": {
+      "role": "ambient",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "industrial",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "generator",
+        "motor",
+        "power",
+        "loop",
+        "short"
+      ]
+    },
+    "machine.static_short": {
+      "role": "ambient",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "neutral",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "static",
+        "noise",
+        "radio",
+        "loop",
+        "short"
+      ]
+    },
+    "alarm.siren_short": {
+      "role": "moment",
+      "domain": "hazard",
+      "energy": "neutral",
+      "tech": "modern",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "alarm",
+      "material": "air",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "siren",
+        "alarm",
+        "emergency",
+        "danger",
+        "short"
+      ]
+    },
+    "ufo.ambient_short": {
+      "role": "ambient",
+      "domain": "ufo",
+      "energy": "energy",
+      "tech": "alien",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ufo",
+        "ambience",
+        "space",
+        "strange",
+        "short"
+      ]
+    },
+    "ufo.drone_short": {
+      "role": "ambient",
+      "domain": "ufo",
+      "energy": "energy",
+      "tech": "alien",
+      "size": "huge",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ufo",
+        "drone",
+        "hum",
+        "space",
+        "short"
+      ]
+    },
+    "water.loop_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "water",
+        "stream",
+        "loop",
+        "ambient",
+        "liquid",
+        "short"
+      ]
+    },
+    "water.rain_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "water",
+        "rain",
+        "loop",
+        "ambient",
+        "weather",
+        "short"
+      ]
+    },
+    "lightning.charge_short": {
+      "role": "cast",
+      "domain": "weapon",
+      "energy": "electric",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "attack",
+        "buff"
+      ],
+      "extra": [
+        "lightning",
+        "electric",
+        "charge",
+        "spell",
+        "energy",
+        "short"
+      ]
+    },
+    "air.loop_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "air",
+        "wind",
+        "loop",
+        "ambient",
+        "weather",
+        "short"
+      ]
+    },
+    "fire.loop_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "fire",
+        "fireplace",
+        "campfire",
+        "loop",
+        "ambient",
+        "short"
+      ]
+    },
+    "light.torch_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient",
+        "interact"
+      ],
+      "extra": [
+        "light",
+        "torch",
+        "lantern",
+        "flame",
+        "loop",
+        "ambient",
+        "short"
+      ]
+    },
+    "light.lantern_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient",
+        "interact"
+      ],
+      "extra": [
+        "light",
+        "lantern",
+        "torch",
+        "flame",
+        "loop",
+        "ambient",
+        "short"
+      ]
+    },
+    "firearm.pistol": {
+      "role": "shot",
+      "domain": "weapon",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "firearm",
+        "pistol",
+        "handgun",
+        "gunshot",
+        "realistic"
+      ]
+    },
+    "firearm.rifle": {
+      "role": "shot",
+      "domain": "weapon",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "firearm",
+        "rifle",
+        "gunshot",
+        "realistic"
+      ]
+    },
+    "firearm.shotgun": {
+      "role": "shot",
+      "domain": "weapon",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "extreme",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "firearm",
+        "shotgun",
+        "gunshot",
+        "realistic"
+      ]
+    },
+    "firearm.reload": {
+      "role": "moment",
+      "domain": "weapon",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "firearm",
+        "reload",
+        "magazine",
+        "slide",
+        "realistic"
+      ]
+    },
+    "explosive.grenade": {
+      "role": "impact",
+      "domain": "weapon",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "extreme",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "explosive",
+        "grenade",
+        "blast",
+        "realistic"
+      ]
+    },
+    "explosive.cannon": {
+      "role": "impact",
+      "domain": "weapon",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "large",
+      "intensity": "extreme",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "explosive",
+        "cannon",
+        "artillery",
+        "realistic"
+      ]
+    },
+    "explosive.artillery": {
+      "role": "impact",
+      "domain": "weapon",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "huge",
+      "intensity": "extreme",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "explosive",
+        "artillery",
+        "shell",
+        "realistic"
+      ]
+    },
+    "explosive.fuse": {
+      "role": "moment",
+      "domain": "hazard",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "explosive",
+        "fuse",
+        "burning",
+        "realistic"
+      ]
+    },
+    "smoke.grenade": {
+      "role": "moment",
+      "domain": "weapon",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "smoke",
+        "grenade",
+        "gas",
+        "realistic"
+      ]
+    },
+    "smoke.flare": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "modern",
+      "size": "tiny",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "alarm",
+      "material": "energy",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "smoke",
+        "flare",
+        "signal",
+        "realistic"
+      ]
+    },
+    "smoke.extinguisher": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "smoke",
+        "extinguisher",
+        "spray",
+        "realistic"
+      ]
+    },
+    "instrument.strings": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "instrument",
+        "strings",
+        "guitar",
+        "violin",
+        "music"
+      ]
+    },
+    "instrument.winds": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "instrument",
+        "winds",
+        "flute",
+        "trumpet",
+        "music"
+      ]
+    },
+    "instrument.percussion": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "instrument",
+        "percussion",
+        "drum",
+        "bell",
+        "music"
+      ]
+    },
+    "footsteps.wood": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "travel",
+        "ambient"
+      ],
+      "extra": [
+        "footsteps",
+        "wood",
+        "walk",
+        "realistic"
+      ]
+    },
+    "footsteps.stone": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "stone",
+      "gameplay": [
+        "travel",
+        "ambient"
+      ],
+      "extra": [
+        "footsteps",
+        "stone",
+        "walk",
+        "realistic"
+      ]
+    },
+    "footsteps.grass": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "travel",
+        "ambient"
+      ],
+      "extra": [
+        "footsteps",
+        "grass",
+        "walk",
+        "realistic"
+      ]
+    },
+    "ambience.rain": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ambience",
+        "rain",
+        "weather",
+        "loop"
+      ]
+    },
+    "ambience.thunder": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "huge",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ambience",
+        "thunder",
+        "weather"
+      ]
+    },
+    "ambience.tavern": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ambience",
+        "tavern",
+        "crowd",
+        "loop"
+      ]
+    },
+    "ambience.dungeon": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "eerie",
+      "material": "stone",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ambience",
+        "dungeon",
+        "cave",
+        "loop"
+      ]
+    },
+    "ambience.campfire": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ambience",
+        "campfire",
+        "fire",
+        "loop"
+      ]
+    },
+    "crafting.blacksmith": {
+      "role": "impact",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "crafting",
+        "blacksmith",
+        "hammer",
+        "anvil"
+      ]
+    },
+    "crafting.saw": {
+      "role": "ambient",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "crafting",
+        "saw",
+        "wood",
+        "tool"
+      ]
+    },
+    "crafting.lockpick": {
+      "role": "moment",
+      "domain": "door",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "crafting",
+        "lockpick",
+        "lock",
+        "tool"
+      ]
+    },
+    "crafting.rope": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "crafting",
+        "rope",
+        "knot",
+        "tool"
+      ]
+    },
+    "food.pour": {
+      "role": "moment",
+      "domain": "body",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "food",
+        "pour",
+        "water",
+        "drink"
+      ]
+    },
+    "food.clink": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "food",
+        "glass",
+        "clink",
+        "toast"
+      ]
+    },
+    "food.sizzle": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "food",
+        "sizzle",
+        "cooking",
+        "fire"
+      ]
+    },
+    "food.bite": {
+      "role": "moment",
+      "domain": "body",
+      "energy": "kinetic",
+      "tech": "organic",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "food",
+        "bite",
+        "eat",
+        "apple"
+      ]
+    },
+    "ui.click": {
+      "role": "ui",
+      "domain": "computer",
+      "energy": "neutral",
+      "tech": "modern",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "plastic",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "ui",
+        "click",
+        "button"
+      ]
+    },
+    "ui.confirm": {
+      "role": "ui",
+      "domain": "computer",
+      "energy": "sonic",
+      "tech": "modern",
+      "size": "tiny",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "energy",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "ui",
+        "confirm",
+        "notification"
+      ]
+    },
+    "ui.error": {
+      "role": "ui",
+      "domain": "computer",
+      "energy": "sonic",
+      "tech": "modern",
+      "size": "tiny",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "alarm",
+      "material": "energy",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "ui",
+        "error",
+        "warning"
+      ]
+    },
+    "ui.page": {
+      "role": "ui",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "ui",
+        "page",
+        "book",
+        "paper"
+      ]
+    },
+    "ui.dice": {
+      "role": "ui",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "calm",
+      "material": "plastic",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "ui",
+        "dice",
+        "roll",
+        "table"
+      ]
+    },
+    "voice.pain": {
+      "role": "creature",
+      "domain": "body",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "voice",
+        "pain",
+        "grunt",
+        "human"
+      ]
+    },
+    "voice.effort": {
+      "role": "creature",
+      "domain": "body",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "voice",
+        "effort",
+        "grunt",
+        "human"
+      ]
+    },
+    "voice.whisper": {
+      "role": "creature",
+      "domain": "body",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "air",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "voice",
+        "whisper",
+        "human",
+        "creepy"
+      ]
+    },
+    "voice.crowd": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "voice",
+        "crowd",
+        "murmur",
+        "ambience"
+      ]
+    },
+    "glass.impact": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "glass",
+        "impact",
+        "clink",
+        "realistic"
+      ]
+    },
+    "glass.break": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "glass",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "glass",
+        "break",
+        "window",
+        "realistic"
+      ]
+    },
+    "glass.shatter": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "glass",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "glass",
+        "shatter",
+        "shards",
+        "realistic"
+      ]
+    },
+    "glass.bottle": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "normal",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "glass",
+      "gameplay": [
+        "hit",
+        "interact"
+      ],
+      "extra": [
+        "glass",
+        "bottle",
+        "shatter",
+        "realistic"
+      ]
+    },
+    "glass.crystal": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "arcane",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "glass",
+        "crystal",
+        "chime",
+        "magic"
+      ]
+    },
+    "dream.ambient": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "dream",
+        "ambience",
+        "sleep",
+        "loop"
+      ]
+    },
+    "dream.nightmare": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "dream",
+        "nightmare",
+        "horror"
+      ]
+    },
+    "dream.lucid": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "swell",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "dream",
+        "lucid",
+        "vision",
+        "magic"
+      ]
+    },
+    "psychedelic.swirl": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "loop",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "psychedelic",
+        "swirl",
+        "trip",
+        "hallucination"
+      ]
+    },
+    "psychedelic.hallucination": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "psychedelic",
+        "hallucination",
+        "voices",
+        "unreal"
+      ]
+    },
+    "psychedelic.reality": {
+      "role": "moment",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "swell",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "travel"
+      ],
+      "extra": [
+        "psychedelic",
+        "reality",
+        "shift",
+        "gateway"
+      ]
+    },
+    "glass.impact_short": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "glass",
+        "impact",
+        "clink",
+        "realistic",
+        "short"
+      ]
+    },
+    "glass.break_short": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "glass",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "glass",
+        "break",
+        "window",
+        "realistic",
+        "short"
+      ]
+    },
+    "glass.bottle_short": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "glass",
+      "gameplay": [
+        "hit",
+        "interact"
+      ],
+      "extra": [
+        "glass",
+        "bottle",
+        "shatter",
+        "realistic",
+        "short"
+      ]
+    },
+    "glass.crystal_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "arcane",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "glass",
+        "crystal",
+        "chime",
+        "magic",
+        "short"
+      ]
+    },
+    "explosive.cannon_short": {
+      "role": "impact",
+      "domain": "weapon",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "large",
+      "intensity": "extreme",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "explosive",
+        "cannon",
+        "artillery",
+        "realistic",
+        "short"
+      ]
+    },
+    "explosive.artillery_short": {
+      "role": "impact",
+      "domain": "weapon",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "huge",
+      "intensity": "extreme",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "explosive",
+        "artillery",
+        "shell",
+        "realistic",
+        "short"
+      ]
+    },
+    "explosive.fuse_short": {
+      "role": "moment",
+      "domain": "hazard",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "explosive",
+        "fuse",
+        "burning",
+        "realistic",
+        "short"
+      ]
+    },
+    "smoke.grenade_short": {
+      "role": "moment",
+      "domain": "weapon",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "smoke",
+        "grenade",
+        "gas",
+        "realistic",
+        "short"
+      ]
+    },
+    "smoke.flare_short": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "modern",
+      "size": "tiny",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "alarm",
+      "material": "energy",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "smoke",
+        "flare",
+        "signal",
+        "realistic",
+        "short"
+      ]
+    },
+    "smoke.extinguisher_short": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "modern",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "smoke",
+        "extinguisher",
+        "spray",
+        "realistic",
+        "short"
+      ]
+    },
+    "instrument.strings_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "instrument",
+        "strings",
+        "guitar",
+        "violin",
+        "music",
+        "short"
+      ]
+    },
+    "instrument.winds_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "instrument",
+        "winds",
+        "flute",
+        "trumpet",
+        "music",
+        "short"
+      ]
+    },
+    "footsteps.wood_short": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "travel",
+        "ambient"
+      ],
+      "extra": [
+        "footsteps",
+        "wood",
+        "walk",
+        "realistic",
+        "short"
+      ]
+    },
+    "footsteps.stone_short": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "stone",
+      "gameplay": [
+        "travel",
+        "ambient"
+      ],
+      "extra": [
+        "footsteps",
+        "stone",
+        "walk",
+        "realistic",
+        "short"
+      ]
+    },
+    "footsteps.grass_short": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "travel",
+        "ambient"
+      ],
+      "extra": [
+        "footsteps",
+        "grass",
+        "walk",
+        "realistic",
+        "short"
+      ]
+    },
+    "ambience.rain_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ambience",
+        "rain",
+        "weather",
+        "loop",
+        "short"
+      ]
+    },
+    "ambience.thunder_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "huge",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ambience",
+        "thunder",
+        "weather",
+        "short"
+      ]
+    },
+    "ambience.tavern_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ambience",
+        "tavern",
+        "crowd",
+        "loop",
+        "short"
+      ]
+    },
+    "ambience.dungeon_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "stone",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ambience",
+        "dungeon",
+        "cave",
+        "loop",
+        "short"
+      ]
+    },
+    "ambience.campfire_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "ambience",
+        "campfire",
+        "fire",
+        "loop",
+        "short"
+      ]
+    },
+    "crafting.blacksmith_short": {
+      "role": "impact",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "crafting",
+        "blacksmith",
+        "hammer",
+        "anvil",
+        "short"
+      ]
+    },
+    "crafting.saw_short": {
+      "role": "ambient",
+      "domain": "machine",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "wood",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "crafting",
+        "saw",
+        "wood",
+        "tool",
+        "short"
+      ]
+    },
+    "crafting.lockpick_short": {
+      "role": "moment",
+      "domain": "door",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "tense",
+      "material": "metal",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "crafting",
+        "lockpick",
+        "lock",
+        "tool",
+        "short"
+      ]
+    },
+    "crafting.rope_short": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "crafting",
+        "rope",
+        "knot",
+        "tool",
+        "short"
+      ]
+    },
+    "food.pour_short": {
+      "role": "moment",
+      "domain": "body",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "food",
+        "pour",
+        "water",
+        "drink",
+        "short"
+      ]
+    },
+    "food.sizzle_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "food",
+        "sizzle",
+        "cooking",
+        "fire",
+        "short"
+      ]
+    },
+    "voice.whisper_short": {
+      "role": "creature",
+      "domain": "body",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "air",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "voice",
+        "whisper",
+        "human",
+        "creepy",
+        "short"
+      ]
+    },
+    "voice.crowd_short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "sonic",
+      "tech": "organic",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "voice",
+        "crowd",
+        "murmur",
+        "ambience",
+        "short"
+      ]
+    },
+    "dream.ambient_short": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "energy",
+      "gameplay": [
+        "ambient"
+      ],
+      "extra": [
+        "dream",
+        "ambience",
+        "sleep",
+        "loop",
+        "short"
+      ]
+    },
+    "dream.nightmare_short": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "arcane",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "dream",
+        "nightmare",
+        "horror",
+        "short"
+      ]
+    },
+    "dream.lucid_short": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "arcane",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "buff"
+      ],
+      "extra": [
+        "dream",
+        "lucid",
+        "vision",
+        "magic",
+        "short"
+      ]
+    },
+    "psychedelic.swirl_short": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "psychedelic",
+        "swirl",
+        "trip",
+        "hallucination",
+        "short"
+      ]
+    },
+    "psychedelic.hallucination_short": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "psychedelic",
+        "hallucination",
+        "voices",
+        "unreal",
+        "short"
+      ]
+    },
+    "psychedelic.reality_short": {
+      "role": "moment",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "fantascience",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "eerie",
+      "material": "energy",
+      "gameplay": [
+        "travel"
+      ],
+      "extra": [
+        "psychedelic",
+        "reality",
+        "shift",
+        "gateway",
+        "short"
+      ]
+    },
+    "food.clink_short": {
+      "role": "moment",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "tiny",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "glass",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "food",
+        "glass",
+        "clink",
+        "toast",
+        "short"
+      ]
     }
   }
 }

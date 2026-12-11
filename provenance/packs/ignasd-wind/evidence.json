@@ -1,0 +1,21 @@
+{
+  "pack": "Wind (IgnasD)",
+  "slug": "ignasd-wind",
+  "author": "IgnasD",
+  "page": "https://opengameart.org/content/wind",
+  "fileUrl": "https://opengameart.org/sites/default/files/wind.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/wind-ignasd.zip",
+  "bytes": 263555,
+  "sha256": "8f6185f6eb836a5c35c492e8dabd276e507ba3e4dca0e7d551d04c689d0c0d63",
+  "pageSnapshot": "provenance/packs/ignasd-wind/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "CC0 Audio - Uploader: IgnasD"
+  ],
+  "licenceFileInside": null
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Electric Buzz (themightyglider)",
+  "slug": "themightyglider-buzz",
+  "author": "themightyglider",
+  "page": "https://opengameart.org/content/electric-buzz",
+  "fileUrl": "https://opengameart.org/sites/default/files/buzz.ogg",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/electric-buzz.ogg",
+  "bytes": 23644,
+  "sha256": "4427905b12e7dbd35613a45ab3cf6b74b10816888db3446b3acbadbe36829dd8",
+  "pageSnapshot": "provenance/packs/themightyglider-buzz/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

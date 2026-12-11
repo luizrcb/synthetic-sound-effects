@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Small stream in forest",
+  "slug": "freesound-559955",
+  "author": "Cinetony",
+  "page": "https://freesound.org/people/Cinetony/sounds/559955/",
+  "fileUrl": "https://cdn.freesound.org/previews/559/559955_5985747-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/559955.mp3",
+  "bytes": 1779312,
+  "sha256": "d7009b4fe9ae7633564aec000ac26bd7be62994bf223680b1d1fd5821fc7ed0e",
+  "pageSnapshot": "provenance/packs/freesound-559955/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

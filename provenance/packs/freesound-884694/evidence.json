@@ -1,0 +1,22 @@
+{
+  "pack": "Freesound: Sci-Fi Robot Voice - System Online (Clean AI)",
+  "slug": "freesound-884694",
+  "author": "FaddeiWang",
+  "page": "https://freesound.org/people/FaddeiWang/sounds/884694/",
+  "fileUrl": "https://cdn.freesound.org/previews/884/884694_19707554-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/884694.mp3",
+  "bytes": 93996,
+  "sha256": "dd678b7314d61f74fbf3ef502fdb5f68c4cceab6e3c49e3a381ff21b2cbea44a",
+  "pageSnapshot": "provenance/packs/freesound-884694/page.html",
+  "licenceLines": [
+    "). Free CC0 audio for indie games, podcasts, and sci-fi projects — no attribution required!",
+    "cc0",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

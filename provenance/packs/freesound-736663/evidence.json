@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Skeleton Gasp / Final Breath / Death Breath",
+  "slug": "freesound-736663",
+  "author": "kanyonwyvern",
+  "page": "https://freesound.org/people/kanyonwyvern/sounds/736663/",
+  "fileUrl": "https://cdn.freesound.org/previews/736/736663_15125504-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/736663.mp3",
+  "bytes": 67200,
+  "sha256": "4e3ba3f17d2edc4a64b19fad79032e3c0f0d9d1a6f00e778f9fd0f6c0bd26a34",
+  "pageSnapshot": "provenance/packs/freesound-736663/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

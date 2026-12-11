@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Ghastly Presence - Haunted Horror Ambience",
+  "slug": "freesound-657652",
+  "author": "LilMati",
+  "page": "https://freesound.org/people/LilMati/sounds/657652/",
+  "fileUrl": "https://cdn.freesound.org/previews/657/657652_6142149-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/657652.mp3",
+  "bytes": 256824,
+  "sha256": "ed94075bb609945faa7a13edbcd82c6c2836051ba5f2c8d6be9d56642562ac4d",
+  "pageSnapshot": "provenance/packs/freesound-657652/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

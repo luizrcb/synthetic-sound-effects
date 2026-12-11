@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Magic Dispell",
+  "slug": "freesound-dispell",
+  "author": "qubodup",
+  "page": "https://freesound.org/people/qubodup/sounds/817464/",
+  "fileUrl": "https://cdn.freesound.org/previews/817/817464_71257-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/817464.mp3",
+  "bytes": 31204,
+  "sha256": "bb42d1127ec274984350457942892cdcb4cf782ad3eee315ab6904457c6f1839",
+  "pageSnapshot": "provenance/packs/freesound-dispell/page.html",
+  "licenceLines": [
+    "cc0",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

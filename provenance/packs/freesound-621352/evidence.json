@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Male Yelling out a War Cry 3 - WITH reverb.wav",
+  "slug": "freesound-621352",
+  "author": "WelvynZPorterSamples",
+  "page": "https://freesound.org/people/WelvynZPorterSamples/sounds/621352/",
+  "fileUrl": "https://cdn.freesound.org/previews/621/621352_13749321-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/621352.mp3",
+  "bytes": 212760,
+  "sha256": "e5206938b1fb10a5bc7c403c0291775cc30932c53a061fea042ef6ff3f72d357",
+  "pageSnapshot": "provenance/packs/freesound-621352/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

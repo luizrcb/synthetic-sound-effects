@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Imitation of wolf growls",
+  "slug": "freesound-826786",
+  "author": "Ovkovko",
+  "page": "https://freesound.org/people/Ovkovko/sounds/826786/",
+  "fileUrl": "https://cdn.freesound.org/previews/826/826786_17675403-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/826786.mp3",
+  "bytes": 477049,
+  "sha256": "14b22260650aca7d1364f2e17d5f22aad8493d2cabd522e940441c51749f119b",
+  "pageSnapshot": "provenance/packs/freesound-826786/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

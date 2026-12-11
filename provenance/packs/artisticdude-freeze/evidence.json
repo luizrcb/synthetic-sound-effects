@@ -1,0 +1,21 @@
+{
+  "pack": "Freeze Spell (artisticdude)",
+  "slug": "artisticdude-freeze",
+  "author": "artisticdude",
+  "page": "https://opengameart.org/content/freeze-spell-0",
+  "fileUrl": "https://opengameart.org/sites/default/files/freeze.wav",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freeze-spell.wav",
+  "bytes": 613544,
+  "sha256": "dc16da845f18f88885db4584205a4ad9b84a8da6e377b79d4511b366cc8631f1",
+  "pageSnapshot": "provenance/packs/artisticdude-freeze/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "CC0 Sound Effects"
+  ],
+  "licenceFileInside": null
+}

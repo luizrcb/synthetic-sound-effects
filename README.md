@@ -1,10 +1,11 @@
 # SSE — Synthetic Sound Effects
 
-A CC0 sound effects library for Foundry VTT: lasers, energy weapons, robots and machines, alarms,
-radiation (geiger), UFO drones, vehicles, doors, computers and creatures. Every file is public domain,
-**no attribution required**, and every one can be traced back to the page and archive it came from.
+A CC0 sound effects library for Foundry VTT: lasers, energy, machines, vehicles, doors, computers,
+radiation (geiger), UFOs, creatures, potions, elements, light, fantasy, nature, undead, robots, AI,
+human shouts, firearms, explosives, foley, instruments, ambience and dream/psychedelic textures. Every file is public domain, **no attribution required**, and every one can be traced
+back to the page and archive it came from.
 
-- **160 sounds**, 12 categories, ~3.1 MB
+- **832 sounds**, 49 categories, ~27.1 MB
 - mono 44.1 kHz Ogg Vorbis, quality 4
 - one-shots peak-normalised to −2 dBFS, loops to −24 dBFS RMS
 - catalogue: [`audio-index.json`](audio-index.json) · vocabulary: [`tags.json`](tags.json) · sources: [`sources.json`](sources.json) · proof: [`provenance/`](provenance/)
@@ -24,6 +25,7 @@ sources.json                         one record per source pack (licence, page, 
 provenance/                          the evidence: page snapshots, licence files, hashes, report.md
 raw/                                 the downloaded archives, kept unmodified as proof
 tools/                               fetch, build, verify, audition
+docs/INTEGRATIONS.md                AA, Sequencer, PSFX and macro examples
 tests/                               smoke test for the Foundry module
 module.json                          Foundry VTT manifest (id: sse)
 scripts/sse.mjs                      the module: Sequencer database + API
@@ -36,17 +38,54 @@ lang/                                en and pt-BR settings strings
 | Category | Sounds | What it covers |
 | --- | --- | --- |
 | `laser` | 24 | light/heavy/retro/beam/burst/synth/pulse shots |
-| `energy` | 18 | force fields, charge, zaps, power-ups, phase jumps |
 | `impact` | 16 | blasts, low blasts, metal hits, retro blasts |
 | `vehicle` | 14 | engine loops (circular, deep, steady, large, small), thrusters |
-| `machine` | 15 | hums, pumps, rolling, saw, generator, loops, static |
-| `alarm` | 10 | klaxons, sirens, warning tones, alerts |
+| `machine` | 19 | hums, pumps, rolling, saw, generator, loops, static |
+| `alarm` | 12 | klaxons, sirens, warning tones, alerts |
 | `computer` | 14 | hums, terminal, beeps, chimes, notification |
 | `radiation` | 5 | geiger background/low/medium/extreme/hotspot loops |
-| `ufo` | 10 | ambience, drones, signals, warp, strange loop |
+| `ufo` | 14 | ambience, drones, signals, warp, strange loop |
 | `animal` | 24 | roars, howls, monsters, growls, insects, aliens, birds, pets |
-| `door` | 6 | open/close |
-| `misc` | 4 | slime, teleport |
+| `potion` | 20 | uncork, cork, shake, drink |
+| `water` | 17 | splashes, bubbles, stream and rain loops |
+| `ice` | 3 | freeze and shatter |
+| `lightning` | 8 | charge, strike, crackle |
+| `air` | 6 | gusts and wind loops |
+| `aura` | 5 | shimmer, pulse, drain |
+| `shapeshift` | 9 | morph, squelch, ooze |
+| `technomagic` | 4 | surge, shield, teleport |
+| `fire` | 12 | fire bursts, crackle, fireplace loops |
+| `light` | 11 | torch and lantern loops, lamp on/off, ignite |
+| `energy` | 46 | force fields, charges, realistic hums/arcs, long and short samples |
+| `door` | 24 | open/close, automatic, sliding, airlock, hydraulic |
+| `misc` | 36 | slime, teleport, metal, glass, steam, hydraulics, servos, switches |
+| `fantasy` | 36 | spell casts, fire/ice, portals, enchantments, blasts, arcane ambience |
+| `cat` | 48 | meows, purrs, hisses, growls, yowls, chirps, fights, eating |
+| `wolf` | 12 | howls, growls, calls |
+| `snake` | 7 | hisses, rattles |
+| `bat` | 7 | screeches, wings |
+| `dragon` | 15 | roars, fire breath, wings |
+| `undead` | 24 | zombies, skeletons, vampires, ghosts |
+| `angelic` | 12 | choirs, holy light, fanfares, short samples |
+| `demonic` | 10 | voices, laughs, growls |
+| `shamanic` | 12 | drums, chants, rituals, short samples |
+| `nature` | 34 | forest, leaves, wood, vines, streams, druid magic, short samples |
+| `robot` | 21 | movement, droids, androids, mechs |
+| `ai` | 10 | voices, glitches, speech |
+| `shout` | 14 | war cries, combat efforts, crowds |
+| `firearm` | 14 | pistol, rifle, shotgun, gun reload |
+| `glass` | 24 | impact, break, shatter, bottle, crystal |
+| `explosive` | 17 | grenades, cannon, artillery, fuse |
+| `smoke` | 12 | smoke grenade, flare, extinguisher |
+| `instrument` | 16 | strings, winds, percussion |
+| `footsteps` | 18 | wood, stone, grass |
+| `ambience` | 25 | rain, thunder, tavern, dungeon, campfire loops |
+| `crafting` | 21 | blacksmith, saw, lockpick, rope |
+| `food` | 18 | pour, glass clink, sizzle, bite |
+| `ui` | 16 | click, confirm, error, page turn, dice |
+| `voice` | 16 | pain, effort, whisper, crowd murmur |
+| `dream` | 15 | dream ambience, nightmare, lucid |
+| `psychedelic` | 15 | swirl, hallucination, reality shift |
 
 ## The catalogue
 
@@ -113,8 +152,9 @@ Dynamic selection is then a filter: *"a small fantascience weapon shot with ener
 
 ```sh
 npm run fetch            # download the packs, record licence evidence
-npm run fetch:freesound  # the CC0 geiger sounds (public previews)
+npm run fetch:freesound  # the CC0 Freesound sounds (public previews)
 npm run build            # process audio/ and write audio-index.json
+npm run build -- fire    # rebuild only one category (or group), leaving the rest untouched
 npm run verify           # hashes, formats, licences, facets; writes provenance/report.md
 npm run audition         # write audition.html
 npm run all              # build + verify + audition
@@ -134,6 +174,8 @@ proof for each pack lives in [`provenance/packs/`](provenance/packs/).
 Nothing was copied from PSFX, JB2A or any other module whose assets cannot be redistributed.
 
 ## Using it in Foundry
+
+See [`docs/INTEGRATIONS.md`](docs/INTEGRATIONS.md) for AA, Sequencer, PSFX and macro examples.
 
 The repository is also a Foundry VTT module (`module.json`, id `sse`). Install it from the manifest of
 the latest release:

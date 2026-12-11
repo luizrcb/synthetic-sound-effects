@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Explosion008.wav",
+  "slug": "freesound-337298",
+  "author": "klangfabrik",
+  "page": "https://freesound.org/people/klangfabrik/sounds/337298/",
+  "fileUrl": "https://cdn.freesound.org/previews/337/337298_181941-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/337298.mp3",
+  "bytes": 61104,
+  "sha256": "5c48a05d8e3116ae1d91363bb88728a0e16144ac8cc3f38e128885f634e10ee5",
+  "pageSnapshot": "provenance/packs/freesound-337298/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

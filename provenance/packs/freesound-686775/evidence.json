@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: meow-1.wav",
+  "slug": "freesound-686775",
+  "author": "nathan-osman",
+  "page": "https://freesound.org/people/nathan-osman/sounds/686775/",
+  "fileUrl": "https://cdn.freesound.org/previews/686/686775_2956624-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/686775.mp3",
+  "bytes": 27342,
+  "sha256": "0fac01655fa518de44ba97715892922873ba567e96462469b159c5271ccdd891",
+  "pageSnapshot": "provenance/packs/freesound-686775/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

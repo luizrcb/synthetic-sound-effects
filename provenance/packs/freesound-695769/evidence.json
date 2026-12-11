@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Campfire on the Beach",
+  "slug": "freesound-695769",
+  "author": "RyanKingArt",
+  "page": "https://freesound.org/people/RyanKingArt/sounds/695769/",
+  "fileUrl": "https://cdn.freesound.org/previews/695/695769_11069322-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/695769.mp3",
+  "bytes": 1342985,
+  "sha256": "7548f22aeeaca0898d9d0a09c98ee8e5a0d48c3f49f5a53535a1bea96c6d2ac4",
+  "pageSnapshot": "provenance/packs/freesound-695769/page.html",
+  "licenceLines": [
+    "Campfire on the Beach. Recorded at Ocean Park Washington. Licensed as Creative Commons 0. Enjoy!",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

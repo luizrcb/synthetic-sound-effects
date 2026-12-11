@@ -81,6 +81,24 @@ const radiant = api.resolve({ damageType: 'radiant' });
 assert.ok(radiant, 'a damage type resolves to a sound');
 assert.equal(radiant.facets.energy, 'energy', 'radiant resolves to energy');
 
+const fire = api.resolve({ damageType: 'fire' });
+assert.ok(fire, 'fire resolves to a sound');
+assert.equal(fire.facets.energy, 'fire', 'fire resolves to the fire elements');
+
+const lightning = api.resolve({ damageType: 'lightning' });
+assert.ok(lightning, 'lightning resolves to a sound');
+assert.equal(lightning.facets.energy, 'electric', 'lightning resolves to electric energy');
+
+const healing = api.find({ category: 'potion', gameplay: 'heal' });
+assert.ok(healing.length > 0, 'potions carry the heal cue');
+
+const lights = api.find({ category: 'light' });
+assert.ok(lights.length >= 7, 'the light category has torch, lantern, lamp and ignite sounds');
+
+assert.equal(api.compat.psfx('psfx.weapon-swooshes.fire'), 'fantasy.fire', 'PSFX fire swoosh maps to fantasy fire');
+assert.equal(api.compat.psfx('psfx.3rd-level-spells.fireball'), 'fantasy.fire', 'PSFX fireball maps to fantasy fire');
+assert.equal(api.compat.psfx('psfx.unknown.path'), null, 'unknown PSFX paths do not map');
+
 const alarm = api.resolve({ moment: 'alarm' });
 assert.ok(alarm, 'an alarm moment resolves');
 assert.equal(alarm.facets.mood, 'alarm');

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Rustling of dry leaves",
+  "slug": "freesound-771130",
+  "author": "SpinOpel",
+  "page": "https://freesound.org/people/SpinOpel/sounds/771130/",
+  "fileUrl": "https://cdn.freesound.org/previews/771/771130_16303686-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/771130.mp3",
+  "bytes": 350995,
+  "sha256": "4183872fd0b302a0e401e1652481d2c27139381048b3a83739b0a6749887a7c2",
+  "pageSnapshot": "provenance/packs/freesound-771130/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

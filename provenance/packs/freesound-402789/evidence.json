@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Small pistol gunshot indoors",
+  "slug": "freesound-402789",
+  "author": "acidsnowflake",
+  "page": "https://freesound.org/people/acidsnowflake/sounds/402789/",
+  "fileUrl": "https://cdn.freesound.org/previews/402/402789_7111288-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/402789.mp3",
+  "bytes": 66844,
+  "sha256": "058a1196e86452e67fe2588f1247e69e0ffd7687e07b93ce737bd62d1df60b4f",
+  "pageSnapshot": "provenance/packs/freesound-402789/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

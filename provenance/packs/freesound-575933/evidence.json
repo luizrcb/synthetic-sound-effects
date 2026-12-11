@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Cat Purr",
+  "slug": "freesound-575933",
+  "author": "RazzleDizzle",
+  "page": "https://freesound.org/people/RazzleDizzle/sounds/575933/",
+  "fileUrl": "https://cdn.freesound.org/previews/575/575933_1824398-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/575933.mp3",
+  "bytes": 134852,
+  "sha256": "956f590d9bb829566c6bda43f7074ab607142dcbd7ed7551835ce4b5cf827d74",
+  "pageSnapshot": "provenance/packs/freesound-575933/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

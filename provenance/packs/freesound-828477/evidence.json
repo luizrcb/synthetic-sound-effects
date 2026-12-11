@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Glass Bottles Shattering",
+  "slug": "freesound-828477",
+  "author": "BlondPanda",
+  "page": "https://freesound.org/people/BlondPanda/sounds/828477/",
+  "fileUrl": "https://cdn.freesound.org/previews/828/828477_8927049-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/828477.mp3",
+  "bytes": 830832,
+  "sha256": "f59d8fcc2ec01f75f13704d6817f539ebe26a616a261b88bed24674a99fe7765",
+  "pageSnapshot": "provenance/packs/freesound-828477/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Paisaje-sonoro-uem-Puertas automaticas",
+  "slug": "freesound-auto-door-campus",
+  "author": "almalaut",
+  "page": "https://freesound.org/people/almalaut/sounds/377891/",
+  "fileUrl": "https://cdn.freesound.org/previews/377/377891_6988448-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/377891.mp3",
+  "bytes": 115309,
+  "sha256": "a0dcde99c5320fd6c90bec3e183f6659e8853bf994c12cdd71c7c31886d51d4c",
+  "pageSnapshot": "provenance/packs/freesound-auto-door-campus/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: footsteps shoes hollow wood platform.flac",
+  "slug": "freesound-451142",
+  "author": "kyles",
+  "page": "https://freesound.org/people/kyles/sounds/451142/",
+  "fileUrl": "https://cdn.freesound.org/previews/451/451142_612689-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/451142.mp3",
+  "bytes": 313248,
+  "sha256": "ba4878ba3282e0a3a7f519ed10c1ec4d8672413fed729305833de8d1e3f43661",
+  "pageSnapshot": "provenance/packs/freesound-451142/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

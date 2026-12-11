@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: A_Dungeon_Ambience_Loop.wav",
+  "slug": "freesound-422720",
+  "author": "Grubzyy",
+  "page": "https://freesound.org/people/Grubzyy/sounds/422720/",
+  "fileUrl": "https://cdn.freesound.org/previews/422/422720_4253642-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/422720.mp3",
+  "bytes": 655680,
+  "sha256": "ddc152046aa4412327ec9561b934868c1bd57e2b5323facb76f2652c7367fed1",
+  "pageSnapshot": "provenance/packs/freesound-422720/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

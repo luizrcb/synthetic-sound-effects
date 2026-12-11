@@ -21,13 +21,7 @@ const PROV = path.join(ROOT, 'provenance', 'packs');
 const UA = 'sse-provenance/1.0 (+https://github.com/luizrcb/synthetic-sound-effects)';
 
 /** Every Freesound sound we take. All CC0; the page is checked before anything is kept. */
-const SOUNDS = [
-  { id: 555919, slug: 'freesound-geiger-low', page: 'https://freesound.org/people/cookies+policy/sounds/555919/', title: 'Geiger counter clicks (LOW)' },
-  { id: 555923, slug: 'freesound-geiger-med', page: 'https://freesound.org/people/cookies+policy/sounds/555923/', title: 'Geiger counter clicks (MED)' },
-  { id: 555921, slug: 'freesound-geiger-extreme', page: 'https://freesound.org/people/cookies+policy/sounds/555921/', title: 'Geiger counter clicks (EXTREME)' },
-  { id: 555922, slug: 'freesound-geiger-bg', page: 'https://freesound.org/people/cookies+policy/sounds/555922/', title: 'Geiger counter clicks (BG, NO RADIATION)' },
-  { id: 555930, slug: 'freesound-geiger-hotspot', page: 'https://freesound.org/people/cookies+policy/sounds/555930/', title: 'Geiger Counter Hotspot (Slow)' }
-];
+const SOUNDS = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools', 'freesound-sources.json'), 'utf8'));
 
 const sha256 = buffer => crypto.createHash('sha256').update(buffer).digest('hex');
 
@@ -51,8 +45,10 @@ const text = html =>
 async function main() {
   fs.mkdirSync(RAW, { recursive: true });
   const sources = [];
+  const wanted = process.argv.slice(2);
 
   for (const sound of SOUNDS) {
+    if (wanted.length && !wanted.includes(sound.slug)) continue;
     const dir = path.join(PROV, sound.slug);
     fs.mkdirSync(dir, { recursive: true });
     process.stdout.write(`${sound.slug} … `);

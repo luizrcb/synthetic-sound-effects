@@ -1,0 +1,20 @@
+{
+  "pack": "Catching fire (themightyglider)",
+  "slug": "themightyglider-catching-fire",
+  "author": "themightyglider",
+  "page": "https://opengameart.org/content/catching-fire",
+  "fileUrl": "https://opengameart.org/sites/default/files/flame_0.ogg",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/catching-fire.ogg",
+  "bytes": 8259,
+  "sha256": "c1eaafba3746374c68c30dc8b7ec895dac0e1e66064522f03340dc9b2da4a2cd",
+  "pageSnapshot": "provenance/packs/themightyglider-catching-fire/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

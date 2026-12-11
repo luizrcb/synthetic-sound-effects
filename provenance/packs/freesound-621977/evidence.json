@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Multiple Bones Cracking",
+  "slug": "freesound-621977",
+  "author": "rydra_wong",
+  "page": "https://freesound.org/people/rydra_wong/sounds/621977/",
+  "fileUrl": "https://cdn.freesound.org/previews/621/621977_13685159-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/621977.mp3",
+  "bytes": 57721,
+  "sha256": "76eb7a02a17d36a57c6dbf72da0f7bd8077ca010a4e93342d936dec9c6b0a53d",
+  "pageSnapshot": "provenance/packs/freesound-621977/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

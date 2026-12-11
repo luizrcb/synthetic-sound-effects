@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Wake Up",
+  "slug": "freesound-730963",
+  "author": "SoundBiterSFX",
+  "page": "https://freesound.org/people/SoundBiterSFX/sounds/730963/",
+  "fileUrl": "https://cdn.freesound.org/previews/730/730963_15857333-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/730963.mp3",
+  "bytes": 1048438,
+  "sha256": "2120d0e1a27961a1a889902b7d0a38a9b38ccef2be94c5e16f33cbe169c7984b",
+  "pageSnapshot": "provenance/packs/freesound-730963/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

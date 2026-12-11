@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: shamanic drum 2.ogg",
+  "slug": "freesound-275377",
+  "author": "adharca",
+  "page": "https://freesound.org/people/adharca/sounds/275377/",
+  "fileUrl": "https://cdn.freesound.org/previews/275/275377_4366671-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/275377.mp3",
+  "bytes": 242352,
+  "sha256": "547221e3c6711a2fcb8e242e52b3ead7a161f84dfeb7a774adbf81ef7592eb88",
+  "pageSnapshot": "provenance/packs/freesound-275377/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

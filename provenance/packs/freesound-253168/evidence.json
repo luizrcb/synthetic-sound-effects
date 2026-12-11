@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: SFX UI Button Click",
+  "slug": "freesound-253168",
+  "author": "suntemple",
+  "page": "https://freesound.org/people/suntemple/sounds/253168/",
+  "fileUrl": "https://cdn.freesound.org/previews/253/253168_4404552-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/253168.mp3",
+  "bytes": 5844,
+  "sha256": "8900ecddb6fe60ce3fa652dd0e9b9cee6ec02ab2bb8d462c409de3cf6dec0f9c",
+  "pageSnapshot": "provenance/packs/freesound-253168/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

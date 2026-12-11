@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Four_Voices_Whispering_6_wEcho.wav",
+  "slug": "freesound-193818",
+  "author": "geoneo0",
+  "page": "https://freesound.org/people/geoneo0/sounds/193818/",
+  "fileUrl": "https://cdn.freesound.org/previews/193/193818_2000738-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/193818.mp3",
+  "bytes": 283654,
+  "sha256": "48b15a42bdaebcd6e4cc22aebfcd6bf3ca402c497de04048adc8f4a0ec023cd1",
+  "pageSnapshot": "provenance/packs/freesound-193818/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

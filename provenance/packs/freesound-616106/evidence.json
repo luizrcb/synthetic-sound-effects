@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Blessing.wav",
+  "slug": "freesound-616106",
+  "author": "younoise",
+  "page": "https://freesound.org/people/younoise/sounds/616106/",
+  "fileUrl": "https://cdn.freesound.org/previews/616/616106_2346185-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/616106.mp3",
+  "bytes": 261497,
+  "sha256": "2309d532e5b16b11ba418c06141611da7d9d748da25476470f0b946c90fe7e7c",
+  "pageSnapshot": "provenance/packs/freesound-616106/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "pack": "40 CC0 water, splash and slime SFX (rubberduck)",
+  "slug": "rduck-40-water",
+  "author": "rubberduck",
+  "page": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+  "fileUrl": "https://opengameart.org/sites/default/files/water-splash-slime-sfx.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/rduck-40-water.zip",
+  "bytes": 2259262,
+  "sha256": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+  "pageSnapshot": "provenance/packs/rduck-40-water/page.html",
+  "licenceLines": [
+    "40 CC0 water / splash / slime SFX | OpenGameArt.org",
+    "40 CC0 water / splash / slime SFX",
+    "License(s):",
+    "CC0",
+    "CC0 Audio - Uploader: rubberduck",
+    "CC0 Sound Effects",
+    "SoundFX Library [CC0]"
+  ],
+  "licenceFileInside": null
+}

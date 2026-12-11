@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: gun reload",
+  "slug": "freesound-804823",
+  "author": "Filmsounduser",
+  "page": "https://freesound.org/people/Filmsounduser/sounds/804823/",
+  "fileUrl": "https://cdn.freesound.org/previews/804/804823_16580571-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/804823.mp3",
+  "bytes": 18816,
+  "sha256": "9f4b6fb39d9238d3dbfe7bda3a5bc433b9f178886944e0905cb449f37c7f0c4b",
+  "pageSnapshot": "provenance/packs/freesound-804823/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

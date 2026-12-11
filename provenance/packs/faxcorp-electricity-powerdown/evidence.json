@@ -1,0 +1,20 @@
+{
+  "pack": "Electricity Game Sound Pack: power down (faxcorp)",
+  "slug": "faxcorp-electricity-powerdown",
+  "author": "faxcorp",
+  "page": "https://opengameart.org/content/electricity-game-sound-pack",
+  "fileUrl": "https://opengameart.org/sites/default/files/powerdown.wav",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/electricity-power-down.wav",
+  "bytes": 353196,
+  "sha256": "3db6a8a58a9b71460dda4208c14b347a02086c1567d0e870d1e5370f75611bb5",
+  "pageSnapshot": "provenance/packs/faxcorp-electricity-powerdown/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

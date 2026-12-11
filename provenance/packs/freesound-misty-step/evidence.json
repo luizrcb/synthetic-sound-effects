@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Misty Step",
+  "slug": "freesound-misty-step",
+  "author": "LucasDuff",
+  "page": "https://freesound.org/people/LucasDuff/sounds/516081/",
+  "fileUrl": "https://cdn.freesound.org/previews/516/516081_8272463-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/516081.mp3",
+  "bytes": 156576,
+  "sha256": "cb1dd8b748a3ccdc864f8d297fcf49f9c5a85161eb74d3b8a819f1e1bfbdf63c",
+  "pageSnapshot": "provenance/packs/freesound-misty-step/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

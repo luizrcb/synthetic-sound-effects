@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Wing flapping",
+  "slug": "freesound-710731",
+  "author": "Justjooning",
+  "page": "https://freesound.org/people/Justjooning/sounds/710731/",
+  "fileUrl": "https://cdn.freesound.org/previews/710/710731_15407131-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/710731.mp3",
+  "bytes": 376413,
+  "sha256": "1d049752bd951639d74b262fdb8a76ee009d0b3215f1ec3126f36e75489a0fe3",
+  "pageSnapshot": "provenance/packs/freesound-710731/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

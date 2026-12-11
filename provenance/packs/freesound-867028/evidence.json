@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Cannon Fire",
+  "slug": "freesound-867028",
+  "author": "raphavpires",
+  "page": "https://freesound.org/people/raphavpires/sounds/867028/",
+  "fileUrl": "https://cdn.freesound.org/previews/867/867028_15638039-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/867028.mp3",
+  "bytes": 78385,
+  "sha256": "538dfd97a3b599b476cd21c11148301af1cc390f14a5d4a92305741e3117ed9b",
+  "pageSnapshot": "provenance/packs/freesound-867028/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

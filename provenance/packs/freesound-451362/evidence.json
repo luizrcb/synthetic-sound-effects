@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: crowd int medium cafeteria murmur echo heard from outside with busy throaty traffic India.flac",
+  "slug": "freesound-451362",
+  "author": "kyles",
+  "page": "https://freesound.org/people/kyles/sounds/451362/",
+  "fileUrl": "https://cdn.freesound.org/previews/451/451362_612689-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/451362.mp3",
+  "bytes": 2649600,
+  "sha256": "f8aa86f7ffa9a25fc67c44ed0ed6aed48485d84da6156be39cdcec5da44dba75",
+  "pageSnapshot": "provenance/packs/freesound-451362/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

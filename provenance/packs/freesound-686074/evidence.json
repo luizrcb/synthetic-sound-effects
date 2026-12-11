@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: A rifle gun shot",
+  "slug": "freesound-686074",
+  "author": "1234Thekrebwgus",
+  "page": "https://freesound.org/people/1234Thekrebwgus/sounds/686074/",
+  "fileUrl": "https://cdn.freesound.org/previews/686/686074_12734737-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/686074.mp3",
+  "bytes": 36840,
+  "sha256": "45f8efe3316dc8ea8d2e1c3398364b743dc66050020e6c0a608810f4790cda14",
+  "pageSnapshot": "provenance/packs/freesound-686074/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

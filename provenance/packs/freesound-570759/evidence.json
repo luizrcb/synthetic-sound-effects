@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Leaves Rustling",
+  "slug": "freesound-570759",
+  "author": "ericnorcross81",
+  "page": "https://freesound.org/people/ericnorcross81/sounds/570759/",
+  "fileUrl": "https://cdn.freesound.org/previews/570/570759_6970469-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/570759.mp3",
+  "bytes": 1468896,
+  "sha256": "f1663e2c2b3b8386100ab11892380fd588cc64d4310462cf9593c3f19b4824b6",
+  "pageSnapshot": "provenance/packs/freesound-570759/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Sci-Fi Gateway",
+  "slug": "freesound-752034",
+  "author": "Bachsambora",
+  "page": "https://freesound.org/people/Bachsambora/sounds/752034/",
+  "fileUrl": "https://cdn.freesound.org/previews/752/752034_11667196-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/752034.mp3",
+  "bytes": 25990,
+  "sha256": "a5dce877213422ccc589a2c0494e6ce7f86b9574491121e0e0a02dc7975469fb",
+  "pageSnapshot": "provenance/packs/freesound-752034/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

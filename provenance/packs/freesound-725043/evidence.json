@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Kitten_Meows",
+  "slug": "freesound-725043",
+  "author": "Countrygirls13",
+  "page": "https://freesound.org/people/Countrygirls13/sounds/725043/",
+  "fileUrl": "https://cdn.freesound.org/previews/725/725043_13111422-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/725043.mp3",
+  "bytes": 149328,
+  "sha256": "05e48313276d80993ad56ebdaf338f0b1cd624031efc128ff1bac22365afdd5a",
+  "pageSnapshot": "provenance/packs/freesound-725043/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

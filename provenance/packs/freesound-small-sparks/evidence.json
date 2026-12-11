@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: small electric sparks",
+  "slug": "freesound-small-sparks",
+  "author": "nathvandykOWI",
+  "page": "https://freesound.org/people/nathvandykOWI/sounds/655812/",
+  "fileUrl": "https://cdn.freesound.org/previews/655/655812_13723358-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/655812.mp3",
+  "bytes": 406469,
+  "sha256": "5a417cc8c47cfe98a25ba88ae3a3d3fbcc2925e4c5d934060436a4e69e5b3c0e",
+  "pageSnapshot": "provenance/packs/freesound-small-sparks/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

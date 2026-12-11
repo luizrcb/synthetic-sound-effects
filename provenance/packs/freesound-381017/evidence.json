@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: ZOOM0004_TrLR_trim_fast.wav",
+  "slug": "freesound-381017",
+  "author": "techyactor15",
+  "page": "https://freesound.org/people/techyactor15/sounds/381017/",
+  "fileUrl": "https://cdn.freesound.org/previews/381/381017_4031233-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/381017.mp3",
+  "bytes": 213984,
+  "sha256": "9022cc6db22af91216f373c8a52bbeaf74d4644042b5f04957e448a38d2cdf60",
+  "pageSnapshot": "provenance/packs/freesound-381017/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

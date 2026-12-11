@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: User Interface, Beep, Error, 404, Glitch",
+  "slug": "freesound-713179",
+  "author": "Vein_Adams",
+  "page": "https://freesound.org/people/Vein_Adams/sounds/713179/",
+  "fileUrl": "https://cdn.freesound.org/previews/713/713179_14535773-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/713179.mp3",
+  "bytes": 21528,
+  "sha256": "84a5087657259829e786d2e08b94e7efdf31ebffc2899e000d3ae4485f814ed4",
+  "pageSnapshot": "provenance/packs/freesound-713179/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

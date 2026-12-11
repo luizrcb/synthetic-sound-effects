@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Forest Ambience 1.wav",
+  "slug": "freesound-564436",
+  "author": "Fester993",
+  "page": "https://freesound.org/people/Fester993/sounds/564436/",
+  "fileUrl": "https://cdn.freesound.org/previews/564/564436_5456250-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/564436.mp3",
+  "bytes": 4164816,
+  "sha256": "44b88ea212b11a94ae7dba7ad8cb729de44020bebcec0889902fc8ee7ccb012c",
+  "pageSnapshot": "provenance/packs/freesound-564436/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

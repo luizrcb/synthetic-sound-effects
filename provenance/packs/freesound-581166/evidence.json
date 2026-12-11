@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Heavens Reprise",
+  "slug": "freesound-581166",
+  "author": "magnuswaker",
+  "page": "https://freesound.org/people/magnuswaker/sounds/581166/",
+  "fileUrl": "https://cdn.freesound.org/previews/581/581166_11537497-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/581166.mp3",
+  "bytes": 357352,
+  "sha256": "6565f875cef6baa82222e45725485bec0730afddbb4e7377d5a1d3943180b024",
+  "pageSnapshot": "provenance/packs/freesound-581166/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Hiking Boot Footsteps on Grass",
+  "slug": "freesound-521587",
+  "author": "Fission9",
+  "page": "https://freesound.org/people/Fission9/sounds/521587/",
+  "fileUrl": "https://cdn.freesound.org/previews/521/521587_9395330-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/521587.mp3",
+  "bytes": 78480,
+  "sha256": "13657d6ebcce7616163ff2aae46c8f55bf337ea92e7ce8f1d710a5b2c4a96f36",
+  "pageSnapshot": "provenance/packs/freesound-521587/page.html",
+  "licenceLines": [
+    "This is quality, thanks for making it cc0 as well. Big ups.",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

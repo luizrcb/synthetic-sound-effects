@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: cat meow short",
+  "slug": "freesound-412017",
+  "author": "skymary",
+  "page": "https://freesound.org/people/skymary/sounds/412017/",
+  "fileUrl": "https://cdn.freesound.org/previews/412/412017_3652520-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/412017.mp3",
+  "bytes": 42374,
+  "sha256": "f03862bbf71599e324b4091381acb34915f38fb459f0a3ae62413bd05c6ee4b5",
+  "pageSnapshot": "provenance/packs/freesound-412017/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

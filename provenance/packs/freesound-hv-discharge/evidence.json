@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: high-voltage-discharge-2",
+  "slug": "freesound-hv-discharge",
+  "author": "follytowers",
+  "page": "https://freesound.org/people/follytowers/sounds/415962/",
+  "fileUrl": "https://cdn.freesound.org/previews/415/415962_6668765-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/415962.mp3",
+  "bytes": 256015,
+  "sha256": "be3537b032cd1121d73a44b0bc46c173cb639ca20dbac964be19b03968989e7f",
+  "pageSnapshot": "provenance/packs/freesound-hv-discharge/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

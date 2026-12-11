@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: portal gate opening",
+  "slug": "freesound-portal-gate",
+  "author": "berkup",
+  "page": "https://freesound.org/people/berkup/sounds/768664/",
+  "fileUrl": "https://cdn.freesound.org/previews/768/768664_3076124-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/768664.mp3",
+  "bytes": 207733,
+  "sha256": "fc987d9c655e6bdbf193cafe620e9536fb5756a8cbb0372d780646c0bc40a871",
+  "pageSnapshot": "provenance/packs/freesound-portal-gate/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

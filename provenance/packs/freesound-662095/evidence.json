@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: amb_forest_night.wav",
+  "slug": "freesound-662095",
+  "author": "Dokuta_Gerovv",
+  "page": "https://freesound.org/people/Dokuta_Gerovv/sounds/662095/",
+  "fileUrl": "https://cdn.freesound.org/previews/662/662095_11310256-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/662095.mp3",
+  "bytes": 1529808,
+  "sha256": "7654d6c0d48a676253ff069ff67b9341bbffc30b6b9162565c0eeecb23df8051",
+  "pageSnapshot": "provenance/packs/freesound-662095/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

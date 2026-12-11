@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Far ethereal chimes",
+  "slug": "freesound-463563",
+  "author": "moogsy",
+  "page": "https://freesound.org/people/moogsy/sounds/463563/",
+  "fileUrl": "https://cdn.freesound.org/previews/463/463563_3649040-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/463563.mp3",
+  "bytes": 445639,
+  "sha256": "616d96270c474d306de44c08db82680fffa7eca9915169ebf267e3fb5563fe0e",
+  "pageSnapshot": "provenance/packs/freesound-463563/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

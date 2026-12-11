@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Wine Glass",
+  "slug": "freesound-362936",
+  "author": "deleted_user_6622479",
+  "page": "https://freesound.org/people/deleted_user_6622479/sounds/362936/",
+  "fileUrl": "https://cdn.freesound.org/previews/362/362936_6622479-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/362936.mp3",
+  "bytes": 271150,
+  "sha256": "86530bd89fefe32530a4ca1bdbb70ef5db2314671ce127e8f6e44df27099af67",
+  "pageSnapshot": "provenance/packs/freesound-362936/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

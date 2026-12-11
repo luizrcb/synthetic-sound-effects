@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Ice Spell Freeze",
+  "slug": "freesound-ice-freeze",
+  "author": "Qvantor",
+  "page": "https://freesound.org/people/Qvantor/sounds/880760/",
+  "fileUrl": "https://cdn.freesound.org/previews/880/880760_19512113-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/880760.mp3",
+  "bytes": 56736,
+  "sha256": "eef73e7b6927b421129168cb46defcd8a4d7c204ceddfb12f314897bd2944a7b",
+  "pageSnapshot": "provenance/packs/freesound-ice-freeze/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

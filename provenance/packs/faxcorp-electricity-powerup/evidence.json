@@ -1,0 +1,20 @@
+{
+  "pack": "Electricity Game Sound Pack: power up (faxcorp)",
+  "slug": "faxcorp-electricity-powerup",
+  "author": "faxcorp",
+  "page": "https://opengameart.org/content/electricity-game-sound-pack",
+  "fileUrl": "https://opengameart.org/sites/default/files/powerup.wav",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/electricity-power-up.wav",
+  "bytes": 372180,
+  "sha256": "83995e33a847656ec6120e111de27293be962437ff79b7d85ca061ba374bfb4c",
+  "pageSnapshot": "provenance/packs/faxcorp-electricity-powerup/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

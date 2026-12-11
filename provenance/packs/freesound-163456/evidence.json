@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Pistol Shot",
+  "slug": "freesound-163456",
+  "author": "LeMudCrab",
+  "page": "https://freesound.org/people/LeMudCrab/sounds/163456/",
+  "fileUrl": "https://cdn.freesound.org/previews/163/163456_2263027-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/163456.mp3",
+  "bytes": 12837,
+  "sha256": "80138b2c7a872311a3011fe43357e885fb416c9b4cb1ccf17fdc72d8ada87729",
+  "pageSnapshot": "provenance/packs/freesound-163456/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

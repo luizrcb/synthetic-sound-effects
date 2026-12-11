@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Vampire bites and drinks blood",
+  "slug": "freesound-760249",
+  "author": "Cerise_Virtuelle",
+  "page": "https://freesound.org/people/Cerise_Virtuelle/sounds/760249/",
+  "fileUrl": "https://cdn.freesound.org/previews/760/760249_16331384-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/760249.mp3",
+  "bytes": 397732,
+  "sha256": "fb7c321e2e794a928e93cee6b93ac9f700018d527fcc3461e484ad826ac751a3",
+  "pageSnapshot": "provenance/packs/freesound-760249/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

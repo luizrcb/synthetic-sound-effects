@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Sawing wood 01",
+  "slug": "freesound-658878",
+  "author": "xkeril",
+  "page": "https://freesound.org/people/xkeril/sounds/658878/",
+  "fileUrl": "https://cdn.freesound.org/previews/658/658878_13504080-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/658878.mp3",
+  "bytes": 996720,
+  "sha256": "04aa95e0c6b97b7f8239860bd7b4dee42a1755ee6c622cda82feb7435bdc4959",
+  "pageSnapshot": "provenance/packs/freesound-658878/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

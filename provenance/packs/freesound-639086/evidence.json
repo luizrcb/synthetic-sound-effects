@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Tiny metal/lockpicking",
+  "slug": "freesound-639086",
+  "author": "cappellacciocrew",
+  "page": "https://freesound.org/people/cappellacciocrew/sounds/639086/",
+  "fileUrl": "https://cdn.freesound.org/previews/639/639086_9917018-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/639086.mp3",
+  "bytes": 2410606,
+  "sha256": "b22e336fc8685450db8a494434991c0b0c21eec1ad7b246d2577bf316e963f41",
+  "pageSnapshot": "provenance/packs/freesound-639086/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

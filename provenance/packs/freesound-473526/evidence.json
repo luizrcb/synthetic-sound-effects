@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: bones.mp3",
+  "slug": "freesound-473526",
+  "author": "Kneeling",
+  "page": "https://freesound.org/people/Kneeling/sounds/473526/",
+  "fileUrl": "https://cdn.freesound.org/previews/473/473526_7811934-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/473526.mp3",
+  "bytes": 116634,
+  "sha256": "b24bd3b3db37109719b98cd08f54773a014cc16e449c523d6c66b760592afa4e",
+  "pageSnapshot": "provenance/packs/freesound-473526/page.html",
+  "licenceLines": [
+    "Edited on Audacity from multiple CC0 freesound effects:",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

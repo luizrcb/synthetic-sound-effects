@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: 60Hz electrical mains hum",
+  "slug": "freesound-mains-hum",
+  "author": "chungus43A",
+  "page": "https://freesound.org/people/chungus43A/sounds/733737/",
+  "fileUrl": "https://cdn.freesound.org/previews/733/733737_12024110-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/733737.mp3",
+  "bytes": 102912,
+  "sha256": "84cc4653d5c257a02e56bcb6fe665beda23a828b2837a28b58116486ae4da4a0",
+  "pageSnapshot": "provenance/packs/freesound-mains-hum/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

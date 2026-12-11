@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Dragon Breathing Fire",
+  "slug": "freesound-323496",
+  "author": "Spennnyyy",
+  "page": "https://freesound.org/people/Spennnyyy/sounds/323496/",
+  "fileUrl": "https://cdn.freesound.org/previews/323/323496_5554674-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/323496.mp3",
+  "bytes": 118764,
+  "sha256": "7fd39d72ae3f2f819a00cab558c3a36acb9e41f5045d2f42cbf828ba6ed7e94c",
+  "pageSnapshot": "provenance/packs/freesound-323496/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

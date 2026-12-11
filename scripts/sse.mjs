@@ -21,6 +21,8 @@
  * No system dependency: Sequencer is optional, and playback falls back to Foundry's own audio.
  */
 
+import { PSFX_MAP } from './psfx-map.mjs';
+
 const MODULE_ID = 'sse';
 const FACETS = [
   'role',
@@ -43,9 +45,15 @@ const DAMAGE_ENERGY = {
   acid: 'acid',
   poison: 'acid',
   necrotic: 'necrotic',
+  fire: 'fire',
+  cold: 'cold',
+  lightning: 'electric',
+  thunder: 'sonic',
   sonic: 'sonic',
   radiant: 'energy',
+  force: 'force',
   stuckforce: 'force',
+  psychic: 'psychic',
   electric: 'electric',
   radiation: 'radiation'
 };
@@ -231,6 +239,30 @@ function play(ref, options = {}) {
   }
 }
 
+/* ------------------------------ PSFX compatibility ------------------------------ */
+
+/**
+ * Maps a PSFX database path to an SSE group, longest prefix first.
+ *
+ *   sse.compat.psfx('psfx.weapon-swooshes.fire') // 'fantasy.fire'
+ *   sse.compat.psfx('psfx.3rd-level-spells.fireball') // 'fantasy.fire'
+ */
+function psfxGroup(path) {
+  if (!path) return null;
+  const parts = `${path}`.replace(/^psfx\./, '').split('.').filter(Boolean);
+  for (let length = parts.length; length > 0; length -= 1) {
+    const target = PSFX_MAP[parts.slice(0, length).join('.')];
+    if (target) return target;
+  }
+  return null;
+}
+
+/** Plays the SSE group aliased to a PSFX path, if one exists. */
+function playPsfx(path, options = {}) {
+  const target = psfxGroup(path);
+  return target ? play(target, options) : null;
+}
+
 /* ------------------------------ database ------------------------------ */
 
 function databaseTree() {
@@ -294,6 +326,11 @@ function createApi() {
     find,
     resolve,
     play,
+    /** Best-effort PSFX aliases; SSE still lives under its own namespace. */
+    compat: {
+      psfx: psfxGroup,
+      playPsfx
+    },
     /** Re-reads the catalogue (a module update without a page reload). */
     async reload() {
       await loadManifest();

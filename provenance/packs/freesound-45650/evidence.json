@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: fuse_burning_48khz.wav",
+  "slug": "freesound-45650",
+  "author": "elonen",
+  "page": "https://freesound.org/people/elonen/sounds/45650/",
+  "fileUrl": "https://cdn.freesound.org/previews/45/45650_45914-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/45650.mp3",
+  "bytes": 183552,
+  "sha256": "a5c927b495456157b7830ad5db507b747ad3f019bf52433a3e2c74dc1a20154f",
+  "pageSnapshot": "provenance/packs/freesound-45650/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

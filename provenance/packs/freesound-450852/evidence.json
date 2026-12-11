@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: gun lee enfield 303 rifle fire shot loud badass crispy.wav",
+  "slug": "freesound-450852",
+  "author": "kyles",
+  "page": "https://freesound.org/people/kyles/sounds/450852/",
+  "fileUrl": "https://cdn.freesound.org/previews/450/450852_612689-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/450852.mp3",
+  "bytes": 20640,
+  "sha256": "108ecff14de9088fb335d820d7d43fe6530846fcde177932c688e623c2139c11",
+  "pageSnapshot": "provenance/packs/freesound-450852/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

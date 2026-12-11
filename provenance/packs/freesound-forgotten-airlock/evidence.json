@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: 2022-12-07-forgotten-airlock",
+  "slug": "freesound-forgotten-airlock",
+  "author": "ilmari_freesound",
+  "page": "https://freesound.org/people/ilmari_freesound/sounds/663390/",
+  "fileUrl": "https://cdn.freesound.org/previews/663/663390_12458758-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/663390.mp3",
+  "bytes": 205392,
+  "sha256": "e69b1ffaae334f48289dfcc1e540418fc03ae6d5a57099dafdcdf062e9959f8d",
+  "pageSnapshot": "provenance/packs/freesound-forgotten-airlock/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

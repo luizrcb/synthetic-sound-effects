@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: neon tube smash explode shatter glass debris.flac",
+  "slug": "freesound-453499",
+  "author": "kyles",
+  "page": "https://freesound.org/people/kyles/sounds/453499/",
+  "fileUrl": "https://cdn.freesound.org/previews/453/453499_612689-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/453499.mp3",
+  "bytes": 124224,
+  "sha256": "fd806a44acc9a60acb0621bdb2b8fb52f12cd96b4fc5cbdf75376db04db26d6c",
+  "pageSnapshot": "provenance/packs/freesound-453499/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

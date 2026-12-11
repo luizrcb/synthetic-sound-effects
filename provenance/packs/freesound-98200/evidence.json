@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: female_robot_voice_samples.ogg",
+  "slug": "freesound-98200",
+  "author": "pj123pj",
+  "page": "https://freesound.org/people/pj123pj/sounds/98200/",
+  "fileUrl": "https://cdn.freesound.org/previews/98/98200_1623720-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/98200.mp3",
+  "bytes": 234559,
+  "sha256": "6c7eb614774e0329e2f14ccd558afcfc7777ed55f5a1377a15191a453a6c7e75",
+  "pageSnapshot": "provenance/packs/freesound-98200/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

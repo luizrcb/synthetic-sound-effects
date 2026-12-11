@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: druid26.wav",
+  "slug": "freesound-274268",
+  "author": "vumseplutten1709",
+  "page": "https://freesound.org/people/vumseplutten1709/sounds/274268/",
+  "fileUrl": "https://cdn.freesound.org/previews/274/274268_3406193-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/274268.mp3",
+  "bytes": 123156,
+  "sha256": "012968198d157d807960465734fd08da85806c7c6af0bed18a231f0ea67490ac",
+  "pageSnapshot": "provenance/packs/freesound-274268/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

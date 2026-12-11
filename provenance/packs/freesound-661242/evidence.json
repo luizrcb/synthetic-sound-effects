@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Swing grunt.mp3",
+  "slug": "freesound-661242",
+  "author": "DeqstersLab",
+  "page": "https://freesound.org/people/DeqstersLab/sounds/661242/",
+  "fileUrl": "https://cdn.freesound.org/previews/661/661242_189858-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/661242.mp3",
+  "bytes": 25048,
+  "sha256": "4fd5318bbbf9e01ce2b1591a7c51a314592d02b422692f1d1ccdfb7b98e3c56c",
+  "pageSnapshot": "provenance/packs/freesound-661242/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

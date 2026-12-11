@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: campfire medium slight forest slap echo.flac",
+  "slug": "freesound-453784",
+  "author": "kyles",
+  "page": "https://freesound.org/people/kyles/sounds/453784/",
+  "fileUrl": "https://cdn.freesound.org/previews/453/453784_612689-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/453784.mp3",
+  "bytes": 4196400,
+  "sha256": "6c21ce6e3a5ce8955c45d318ff1e07b9c2724a1e5ef20648d41418db67fc44ca",
+  "pageSnapshot": "provenance/packs/freesound-453784/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

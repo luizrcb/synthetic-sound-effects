@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Creature Shaman throat Sing Chant Vocal Mastered.wav",
+  "slug": "freesound-609180",
+  "author": "szegvari",
+  "page": "https://freesound.org/people/szegvari/sounds/609180/",
+  "fileUrl": "https://cdn.freesound.org/previews/609/609180_2282212-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/609180.mp3",
+  "bytes": 172752,
+  "sha256": "aab45b0c2568d50f268007c5f5ade2f026fe77e361c1e945795db19a5f7ed6a4",
+  "pageSnapshot": "provenance/packs/freesound-609180/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

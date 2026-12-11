@@ -1,0 +1,22 @@
+{
+  "pack": "Freesound: Artillery Gunfire",
+  "slug": "freesound-239137",
+  "author": "qubodup",
+  "page": "https://freesound.org/people/qubodup/sounds/239137/",
+  "fileUrl": "https://cdn.freesound.org/previews/239/239137_71257-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/239137.mp3",
+  "bytes": 123672,
+  "sha256": "6b5d70ee4467a8b4998064a8e01fb5bd5cf58304ab95eccb357558d68ce90a47",
+  "pageSnapshot": "provenance/packs/freesound-239137/page.html",
+  "licenceLines": [
+    "public domain.",
+    "This sound is cc0/public domain but I highly recommend that you include a link to this page when using it, to avoid misunderstandings.",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Drug Sequence",
+  "slug": "freesound-492829",
+  "author": "kingvitaman",
+  "page": "https://freesound.org/people/kingvitaman/sounds/492829/",
+  "fileUrl": "https://cdn.freesound.org/previews/492/492829_985073-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/492829.mp3",
+  "bytes": 2772072,
+  "sha256": "245f9b464ddfdd63dc87dda70bf2e58bb80f62f61568d40ecc7579e2a894d3f7",
+  "pageSnapshot": "provenance/packs/freesound-492829/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

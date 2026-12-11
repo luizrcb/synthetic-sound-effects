@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Cooper Creek 20160313_014852 solitary wolf howl very clear.wav",
+  "slug": "freesound-500646",
+  "author": "betchkal",
+  "page": "https://freesound.org/people/betchkal/sounds/500646/",
+  "fileUrl": "https://cdn.freesound.org/previews/500/500646_339183-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/500646.mp3",
+  "bytes": 1219277,
+  "sha256": "e2d2eb3f8d16d2b34b8beb8a66ca14bdd5cde9c4fa039d0924578346fddd0c19",
+  "pageSnapshot": "provenance/packs/freesound-500646/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

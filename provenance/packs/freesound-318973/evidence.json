@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Shotgun - Fire.wav",
+  "slug": "freesound-318973",
+  "author": "AbuNijmeh",
+  "page": "https://freesound.org/people/AbuNijmeh/sounds/318973/",
+  "fileUrl": "https://cdn.freesound.org/previews/318/318973_4039477-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/318973.mp3",
+  "bytes": 25881,
+  "sha256": "43e090e3fac113c2b1f9738f70692e1d6b0962bc895e4f90a48c89b7aac65221",
+  "pageSnapshot": "provenance/packs/freesound-318973/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

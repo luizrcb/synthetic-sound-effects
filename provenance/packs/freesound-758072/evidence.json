@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Cannon boom",
+  "slug": "freesound-758072",
+  "author": "Quassorr",
+  "page": "https://freesound.org/people/Quassorr/sounds/758072/",
+  "fileUrl": "https://cdn.freesound.org/previews/758/758072_16395979-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/758072.mp3",
+  "bytes": 29088,
+  "sha256": "7f53295e7641686ef86a89376aadc42215d726abeebdb38fc31f057175bf65b3",
+  "pageSnapshot": "provenance/packs/freesound-758072/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

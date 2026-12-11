@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Breaking Glass 3",
+  "slug": "freesound-glass-shatter",
+  "author": "Bricklover",
+  "page": "https://freesound.org/people/Bricklover/sounds/560768/",
+  "fileUrl": "https://cdn.freesound.org/previews/560/560768_8919922-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/560768.mp3",
+  "bytes": 14923,
+  "sha256": "5dd2ec1821ac8a663375c4f53d9030043193005e3652ac6b89c0b4c6d0a779b1",
+  "pageSnapshot": "provenance/packs/freesound-glass-shatter/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

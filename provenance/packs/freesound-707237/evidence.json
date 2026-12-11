@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: cat purrs again.flac",
+  "slug": "freesound-707237",
+  "author": "arseniiv",
+  "page": "https://freesound.org/people/arseniiv/sounds/707237/",
+  "fileUrl": "https://cdn.freesound.org/previews/707/707237_1951924-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/707237.mp3",
+  "bytes": 918240,
+  "sha256": "29943ba2c5dac02d58d1464e30e4aed423e1768175f05425d5f394ae30984f52",
+  "pageSnapshot": "provenance/packs/freesound-707237/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

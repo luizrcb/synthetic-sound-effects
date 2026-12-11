@@ -79,7 +79,8 @@ jobs:
             tags.json \
             README.md \
             LICENSE \
-            AUDIO-LICENSE.md
+            AUDIO-LICENSE.md \
+            docs/
 
       - name: Check the archive
         run: |

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Magic Spell Fairy Dust",
+  "slug": "freesound-fairy-dust",
+  "author": "zazz.sound.design",
+  "page": "https://freesound.org/people/zazz.sound.design/sounds/683323/",
+  "fileUrl": "https://cdn.freesound.org/previews/683/683323_726853-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/683323.mp3",
+  "bytes": 112272,
+  "sha256": "1f6ae849778d82c7052c313127d018fad9bba6589910c4af09f525e6c03b74f5",
+  "pageSnapshot": "provenance/packs/freesound-fairy-dust/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

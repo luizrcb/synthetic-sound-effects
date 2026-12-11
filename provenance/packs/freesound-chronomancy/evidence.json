@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Chronomancy",
+  "slug": "freesound-chronomancy",
+  "author": "LucasDuff",
+  "page": "https://freesound.org/people/LucasDuff/sounds/467693/",
+  "fileUrl": "https://cdn.freesound.org/previews/467/467693_8272463-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/467693.mp3",
+  "bytes": 270574,
+  "sha256": "f9f16a2d34a8ce7622dceb1c8a1f5b524e6165dce091f8d294d8d185ebd66675",
+  "pageSnapshot": "provenance/packs/freesound-chronomancy/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

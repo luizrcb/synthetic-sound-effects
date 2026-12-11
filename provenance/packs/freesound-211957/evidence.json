@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: mech_step_001.ogg",
+  "slug": "freesound-211957",
+  "author": "pgi",
+  "page": "https://freesound.org/people/pgi/sounds/211957/",
+  "fileUrl": "https://cdn.freesound.org/previews/211/211957_1654571-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/211957.mp3",
+  "bytes": 35638,
+  "sha256": "d2c54c83ca875040bbe52cc526d7fe3ceb2a9ab6e0a23f05555daa55ecf55bd9",
+  "pageSnapshot": "provenance/packs/freesound-211957/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

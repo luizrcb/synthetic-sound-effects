@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: background_chatter_tavern.wav",
+  "slug": "freesound-651364",
+  "author": "dazzamoo",
+  "page": "https://freesound.org/people/dazzamoo/sounds/651364/",
+  "fileUrl": "https://cdn.freesound.org/previews/651/651364_4219647-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/651364.mp3",
+  "bytes": 1487405,
+  "sha256": "0c3353760c564d263851b7f0c71cc4d1db73497bb55063a9431be004ad5be0cb",
+  "pageSnapshot": "provenance/packs/freesound-651364/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

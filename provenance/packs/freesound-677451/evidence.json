@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: magical whistle",
+  "slug": "freesound-677451",
+  "author": "sounagix",
+  "page": "https://freesound.org/people/sounagix/sounds/677451/",
+  "fileUrl": "https://cdn.freesound.org/previews/677/677451_9938123-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/677451.mp3",
+  "bytes": 226874,
+  "sha256": "ca1781ae622316c1d605d993f0115d6ba0db4e8936e0ff4a2433be20bebbb42b",
+  "pageSnapshot": "provenance/packs/freesound-677451/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

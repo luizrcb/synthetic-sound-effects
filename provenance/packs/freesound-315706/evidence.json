@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: AcousticGuitar-C-Chord.wav",
+  "slug": "freesound-315706",
+  "author": "spitefuloctopus",
+  "page": "https://freesound.org/people/spitefuloctopus/sounds/315706/",
+  "fileUrl": "https://cdn.freesound.org/previews/315/315706_4831592-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/315706.mp3",
+  "bytes": 92044,
+  "sha256": "fccd95476829f97b8a878097f3ef62164d2ceb30d7e978639b7f9489f01a344e",
+  "pageSnapshot": "provenance/packs/freesound-315706/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Kitten miaowing.wav",
+  "slug": "freesound-440697",
+  "author": "barkenov",
+  "page": "https://freesound.org/people/barkenov/sounds/440697/",
+  "fileUrl": "https://cdn.freesound.org/previews/440/440697_2414299-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/440697.mp3",
+  "bytes": 145265,
+  "sha256": "3707f6d173582f49bc276d7026d718a683f805bb2effd995093e739a84b176ec",
+  "pageSnapshot": "provenance/packs/freesound-440697/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

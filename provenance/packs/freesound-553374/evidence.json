@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Snake Hiss",
+  "slug": "freesound-553374",
+  "author": "xoiziox",
+  "page": "https://freesound.org/people/xoiziox/sounds/553374/",
+  "fileUrl": "https://cdn.freesound.org/previews/553/553374_3940234-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/553374.mp3",
+  "bytes": 80239,
+  "sha256": "79006dcae9b1e987882038efb6cd6e728696f26fe6897abc6131b683cdf1a19f",
+  "pageSnapshot": "provenance/packs/freesound-553374/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: UI Interaction Error Beep - Ghost Metro Ticket",
+  "slug": "freesound-859155",
+  "author": "TommasoMotteran",
+  "page": "https://freesound.org/people/TommasoMotteran/sounds/859155/",
+  "fileUrl": "https://cdn.freesound.org/previews/859/859155_18681946-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/859155.mp3",
+  "bytes": 11104,
+  "sha256": "9348fa66547b95359ad8912dc0faab5067eb039b2b258a4159516de4eb2ee0c8",
+  "pageSnapshot": "provenance/packs/freesound-859155/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Crossbar Timing Relays",
+  "slug": "freesound-crossbar-relays",
+  "author": "115VAC",
+  "page": "https://freesound.org/people/115VAC/sounds/513818/",
+  "fileUrl": "https://cdn.freesound.org/previews/513/513818_4457368-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/513818.mp3",
+  "bytes": 607776,
+  "sha256": "065b1dbfba4919ce230ea432e9b5305813598d3b5fc0beba349ede697cfd1057",
+  "pageSnapshot": "provenance/packs/freesound-crossbar-relays/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

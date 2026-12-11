@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Glass Shatter 5.wav",
+  "slug": "freesound-554570",
+  "author": "Greg_Surr",
+  "page": "https://freesound.org/people/Greg_Surr/sounds/554570/",
+  "fileUrl": "https://cdn.freesound.org/previews/554/554570_8198141-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/554570.mp3",
+  "bytes": 68776,
+  "sha256": "69573b0f4b8fb0844cad03f4d4e9a857caae1d3442cbb97d98a5b1c8e738ff30",
+  "pageSnapshot": "provenance/packs/freesound-554570/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

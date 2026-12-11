@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Glitchy Robot Girl",
+  "slug": "freesound-854000",
+  "author": "DumbButt314",
+  "page": "https://freesound.org/people/DumbButt314/sounds/854000/",
+  "fileUrl": "https://cdn.freesound.org/previews/854/854000_17617393-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/854000.mp3",
+  "bytes": 1814321,
+  "sha256": "e2682b57bd65a437c539366a34ce8e191920f210d869f56d00ef2f9a750e8f4b",
+  "pageSnapshot": "provenance/packs/freesound-854000/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

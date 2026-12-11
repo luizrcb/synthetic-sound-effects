@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Metal clanking",
+  "slug": "freesound-metal-clanking",
+  "author": "TheGims",
+  "page": "https://freesound.org/people/TheGims/sounds/864409/",
+  "fileUrl": "https://cdn.freesound.org/previews/864/864409_5564467-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/864409.mp3",
+  "bytes": 123395,
+  "sha256": "5e710c8254b2373ad29d36087f17586d5e370a28b2b262102048f2e658d6644a",
+  "pageSnapshot": "provenance/packs/freesound-metal-clanking/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

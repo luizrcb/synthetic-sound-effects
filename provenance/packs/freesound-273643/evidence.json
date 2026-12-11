@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Ethereal Voices.mp3",
+  "slug": "freesound-273643",
+  "author": "SanctuaryMuch",
+  "page": "https://freesound.org/people/SanctuaryMuch/sounds/273643/",
+  "fileUrl": "https://cdn.freesound.org/previews/273/273643_5192160-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/273643.mp3",
+  "bytes": 1814973,
+  "sha256": "6ff79af90140f5193293197bc06628627291c5df9c0542f6e0ed4734a2f65970",
+  "pageSnapshot": "provenance/packs/freesound-273643/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

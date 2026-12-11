@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: S38-30 Spaceship servo motors from 2010",
+  "slug": "freesound-spaceship-servo",
+  "author": "craigsmith",
+  "page": "https://freesound.org/people/craigsmith/sounds/675726/",
+  "fileUrl": "https://cdn.freesound.org/previews/675/675726_2524442-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/675726.mp3",
+  "bytes": 643680,
+  "sha256": "9d35ada887d340af68f09f480afc776e8d18d049963e82c7367bdf142a054bf7",
+  "pageSnapshot": "provenance/packs/freesound-spaceship-servo/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

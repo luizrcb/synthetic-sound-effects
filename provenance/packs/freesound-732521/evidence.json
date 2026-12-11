@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Begging Meow",
+  "slug": "freesound-732521",
+  "author": "Lukey1028",
+  "page": "https://freesound.org/people/Lukey1028/sounds/732521/",
+  "fileUrl": "https://cdn.freesound.org/previews/732/732521_13416215-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/732521.mp3",
+  "bytes": 34126,
+  "sha256": "00e7fd31f29edc12c07727bb933f94413d1a502eb4546de1e9b5b6c4f776fa22",
+  "pageSnapshot": "provenance/packs/freesound-732521/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "pack": "Freesound: UI_Click.wav",
+  "slug": "freesound-546974",
+  "author": "finix473",
+  "page": "https://freesound.org/people/finix473/sounds/546974/",
+  "fileUrl": "https://cdn.freesound.org/previews/546/546974_12153167-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/546974.mp3",
+  "bytes": 10896,
+  "sha256": "43fef59aa2e8c25a30022f1ebd66004abdd2d7968e3326fbf53d6baa7ecb4712",
+  "pageSnapshot": "provenance/packs/freesound-546974/page.html",
+  "licenceLines": [
+    "it is CC0",
+    "@Zenitypro is correct, this is definitely not CC0",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

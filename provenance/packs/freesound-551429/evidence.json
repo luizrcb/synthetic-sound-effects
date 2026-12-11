@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Gas Grenade.wav",
+  "slug": "freesound-551429",
+  "author": "Themiwa100",
+  "page": "https://freesound.org/people/Themiwa100/sounds/551429/",
+  "fileUrl": "https://cdn.freesound.org/previews/551/551429_9297711-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/551429.mp3",
+  "bytes": 192947,
+  "sha256": "32fb94584f4f25625e685d06538bfff86019b25c9a50496baa6562f2a17a5961",
+  "pageSnapshot": "provenance/packs/freesound-551429/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

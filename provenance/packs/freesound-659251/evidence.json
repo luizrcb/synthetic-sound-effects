@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Synthstrings",
+  "slug": "freesound-659251",
+  "author": "gmortizwavs",
+  "page": "https://freesound.org/people/gmortizwavs/sounds/659251/",
+  "fileUrl": "https://cdn.freesound.org/previews/659/659251_6603437-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/659251.mp3",
+  "bytes": 314112,
+  "sha256": "f72f803e1ea7409f944c24d4388951396d7251082e349ebc58c230437dec1fee",
+  "pageSnapshot": "provenance/packs/freesound-659251/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

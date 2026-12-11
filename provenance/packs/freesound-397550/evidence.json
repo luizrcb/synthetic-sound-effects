@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Page Turn 03",
+  "slug": "freesound-397550",
+  "author": "LilMati",
+  "page": "https://freesound.org/people/LilMati/sounds/397550/",
+  "fileUrl": "https://cdn.freesound.org/previews/397/397550_6142149-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/397550.mp3",
+  "bytes": 28102,
+  "sha256": "549cef5e8ea45640819d174b8930442e8dc2011890c6f69c5c41f266780aa02a",
+  "pageSnapshot": "provenance/packs/freesound-397550/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

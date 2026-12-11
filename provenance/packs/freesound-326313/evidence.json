@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Tavern_Ambience_Inside_Laughter.WAV",
+  "slug": "freesound-326313",
+  "author": "ivolipa",
+  "page": "https://freesound.org/people/ivolipa/sounds/326313/",
+  "fileUrl": "https://cdn.freesound.org/previews/326/326313_3474310-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/326313.mp3",
+  "bytes": 843731,
+  "sha256": "4584039cbb636e60c8f87b68f6da9b03786b0fcf49f03ca0fb2b9918d81bd743",
+  "pageSnapshot": "provenance/packs/freesound-326313/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

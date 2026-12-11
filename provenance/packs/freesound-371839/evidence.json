@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: J7_fire extinguisher.mp3",
+  "slug": "freesound-371839",
+  "author": "Iamgiorgio",
+  "page": "https://freesound.org/people/Iamgiorgio/sounds/371839/",
+  "fileUrl": "https://cdn.freesound.org/previews/371/371839_5302340-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/371839.mp3",
+  "bytes": 212459,
+  "sha256": "ac62abafa44412937628fc027204a0148773136b1fe5651933c80aa763238d1d",
+  "pageSnapshot": "provenance/packs/freesound-371839/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Cat hissing #2",
+  "slug": "freesound-826834",
+  "author": "rickismyname",
+  "page": "https://freesound.org/people/rickismyname/sounds/826834/",
+  "fileUrl": "https://cdn.freesound.org/previews/826/826834_16011171-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/826834.mp3",
+  "bytes": 21292,
+  "sha256": "1110c9a6df076cb137d8fe57d097a43bbe3222b7a677969b6438482ff370b91c",
+  "pageSnapshot": "provenance/packs/freesound-826834/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

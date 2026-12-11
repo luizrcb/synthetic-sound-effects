@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: EH CRASH DRUM5.wav",
+  "slug": "freesound-168415",
+  "author": "likeclockwork",
+  "page": "https://freesound.org/people/likeclockwork/sounds/168415/",
+  "fileUrl": "https://cdn.freesound.org/previews/168/168415_599528-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/168415.mp3",
+  "bytes": 48473,
+  "sha256": "15a85c94be25457e765072bcb6e6ed8c34722120d3037113456e4e2740bc319e",
+  "pageSnapshot": "provenance/packs/freesound-168415/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

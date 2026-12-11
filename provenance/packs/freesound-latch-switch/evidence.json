@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Mechanical switch (latch) 02",
+  "slug": "freesound-latch-switch",
+  "author": "xkeril",
+  "page": "https://freesound.org/people/xkeril/sounds/815493/",
+  "fileUrl": "https://cdn.freesound.org/previews/815/815493_13504080-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/815493.mp3",
+  "bytes": 44928,
+  "sha256": "0756cb657f8b0ee34a26ce477bfce36b33bf0c685a937b64f3146603adc6822e",
+  "pageSnapshot": "provenance/packs/freesound-latch-switch/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

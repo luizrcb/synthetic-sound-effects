@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Trickling Stream in the Forest",
+  "slug": "freesound-844606",
+  "author": "RyanKingArt",
+  "page": "https://freesound.org/people/RyanKingArt/sounds/844606/",
+  "fileUrl": "https://cdn.freesound.org/previews/844/844606_11069322-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/844606.mp3",
+  "bytes": 1465440,
+  "sha256": "cc3daa06f409b1b6f8f44f458424a1d88b17fe379f74644bea80867bedd03ee0",
+  "pageSnapshot": "provenance/packs/freesound-844606/page.html",
+  "licenceLines": [
+    "Trickling Stream in the Forest. Licensed as Creative Commons 0.",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

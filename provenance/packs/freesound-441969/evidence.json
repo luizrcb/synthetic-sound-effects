@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Acoustic guitar chords.wav",
+  "slug": "freesound-441969",
+  "author": "dmj",
+  "page": "https://freesound.org/people/dmj/sounds/441969/",
+  "fileUrl": "https://cdn.freesound.org/previews/441/441969_2837267-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/441969.mp3",
+  "bytes": 362769,
+  "sha256": "9e2d0dbd02f078f6ad7f4b115c466d1ac0bca54cea3b2d37defa9c8c1501d0b3",
+  "pageSnapshot": "provenance/packs/freesound-441969/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

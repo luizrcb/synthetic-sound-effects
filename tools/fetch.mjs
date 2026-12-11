@@ -8,7 +8,8 @@
  *   LICENSE.txt  the licence file from inside the archive, when the pack has one
  *   evidence.json  url, author, licence, date, sha256 and size of the archive
  *
- * A pack whose page does not state CC0 is refused: nothing is downloaded for it.
+ * A pack whose page does not state CC0 is refused: nothing is downloaded for it. Archives are also
+ * unpacked into _scratch/packs/<slug>/ where tools/build.mjs reads them.
  *
  *   node tools/fetch.mjs [slug ...]
  */
@@ -23,6 +24,7 @@ import { sanitizeHtml } from './lib/sanitize.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = path.join(ROOT, 'raw');
 const PROV = path.join(ROOT, 'provenance', 'packs');
+const SCRATCH = path.join(ROOT, '_scratch', 'packs');
 const UA = 'sse-provenance/1.0 (+https://github.com/luizrcb/synthetic-sound-effects)';
 
 /** Every source we take files from. `file` is the archive or single sound on the page. */
@@ -138,6 +140,222 @@ const PACKS = [
     page: 'https://opengameart.org/content/droning-sound-effects',
     file: 'https://opengameart.org/sites/default/files/drone53.wav',
     out: 'droning-ambience.wav'
+  },
+  {
+    slug: 'rduck-80-rpg',
+    pack: '80 CC0 RPG SFX (rubberduck)',
+    author: 'rubberduck',
+    page: 'https://opengameart.org/content/80-cc0-rpg-sfx',
+    file: 'https://opengameart.org/sites/default/files/80-CC0-RPG-SFX_0.zip',
+    out: 'rduck-80-rpg.zip'
+  },
+  {
+    slug: 'rduck-40-water',
+    pack: '40 CC0 water, splash and slime SFX (rubberduck)',
+    author: 'rubberduck',
+    page: 'https://opengameart.org/content/40-cc0-water-splash-slime-sfx',
+    file: 'https://opengameart.org/sites/default/files/water-splash-slime-sfx.zip',
+    out: 'rduck-40-water.zip'
+  },
+  {
+    slug: 'qubodup-bottle',
+    pack: 'Liquid Bottle Drink Set (qubodup)',
+    author: 'qubodup',
+    page: 'https://opengameart.org/content/liquid-bottle-drink-set',
+    file: 'https://opengameart.org/sites/default/files/qubodup-bottle-and-drink-sounds.7z',
+    out: 'qubodup-bottle.7z'
+  },
+  {
+    slug: 'artisticdude-freeze',
+    pack: 'Freeze Spell (artisticdude)',
+    author: 'artisticdude',
+    page: 'https://opengameart.org/content/freeze-spell-0',
+    file: 'https://opengameart.org/sites/default/files/freeze.wav',
+    out: 'freeze-spell.wav'
+  },
+  {
+    slug: 'bart-ice-spells',
+    pack: 'Ice spells (bart)',
+    author: 'bart',
+    page: 'https://opengameart.org/content/ice-spells',
+    file: 'https://opengameart.org/sites/default/files/icespells.zip',
+    out: 'ice-spells.zip'
+  },
+  {
+    slug: 'pagdev-fireplace',
+    pack: 'Fireplace sound loop (PagDev)',
+    author: 'PagDev',
+    page: 'https://opengameart.org/content/fireplace-sound-loop',
+    file: 'https://opengameart.org/sites/default/files/fire.wav',
+    out: 'fireplace-loop.wav'
+  },
+  {
+    slug: 'antumdeluge-fire-crackling',
+    pack: 'Fire crackling (AntumDeluge)',
+    author: 'AntumDeluge',
+    page: 'https://opengameart.org/content/fire-crackling',
+    file: 'https://opengameart.org/sites/default/files/fire-1.ogg',
+    out: 'fire-crackling.ogg'
+  },
+  {
+    slug: 'ignasd-wind',
+    pack: 'Wind (IgnasD)',
+    author: 'IgnasD',
+    page: 'https://opengameart.org/content/wind',
+    file: 'https://opengameart.org/sites/default/files/wind.zip',
+    out: 'wind-ignasd.zip'
+  },
+  {
+    slug: 'remaxim-short-wind',
+    pack: 'Short wind sound (remaxim)',
+    author: 'remaxim',
+    page: 'https://opengameart.org/content/short-wind-sound',
+    file: 'https://opengameart.org/sites/default/files/short%20wind%20sound.wav',
+    out: 'short-wind.wav'
+  },
+  {
+    slug: 'faxcorp-electricity-charge',
+    pack: 'Electricity Game Sound Pack: charge (faxcorp)',
+    author: 'faxcorp',
+    page: 'https://opengameart.org/content/electricity-game-sound-pack',
+    file: 'https://opengameart.org/sites/default/files/charge.wav',
+    out: 'electricity-charge.wav'
+  },
+  {
+    slug: 'faxcorp-electricity-start',
+    pack: 'Electricity Game Sound Pack: charge start (faxcorp)',
+    author: 'faxcorp',
+    page: 'https://opengameart.org/content/electricity-game-sound-pack',
+    file: 'https://opengameart.org/sites/default/files/chargestart.wav',
+    out: 'electricity-charge-start.wav'
+  },
+  {
+    slug: 'faxcorp-electricity-hit',
+    pack: 'Electricity Game Sound Pack: hit (faxcorp)',
+    author: 'faxcorp',
+    page: 'https://opengameart.org/content/electricity-game-sound-pack',
+    file: 'https://opengameart.org/sites/default/files/hit.wav',
+    out: 'electricity-hit.wav'
+  },
+  {
+    slug: 'faxcorp-electricity-groundhit',
+    pack: 'Electricity Game Sound Pack: ground hit (faxcorp)',
+    author: 'faxcorp',
+    page: 'https://opengameart.org/content/electricity-game-sound-pack',
+    file: 'https://opengameart.org/sites/default/files/groundhit.wav',
+    out: 'electricity-ground-hit.wav'
+  },
+  {
+    slug: 'faxcorp-electricity-crackle',
+    pack: 'Electricity Game Sound Pack: crackle loop (faxcorp)',
+    author: 'faxcorp',
+    page: 'https://opengameart.org/content/electricity-game-sound-pack',
+    file: 'https://opengameart.org/sites/default/files/crackleelectricityloop.wav',
+    out: 'electricity-crackle-loop.wav'
+  },
+  {
+    slug: 'faxcorp-electricity-powerup',
+    pack: 'Electricity Game Sound Pack: power up (faxcorp)',
+    author: 'faxcorp',
+    page: 'https://opengameart.org/content/electricity-game-sound-pack',
+    file: 'https://opengameart.org/sites/default/files/powerup.wav',
+    out: 'electricity-power-up.wav'
+  },
+  {
+    slug: 'faxcorp-electricity-powerdown',
+    pack: 'Electricity Game Sound Pack: power down (faxcorp)',
+    author: 'faxcorp',
+    page: 'https://opengameart.org/content/electricity-game-sound-pack',
+    file: 'https://opengameart.org/sites/default/files/powerdown.wav',
+    out: 'electricity-power-down.wav'
+  },
+  {
+    slug: 'faxcorp-electricity-shield',
+    pack: 'Electricity Game Sound Pack: shield loop (faxcorp)',
+    author: 'faxcorp',
+    page: 'https://opengameart.org/content/electricity-game-sound-pack',
+    file: 'https://opengameart.org/sites/default/files/shieldloop.wav',
+    out: 'electricity-shield-loop.wav'
+  },
+  {
+    slug: 'faxcorp-electricity-teleport',
+    pack: 'Electricity Game Sound Pack: teleport (faxcorp)',
+    author: 'faxcorp',
+    page: 'https://opengameart.org/content/electricity-game-sound-pack',
+    file: 'https://opengameart.org/sites/default/files/teleport_1.wav',
+    out: 'electricity-teleport.wav'
+  },
+  {
+    slug: 'themightyglider-buzz',
+    pack: 'Electric Buzz (themightyglider)',
+    author: 'themightyglider',
+    page: 'https://opengameart.org/content/electric-buzz',
+    file: 'https://opengameart.org/sites/default/files/buzz.ogg',
+    out: 'electric-buzz.ogg'
+  },
+  {
+    slug: 'jaggedstone-magic-1',
+    pack: 'Magic Spell SFX: magical 1 (JaggedStone)',
+    author: 'JaggedStone',
+    page: 'https://opengameart.org/content/magic-spell-sfx',
+    file: 'https://opengameart.org/sites/default/files/magical_1_0.ogg',
+    out: 'magical-1.ogg'
+  },
+  {
+    slug: 'jaggedstone-magic-2',
+    pack: 'Magic Spell SFX: magical 2 (JaggedStone)',
+    author: 'JaggedStone',
+    page: 'https://opengameart.org/content/magic-spell-sfx',
+    file: 'https://opengameart.org/sites/default/files/magical_2.ogg',
+    out: 'magical-2.ogg'
+  },
+  {
+    slug: 'jaggedstone-magic-4',
+    pack: 'Magic Spell SFX: magical 4 (JaggedStone)',
+    author: 'JaggedStone',
+    page: 'https://opengameart.org/content/magic-spell-sfx',
+    file: 'https://opengameart.org/sites/default/files/magical_4.ogg',
+    out: 'magical-4.ogg'
+  },
+  {
+    slug: 'jaggedstone-magic-5',
+    pack: 'Magic Spell SFX: magical 5 (JaggedStone)',
+    author: 'JaggedStone',
+    page: 'https://opengameart.org/content/magic-spell-sfx',
+    file: 'https://opengameart.org/sites/default/files/magical_5.ogg',
+    out: 'magical-5.ogg'
+  },
+  {
+    slug: 'qubodup-power-drain',
+    pack: 'Energy Drain (qubodup)',
+    author: 'qubodup',
+    page: 'https://opengameart.org/content/energy-drain',
+    file: 'https://opengameart.org/sites/default/files/qubodup-PowerDrain.7z',
+    out: 'power-drain.7z'
+  },
+  {
+    slug: 'yd-ogazuhl',
+    pack: 'Ogazuhl sound effects (yd)',
+    author: 'yd',
+    page: 'https://opengameart.org/content/ogazuhl-sound-effects',
+    file: 'https://opengameart.org/sites/default/files/ogazuhl_sndfx.zip',
+    out: 'ogazuhl.zip'
+  },
+  {
+    slug: 'funnydude-light-switch',
+    pack: 'Light Switch Turn On And Off SFX (FunnyDude)',
+    author: 'FunnyDude',
+    page: 'https://opengameart.org/content/light-switch-turn-on-and-off-sfx-0',
+    file: 'https://opengameart.org/sites/default/files/lightswitch_1.zip',
+    out: 'light-switch.zip'
+  },
+  {
+    slug: 'themightyglider-catching-fire',
+    pack: 'Catching fire (themightyglider)',
+    author: 'themightyglider',
+    page: 'https://opengameart.org/content/catching-fire',
+    file: 'https://opengameart.org/sites/default/files/flame_0.ogg',
+    out: 'catching-fire.ogg'
   }
 ];
 
@@ -220,6 +438,14 @@ async function main() {
     } else {
       bytes = await get(pack.file, true);
       fs.writeFileSync(file, bytes);
+    }
+
+    // Unpack archives where build.mjs reads them. Single files stay in raw/ and are pointed at
+    // directly by PACK_DIRS.
+    if (['.zip', '.7z'].includes(path.extname(file).toLowerCase())) {
+      const dir = path.join(SCRATCH, pack.slug);
+      fs.mkdirSync(dir, { recursive: true });
+      execFileSync('7z', ['x', '-y', `-o${dir}`, file], { stdio: 'ignore' });
     }
 
     const inside = archiveLicence(file);

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: 20170101 Slide Glass Door 01",
+  "slug": "freesound-glass-slide-1",
+  "author": "kijjaz",
+  "page": "https://freesound.org/people/kijjaz/sounds/378865/",
+  "fileUrl": "https://cdn.freesound.org/previews/378/378865_26950-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/378865.mp3",
+  "bytes": 282336,
+  "sha256": "a44d50717ed0fc3ad33c214522919c2399e6837c08efc1a38a6a51725c0785e7",
+  "pageSnapshot": "provenance/packs/freesound-glass-slide-1/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

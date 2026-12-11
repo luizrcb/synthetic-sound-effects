@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Hammer and anvil",
+  "slug": "freesound-321889",
+  "author": "Duasun",
+  "page": "https://freesound.org/people/Duasun/sounds/321889/",
+  "fileUrl": "https://cdn.freesound.org/previews/321/321889_5503971-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/321889.mp3",
+  "bytes": 576576,
+  "sha256": "f665894920533539551683ab82b51fd5d92ede34c0dec97bc2cf23ad1ee2a345",
+  "pageSnapshot": "provenance/packs/freesound-321889/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

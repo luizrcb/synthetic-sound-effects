@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Servo motor working",
+  "slug": "freesound-servo-motor",
+  "author": "D31V228",
+  "page": "https://freesound.org/people/D31V228/sounds/723999/",
+  "fileUrl": "https://cdn.freesound.org/previews/723/723999_15639698-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/723999.mp3",
+  "bytes": 314016,
+  "sha256": "d482c535192a2376c73e98e6184ee01d7fda23b25e7b4c69a55b7ebb2d2a7fb3",
+  "pageSnapshot": "provenance/packs/freesound-servo-motor/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

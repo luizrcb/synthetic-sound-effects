@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Dice Rolling on Table",
+  "slug": "freesound-629982",
+  "author": "Flem0527",
+  "page": "https://freesound.org/people/Flem0527/sounds/629982/",
+  "fileUrl": "https://cdn.freesound.org/previews/629/629982_12715066-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/629982.mp3",
+  "bytes": 24941,
+  "sha256": "2d6c238ab65ea58b7319a5e8ea6019c23d37e470321de318075b515d1f77f9a1",
+  "pageSnapshot": "provenance/packs/freesound-629982/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

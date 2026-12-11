@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: AutomaticDoor",
+  "slug": "freesound-auto-door-mall",
+  "author": "ArnyDnD",
+  "page": "https://freesound.org/people/ArnyDnD/sounds/232957/",
+  "fileUrl": "https://cdn.freesound.org/previews/232/232957_4200720-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/232957.mp3",
+  "bytes": 69972,
+  "sha256": "52178b805481ab2af6ef8e2453fc8552447aabfe09d76e27a1b5e1cf0a7494ee",
+  "pageSnapshot": "provenance/packs/freesound-auto-door-mall/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

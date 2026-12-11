@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Dragon Roar",
+  "slug": "freesound-145729",
+  "author": "frasbr",
+  "page": "https://freesound.org/people/frasbr/sounds/145729/",
+  "fileUrl": "https://cdn.freesound.org/previews/145/145729_1969152-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/145729.mp3",
+  "bytes": 169794,
+  "sha256": "c2f397750ca91fda1673ba9364d0b717be12a7e08ac04a00d74936102424ff79",
+  "pageSnapshot": "provenance/packs/freesound-145729/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

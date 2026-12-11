@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Artillery Shots.flac",
+  "slug": "freesound-182822",
+  "author": "qubodup",
+  "page": "https://freesound.org/people/qubodup/sounds/182822/",
+  "fileUrl": "https://cdn.freesound.org/previews/182/182822_71257-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/182822.mp3",
+  "bytes": 933696,
+  "sha256": "324895d4e6e350a654ade6ada75571d428a66a076cd8efe264bf8f84d8292d9a",
+  "pageSnapshot": "provenance/packs/freesound-182822/page.html",
+  "licenceLines": [
+    "public domain.",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

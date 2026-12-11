@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Pouring water into a glass",
+  "slug": "freesound-710550",
+  "author": "ahamirikia",
+  "page": "https://freesound.org/people/ahamirikia/sounds/710550/",
+  "fileUrl": "https://cdn.freesound.org/previews/710/710550_15407943-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/710550.mp3",
+  "bytes": 153243,
+  "sha256": "a06a0e0002f241e799da2036add78c68d98d773fd2a45715836300cb7fca6e65",
+  "pageSnapshot": "provenance/packs/freesound-710550/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

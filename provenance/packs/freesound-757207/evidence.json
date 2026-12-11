@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Footsteps stone floor",
+  "slug": "freesound-757207",
+  "author": "HenKonen",
+  "page": "https://freesound.org/people/HenKonen/sounds/757207/",
+  "fileUrl": "https://cdn.freesound.org/previews/757/757207_10938187-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/757207.mp3",
+  "bytes": 103584,
+  "sha256": "b063aff54d4f69df598f1175ece074f5ee566a737b4ae5a1656924fbbcd2f8e1",
+  "pageSnapshot": "provenance/packs/freesound-757207/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

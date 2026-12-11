@@ -179,7 +179,7 @@ function main() {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
       const full = path.join(dir, entry.name);
       if (entry.isDirectory()) walk(full);
-      else seen.add(path.relative(ROOT, full).split(path.sep).join('/'));
+      else if (entry.name !== '.DS_Store') seen.add(path.relative(ROOT, full).split(path.sep).join('/'));
     }
   };
   walk(path.join(ROOT, 'audio'));

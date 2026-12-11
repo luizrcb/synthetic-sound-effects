@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Wolfes howl howling Wolf Pack heulen",
+  "slug": "freesound-651193",
+  "author": "Borgory",
+  "page": "https://freesound.org/people/Borgory/sounds/651193/",
+  "fileUrl": "https://cdn.freesound.org/previews/651/651193_801011-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/651193.mp3",
+  "bytes": 2305344,
+  "sha256": "d5a99c4a2b778e37901fe35e68b4f49687c9ded118bc5d70ec77dc3e7fd629b2",
+  "pageSnapshot": "provenance/packs/freesound-651193/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Grunting effort pushing something.wav",
+  "slug": "freesound-680135",
+  "author": "DeqstersLab",
+  "page": "https://freesound.org/people/DeqstersLab/sounds/680135/",
+  "fileUrl": "https://cdn.freesound.org/previews/680/680135_189858-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/680135.mp3",
+  "bytes": 78468,
+  "sha256": "7a49a64e52387b78fb90cda1f13ec77d57644ec816b1032ca3394c5a4ee3f6fa",
+  "pageSnapshot": "provenance/packs/freesound-680135/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

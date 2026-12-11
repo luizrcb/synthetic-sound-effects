@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Singular Page Turn.wav",
+  "slug": "freesound-630019",
+  "author": "Flem0527",
+  "page": "https://freesound.org/people/Flem0527/sounds/630019/",
+  "fileUrl": "https://cdn.freesound.org/previews/630/630019_12715066-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/630019.mp3",
+  "bytes": 21131,
+  "sha256": "8ce53d55e629c96fe217fb4d48fd32f660f271b56af1c21e6a22b1569ae83395",
+  "pageSnapshot": "provenance/packs/freesound-630019/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

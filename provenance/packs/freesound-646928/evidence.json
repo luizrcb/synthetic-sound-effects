@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Firework Fuse",
+  "slug": "freesound-646928",
+  "author": "Joblez",
+  "page": "https://freesound.org/people/Joblez/sounds/646928/",
+  "fileUrl": "https://cdn.freesound.org/previews/646/646928_6401282-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/646928.mp3",
+  "bytes": 560725,
+  "sha256": "42735606aa88ec926b83e54b8eb7b4986fb148dc68f25312f6f31a5209c8c0d8",
+  "pageSnapshot": "provenance/packs/freesound-646928/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

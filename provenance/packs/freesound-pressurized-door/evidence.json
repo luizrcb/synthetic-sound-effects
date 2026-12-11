@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Pressurized Door Opening",
+  "slug": "freesound-pressurized-door",
+  "author": "NeoSpica",
+  "page": "https://freesound.org/people/NeoSpica/sounds/425090/",
+  "fileUrl": "https://cdn.freesound.org/previews/425/425090_7704891-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/425090.mp3",
+  "bytes": 34857,
+  "sha256": "99fed49d035ddc6c717f5db7b92f8c2bb0fa248c242d2ae713c81fb08c08e52e",
+  "pageSnapshot": "provenance/packs/freesound-pressurized-door/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

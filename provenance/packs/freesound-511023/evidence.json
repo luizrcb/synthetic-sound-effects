@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Male Fight Grunts",
+  "slug": "freesound-511023",
+  "author": "ale-batec",
+  "page": "https://freesound.org/people/ale-batec/sounds/511023/",
+  "fileUrl": "https://cdn.freesound.org/previews/511/511023_1484610-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/511023.mp3",
+  "bytes": 782115,
+  "sha256": "b376f6112eb76eecefa96525a50406f9a2bd7028254003c359b0dbfbca6060f1",
+  "pageSnapshot": "provenance/packs/freesound-511023/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

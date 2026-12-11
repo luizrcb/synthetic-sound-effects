@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Footsteps_Grass_Single_03.wav",
+  "slug": "freesound-488074",
+  "author": "BenDrain",
+  "page": "https://freesound.org/people/BenDrain/sounds/488074/",
+  "fileUrl": "https://cdn.freesound.org/previews/488/488074_4763661-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/488074.mp3",
+  "bytes": 18624,
+  "sha256": "1aeef02fa55b4f42b9b122c9e6ee36aee5090f050fe42655f42cb97083f3de89",
+  "pageSnapshot": "provenance/packs/freesound-488074/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

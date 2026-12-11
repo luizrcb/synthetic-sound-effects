@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Frying Pan Sizzle",
+  "slug": "freesound-353124",
+  "author": "BenjaminNelan",
+  "page": "https://freesound.org/people/BenjaminNelan/sounds/353124/",
+  "fileUrl": "https://cdn.freesound.org/previews/353/353124_1196020-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/353124.mp3",
+  "bytes": 664147,
+  "sha256": "f866753637f9a19124fea8fb0b9ee114cef066032e64f4684722c7a3d8ba7697",
+  "pageSnapshot": "provenance/packs/freesound-353124/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

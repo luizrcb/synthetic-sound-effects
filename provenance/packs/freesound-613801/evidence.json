@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Shotgun Rack Sample.wav",
+  "slug": "freesound-613801",
+  "author": "Krovi",
+  "page": "https://freesound.org/people/Krovi/sounds/613801/",
+  "fileUrl": "https://cdn.freesound.org/previews/613/613801_2338259-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/613801.mp3",
+  "bytes": 22224,
+  "sha256": "a01e5ec37048d2a174a000649cd0c9330fd420b75568c5aff6563d50c7e7e526",
+  "pageSnapshot": "provenance/packs/freesound-613801/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

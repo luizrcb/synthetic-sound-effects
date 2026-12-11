@@ -1,0 +1,22 @@
+{
+  "pack": "Liquid Bottle Drink Set (qubodup)",
+  "slug": "qubodup-bottle",
+  "author": "qubodup",
+  "page": "https://opengameart.org/content/liquid-bottle-drink-set",
+  "fileUrl": "https://opengameart.org/sites/default/files/qubodup-bottle-and-drink-sounds.7z",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/qubodup-bottle.7z",
+  "bytes": 3470987,
+  "sha256": "6d2b9dade6ff4c20cbe2b2a7c405cd219b901bfce7045b28f5ba8b8683c7a5e7",
+  "pageSnapshot": "provenance/packs/qubodup-bottle/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "CC0 Sounds Library",
+    "qubodup Audio (CC0)"
+  ],
+  "licenceFileInside": null
+}

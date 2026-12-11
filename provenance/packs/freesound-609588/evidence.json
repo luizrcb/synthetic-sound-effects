@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Firecracker Explosion",
+  "slug": "freesound-609588",
+  "author": "unfa",
+  "page": "https://freesound.org/people/unfa/sounds/609588/",
+  "fileUrl": "https://cdn.freesound.org/previews/609/609588_1038806-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/609588.mp3",
+  "bytes": 53472,
+  "sha256": "871155f41b4ae9da9e0136dbc420cbb03062cfaceb7f49286c23bad6510a5a85",
+  "pageSnapshot": "provenance/packs/freesound-609588/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

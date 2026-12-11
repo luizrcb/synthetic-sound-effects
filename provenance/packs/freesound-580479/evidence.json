@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: droid-001.wav",
+  "slug": "freesound-580479",
+  "author": "ilmari_freesound",
+  "page": "https://freesound.org/people/ilmari_freesound/sounds/580479/",
+  "fileUrl": "https://cdn.freesound.org/previews/580/580479_12458758-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/580479.mp3",
+  "bytes": 25440,
+  "sha256": "6d4f64bd9238897ea4ed1a90b213d840b85d39179a14a37aefa703d7e2bacd5e",
+  "pageSnapshot": "provenance/packs/freesound-580479/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

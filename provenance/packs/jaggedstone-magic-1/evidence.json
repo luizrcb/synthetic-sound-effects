@@ -1,0 +1,23 @@
+{
+  "pack": "Magic Spell SFX: magical 1 (JaggedStone)",
+  "slug": "jaggedstone-magic-1",
+  "author": "JaggedStone",
+  "page": "https://opengameart.org/content/magic-spell-sfx",
+  "fileUrl": "https://opengameart.org/sites/default/files/magical_1_0.ogg",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/magical-1.ogg",
+  "bytes": 59071,
+  "sha256": "119f9061a566c72c1c58444b03f8685b833079ef268dda02fe742eb34d3bc68f",
+  "pageSnapshot": "provenance/packs/jaggedstone-magic-1/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "CC0 Sound Effects",
+    "Hi, No need for any credits - the license is CC0. Good luck with the game",
+    "Log in"
+  ],
+  "licenceFileInside": null
+}

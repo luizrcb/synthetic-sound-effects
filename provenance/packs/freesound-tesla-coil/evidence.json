@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Big Tesla coil sound cut",
+  "slug": "freesound-tesla-coil",
+  "author": "follytowers",
+  "page": "https://freesound.org/people/follytowers/sounds/362975/",
+  "fileUrl": "https://cdn.freesound.org/previews/362/362975_6668765-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/362975.mp3",
+  "bytes": 895251,
+  "sha256": "c60718484cc634a7270a0845d1a3d752f8b2ff07687168083cac3dcb748639db",
+  "pageSnapshot": "provenance/packs/freesound-tesla-coil/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

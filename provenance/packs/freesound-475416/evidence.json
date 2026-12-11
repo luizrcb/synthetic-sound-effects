@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Metal hit_1(sword, hammer, blacksmith).wav",
+  "slug": "freesound-475416",
+  "author": "o_ciz",
+  "page": "https://freesound.org/people/o_ciz/sounds/475416/",
+  "fileUrl": "https://cdn.freesound.org/previews/475/475416_7009965-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/475416.mp3",
+  "bytes": 92880,
+  "sha256": "bdb527c2ae45e3b7d8921375a1834e1e5c955bbb074a356e4cc00a83d8dd068c",
+  "pageSnapshot": "provenance/packs/freesound-475416/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

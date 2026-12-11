@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: DSGNVocl_Dark, Demonic, Low, Voice, Horror, Recording 5_JW Audio",
+  "slug": "freesound-823851",
+  "author": "JW_Audio",
+  "page": "https://freesound.org/people/JW_Audio/sounds/823851/",
+  "fileUrl": "https://cdn.freesound.org/previews/823/823851_13183432-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/823851.mp3",
+  "bytes": 49344,
+  "sha256": "c39ce937f2e1355528582ff5764e725c5133b947743403670b91e4099bc8c7b0",
+  "pageSnapshot": "provenance/packs/freesound-823851/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: footsteps on stone pavement.wav",
+  "slug": "freesound-422686",
+  "author": "niamhd00145229",
+  "page": "https://freesound.org/people/niamhd00145229/sounds/422686/",
+  "fileUrl": "https://cdn.freesound.org/previews/422/422686_8457618-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/422686.mp3",
+  "bytes": 45179,
+  "sha256": "80fe490dbe3479475dd72fa9900a37557bfb9f949a5b3e4f03196934ca13092f",
+  "pageSnapshot": "provenance/packs/freesound-422686/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Cat yowling - distant then close-up - Russian Blue cat, male",
+  "slug": "freesound-815301",
+  "author": "olivierklein",
+  "page": "https://freesound.org/people/olivierklein/sounds/815301/",
+  "fileUrl": "https://cdn.freesound.org/previews/815/815301_685620-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/815301.mp3",
+  "bytes": 1923432,
+  "sha256": "466814e920203fcab0e8b5bbd83865c57e4331a532e00c0124599a5cfdeeb1a7",
+  "pageSnapshot": "provenance/packs/freesound-815301/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

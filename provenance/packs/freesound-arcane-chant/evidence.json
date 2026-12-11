@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: voice,ancient,arcane,sacred,mystical,mysterious,phrase,chant,incantation_01_M10",
+  "slug": "freesound-arcane-chant",
+  "author": "frosthardr",
+  "page": "https://freesound.org/people/frosthardr/sounds/553453/",
+  "fileUrl": "https://cdn.freesound.org/previews/553/553453_2196245-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/553453.mp3",
+  "bytes": 1655232,
+  "sha256": "e900d2f1865cf7424ff424279b86528dae5a8897722fa7348acd67c6158d45d0",
+  "pageSnapshot": "provenance/packs/freesound-arcane-chant/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

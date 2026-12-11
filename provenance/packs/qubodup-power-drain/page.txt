@@ -1,0 +1,7 @@
+Energy Drain (qubodup)
+https://opengameart.org/content/energy-drain
+
+License(s):
+CC0
+qubodup Audio (CC0)
+2024-06-23: terms changed to CC0. Restrictions in the 7z file can be ignored.

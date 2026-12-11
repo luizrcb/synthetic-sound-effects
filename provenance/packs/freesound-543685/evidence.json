@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Footsteps_Wood_Walk_Mono.wav",
+  "slug": "freesound-543685",
+  "author": "Nox_Sound",
+  "page": "https://freesound.org/people/Nox_Sound/sounds/543685/",
+  "fileUrl": "https://cdn.freesound.org/previews/543/543685_9250976-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/543685.mp3",
+  "bytes": 349248,
+  "sha256": "d3800efe4ac23aa265f48e3aea63d0b3b3edec54969142aeedf1fb1035b6dbfd",
+  "pageSnapshot": "provenance/packs/freesound-543685/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

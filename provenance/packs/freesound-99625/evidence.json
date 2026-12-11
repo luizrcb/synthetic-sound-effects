@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: bell003mono.wav",
+  "slug": "freesound-99625",
+  "author": "tec_studio",
+  "page": "https://freesound.org/people/tec_studio/sounds/99625/",
+  "fileUrl": "https://cdn.freesound.org/previews/99/99625_1431924-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/99625.mp3",
+  "bytes": 36069,
+  "sha256": "881003ac9e514e26a49c0add14ee477dd107646970daf1c5b07e0f1cb83d2998",
+  "pageSnapshot": "provenance/packs/freesound-99625/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Robot Voices",
+  "slug": "freesound-717537",
+  "author": "DreamArtSoundDesigners",
+  "page": "https://freesound.org/people/DreamArtSoundDesigners/sounds/717537/",
+  "fileUrl": "https://cdn.freesound.org/previews/717/717537_6746039-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/717537.mp3",
+  "bytes": 646152,
+  "sha256": "4e1d7bd4cd81e12095dc836007e62581b6bbfee0a9ec4b3f80cac0983c6a62ae",
+  "pageSnapshot": "provenance/packs/freesound-717537/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

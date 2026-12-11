@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Zombie Attack",
+  "slug": "freesound-213509",
+  "author": "soykevin",
+  "page": "https://freesound.org/people/soykevin/sounds/213509/",
+  "fileUrl": "https://cdn.freesound.org/previews/213/213509_3997324-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/213509.mp3",
+  "bytes": 187433,
+  "sha256": "4644091a01778736fc7f21c2d89dfa239ce26c38e0a948e44a6b5fe3dba6b253",
+  "pageSnapshot": "provenance/packs/freesound-213509/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

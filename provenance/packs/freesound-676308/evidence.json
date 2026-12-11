@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: droid beeps loop",
+  "slug": "freesound-676308",
+  "author": "rubberduck9999",
+  "page": "https://freesound.org/people/rubberduck9999/sounds/676308/",
+  "fileUrl": "https://cdn.freesound.org/previews/676/676308_14687392-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/676308.mp3",
+  "bytes": 286974,
+  "sha256": "b478fa6e30fce3fd23152d0bfe9cacc2329798b1c74101041e0188def5ce1644",
+  "pageSnapshot": "provenance/packs/freesound-676308/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

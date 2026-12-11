@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: SND_CatHighMeows.wav",
+  "slug": "freesound-508686",
+  "author": "megrez7274",
+  "page": "https://freesound.org/people/megrez7274/sounds/508686/",
+  "fileUrl": "https://cdn.freesound.org/previews/508/508686_10953321-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/508686.mp3",
+  "bytes": 22656,
+  "sha256": "649da10db8af74270ab4b3a8ceca4a3808ee5bba255ce03a33020a8135a8bc80",
+  "pageSnapshot": "provenance/packs/freesound-508686/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

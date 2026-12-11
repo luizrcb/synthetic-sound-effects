@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Rustling leaves.wav",
+  "slug": "freesound-594400",
+  "author": "Elandre01",
+  "page": "https://freesound.org/people/Elandre01/sounds/594400/",
+  "fileUrl": "https://cdn.freesound.org/previews/594/594400_13391684-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/594400.mp3",
+  "bytes": 175104,
+  "sha256": "4ffd0f66f41ce8d418c260a7dd169df28b786e13b57952b5a64e3e554a659db9",
+  "pageSnapshot": "provenance/packs/freesound-594400/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

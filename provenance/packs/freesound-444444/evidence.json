@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Creepy Evil Demon Monster Growl Halloween",
+  "slug": "freesound-444444",
+  "author": "Voices_Of_Marz",
+  "page": "https://freesound.org/people/Voices_Of_Marz/sounds/444444/",
+  "fileUrl": "https://cdn.freesound.org/previews/444/444444_6670544-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/444444.mp3",
+  "bytes": 738451,
+  "sha256": "e8a088797fabceb8abd9206e3d42172ebcf1221d542252ce6f9c6d56a2ed6b81",
+  "pageSnapshot": "provenance/packs/freesound-444444/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

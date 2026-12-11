@@ -1,0 +1,28 @@
+{
+  "pack": "80 CC0 RPG SFX (rubberduck)",
+  "slug": "rduck-80-rpg",
+  "author": "rubberduck",
+  "page": "https://opengameart.org/content/80-cc0-rpg-sfx",
+  "fileUrl": "https://opengameart.org/sites/default/files/80-CC0-RPG-SFX_0.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/rduck-80-rpg.zip",
+  "bytes": 1845114,
+  "sha256": "1c2f06ff4e8563b5b8b745b23cf213c1474142a69bb82bd8f5e10d9b3f7a7bbd",
+  "pageSnapshot": "provenance/packs/rduck-80-rpg/page.html",
+  "licenceLines": [
+    "80 CC0 RPG SFX | OpenGameArt.org",
+    "80 CC0 RPG SFX",
+    "License(s):",
+    "CC0",
+    "CC0 Audio - Uploader: rubberduck",
+    "CC0 Sound Effects",
+    "railgun CC0 RPG Sounds",
+    "SoundFX Library [CC0]",
+    "[Airos] [CC0] SFX",
+    "80-CC0-RPG-SFX.zip"
+  ],
+  "licenceFileInside": null
+}

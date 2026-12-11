@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: S16-18 Tesla coil sparking and humming",
+  "slug": "freesound-tesla-hum",
+  "author": "craigsmith",
+  "page": "https://freesound.org/people/craigsmith/sounds/675760/",
+  "fileUrl": "https://cdn.freesound.org/previews/675/675760_2524442-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/675760.mp3",
+  "bytes": 447744,
+  "sha256": "150a6ec60b3548e675af39093ce819830d496640b28d8c9116e523b5f112f320",
+  "pageSnapshot": "provenance/packs/freesound-tesla-hum/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

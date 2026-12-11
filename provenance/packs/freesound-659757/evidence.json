@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Laughing Vampire Boss, Remastered.wav",
+  "slug": "freesound-659757",
+  "author": "LilMati",
+  "page": "https://freesound.org/people/LilMati/sounds/659757/",
+  "fileUrl": "https://cdn.freesound.org/previews/659/659757_6142149-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/659757.mp3",
+  "bytes": 119040,
+  "sha256": "89d3640b3e45d7021b6dffb84ea629ac9adc9045be991a0a503fe7f6ebafb499",
+  "pageSnapshot": "provenance/packs/freesound-659757/page.html",
+  "licenceLines": [
+    "(licensed under the Creative Commons 0 License!) [2022-11-13].",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

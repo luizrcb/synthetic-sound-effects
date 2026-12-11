@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: cat_begging.wav",
+  "slug": "freesound-569756",
+  "author": "gecop",
+  "page": "https://freesound.org/people/gecop/sounds/569756/",
+  "fileUrl": "https://cdn.freesound.org/previews/569/569756_3562198-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/569756.mp3",
+  "bytes": 251088,
+  "sha256": "03542b110daaf4d711468dc0dda7f9013ac479ee1ec7aa0188ed672677535d40",
+  "pageSnapshot": "provenance/packs/freesound-569756/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Magic - Spell casting 03",
+  "slug": "freesound-770245",
+  "author": "Vrymaa",
+  "page": "https://freesound.org/people/Vrymaa/sounds/770245/",
+  "fileUrl": "https://cdn.freesound.org/previews/770/770245_13973196-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/770245.mp3",
+  "bytes": 383295,
+  "sha256": "678e78e82eebd109ce64d4b108db97fbf2e6066f34f45137d7d389c803cc71cc",
+  "pageSnapshot": "provenance/packs/freesound-770245/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

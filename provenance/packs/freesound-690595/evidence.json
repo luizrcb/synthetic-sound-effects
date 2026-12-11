@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Irish pub ambiance.m4a",
+  "slug": "freesound-690595",
+  "author": "Talitha5",
+  "page": "https://freesound.org/people/Talitha5/sounds/690595/",
+  "fileUrl": "https://cdn.freesound.org/previews/690/690595_4458028-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/690595.mp3",
+  "bytes": 1351488,
+  "sha256": "5ee06a48d7e2c7b11d1d26049869f31b73e07d887632844514a776396aec9cd9",
+  "pageSnapshot": "provenance/packs/freesound-690595/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

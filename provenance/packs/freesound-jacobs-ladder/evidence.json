@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: jacobs ladder from side",
+  "slug": "freesound-jacobs-ladder",
+  "author": "parabolix",
+  "page": "https://freesound.org/people/parabolix/sounds/449013/",
+  "fileUrl": "https://cdn.freesound.org/previews/449/449013_1036771-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/449013.mp3",
+  "bytes": 1143456,
+  "sha256": "6fd5cbf0c82b83f31ec7fefba66db0d2b2a12f91da6acc9f4e5b33ba66c554ad",
+  "pageSnapshot": "provenance/packs/freesound-jacobs-ladder/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

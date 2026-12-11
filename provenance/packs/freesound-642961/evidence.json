@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Fire Extinguisher",
+  "slug": "freesound-642961",
+  "author": "tranzfusion",
+  "page": "https://freesound.org/people/tranzfusion/sounds/642961/",
+  "fileUrl": "https://cdn.freesound.org/previews/642/642961_13654584-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/642961.mp3",
+  "bytes": 62510,
+  "sha256": "0d955cc0070f647ce864af1a6622424b56d2c4501480c21da1e63ee1bcfc283d",
+  "pageSnapshot": "provenance/packs/freesound-642961/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

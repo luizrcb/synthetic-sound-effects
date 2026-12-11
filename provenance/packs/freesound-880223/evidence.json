@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Zombie Moan",
+  "slug": "freesound-880223",
+  "author": "lad..45_",
+  "page": "https://freesound.org/people/lad..45_/sounds/880223/",
+  "fileUrl": "https://cdn.freesound.org/previews/880/880223_18504349-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/880223.mp3",
+  "bytes": 88800,
+  "sha256": "772d4a35058976ddbf68a111b1eaaab95e49c877f74a97b10b4dde51935e6748",
+  "pageSnapshot": "provenance/packs/freesound-880223/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

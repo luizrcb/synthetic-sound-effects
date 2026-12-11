@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Dragon Breathing Fire (Stereo)",
+  "slug": "freesound-770004",
+  "author": "marlarhouse",
+  "page": "https://freesound.org/people/marlarhouse/sounds/770004/",
+  "fileUrl": "https://cdn.freesound.org/previews/770/770004_5481980-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/770004.mp3",
+  "bytes": 314523,
+  "sha256": "43978142cb54aa3ed0adff634de4bc2b7e655431042057f6cc012955e1baa2fa",
+  "pageSnapshot": "provenance/packs/freesound-770004/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Angry Cat",
+  "slug": "freesound-656619",
+  "author": "Kinoton",
+  "page": "https://freesound.org/people/Kinoton/sounds/656619/",
+  "fileUrl": "https://cdn.freesound.org/previews/656/656619_2247456-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/656619.mp3",
+  "bytes": 296320,
+  "sha256": "6d4dadeff35c0d66e63ed1b4de34fdcd6d84e1edffc81c721b4eb9b9046b76a5",
+  "pageSnapshot": "provenance/packs/freesound-656619/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

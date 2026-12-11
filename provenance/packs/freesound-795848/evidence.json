@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Small Cat Meow",
+  "slug": "freesound-795848",
+  "author": "PolterKaist",
+  "page": "https://freesound.org/people/PolterKaist/sounds/795848/",
+  "fileUrl": "https://cdn.freesound.org/previews/795/795848_17024390-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/795848.mp3",
+  "bytes": 23808,
+  "sha256": "996327e248431e8c213ebadfcb2ec384736a8ff57a82766a933c1cf3b9a2e5ab",
+  "pageSnapshot": "provenance/packs/freesound-795848/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: rattlesnake",
+  "slug": "freesound-733002",
+  "author": "bjelicvuk",
+  "page": "https://freesound.org/people/bjelicvuk/sounds/733002/",
+  "fileUrl": "https://cdn.freesound.org/previews/733/733002_15919359-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/733002.mp3",
+  "bytes": 31465,
+  "sha256": "e98ae2347f4719a1a3b4814a9d1ca57e123843a24bf7560a6847b763479afff7",
+  "pageSnapshot": "provenance/packs/freesound-733002/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

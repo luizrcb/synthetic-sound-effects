@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: crowd int murmur bar pub comedy club roomy NYC.flac",
+  "slug": "freesound-455732",
+  "author": "kyles",
+  "page": "https://freesound.org/people/kyles/sounds/455732/",
+  "fileUrl": "https://cdn.freesound.org/previews/455/455732_612689-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/455732.mp3",
+  "bytes": 691872,
+  "sha256": "ba36eb846af2dbf1461662f19cba14e98b10a9145c529698f31dee1a80529fd4",
+  "pageSnapshot": "provenance/packs/freesound-455732/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

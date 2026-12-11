@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: ghoul.ogg",
+  "slug": "freesound-442767",
+  "author": "Darsycho",
+  "page": "https://freesound.org/people/Darsycho/sounds/442767/",
+  "fileUrl": "https://cdn.freesound.org/previews/442/442767_2194110-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/442767.mp3",
+  "bytes": 777658,
+  "sha256": "99fe0bebbfe1d99befbd0e0b9b8e97e6d07102044312ea57c16918fb6266d4cb",
+  "pageSnapshot": "provenance/packs/freesound-442767/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

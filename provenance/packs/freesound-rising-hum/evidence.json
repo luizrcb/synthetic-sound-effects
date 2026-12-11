@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Rising electric hum",
+  "slug": "freesound-rising-hum",
+  "author": "jukkako",
+  "page": "https://freesound.org/people/jukkako/sounds/616084/",
+  "fileUrl": "https://cdn.freesound.org/previews/616/616084_2981994-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/616084.mp3",
+  "bytes": 616921,
+  "sha256": "e57b938e201e93db36b0b95f32250018516f5d392a47e0e3556fee3dff373f1a",
+  "pageSnapshot": "provenance/packs/freesound-rising-hum/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

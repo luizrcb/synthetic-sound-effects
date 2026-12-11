@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Bone Crack Sound",
+  "slug": "freesound-846184",
+  "author": "TheArbuzikYT",
+  "page": "https://freesound.org/people/TheArbuzikYT/sounds/846184/",
+  "fileUrl": "https://cdn.freesound.org/previews/846/846184_17821629-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/846184.mp3",
+  "bytes": 205872,
+  "sha256": "95411db5d1a2eb5d3b695173322c4da9ae6cafaa02564ed06ad4c32e77fe8241",
+  "pageSnapshot": "provenance/packs/freesound-846184/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

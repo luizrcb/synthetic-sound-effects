@@ -1,0 +1,22 @@
+{
+  "pack": "Freesound: Cannon Shot",
+  "slug": "freesound-187767",
+  "author": "qubodup",
+  "page": "https://freesound.org/people/qubodup/sounds/187767/",
+  "fileUrl": "https://cdn.freesound.org/previews/187/187767_71257-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/187767.mp3",
+  "bytes": 260352,
+  "sha256": "4710f7fe566f3367f5630544daceb18a1216dd9c359ccb87fe940bd0c97ee858",
+  "pageSnapshot": "provenance/packs/freesound-187767/page.html",
+  "licenceLines": [
+    "public domain.",
+    "This sound is cc0/public domain but I highly recommend that you include a link to this page when using it, to avoid misunderstandings.",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

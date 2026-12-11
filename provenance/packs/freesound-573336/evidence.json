@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Medium Rain Ambience_edlarez_vsnr.wav",
+  "slug": "freesound-573336",
+  "author": "visionear",
+  "page": "https://freesound.org/people/visionear/sounds/573336/",
+  "fileUrl": "https://cdn.freesound.org/previews/573/573336_10869493-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/573336.mp3",
+  "bytes": 1452000,
+  "sha256": "3622172efc27f647bb235c3cc4f62835f3c3ae2138880baa2ec3db758903f782",
+  "pageSnapshot": "provenance/packs/freesound-573336/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Zombie Growl 5.wav",
+  "slug": "freesound-555417",
+  "author": "tonsil5",
+  "page": "https://freesound.org/people/tonsil5/sounds/555417/",
+  "fileUrl": "https://cdn.freesound.org/previews/555/555417_8247784-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/555417.mp3",
+  "bytes": 61780,
+  "sha256": "79af71c1dc77d292a1c5f84163d07880f8090d203ae86e79247e090173331681",
+  "pageSnapshot": "provenance/packs/freesound-555417/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

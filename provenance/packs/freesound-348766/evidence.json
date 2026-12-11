@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: ROAD FLARE.wav",
+  "slug": "freesound-348766",
+  "author": "frankelmedico",
+  "page": "https://freesound.org/people/frankelmedico/sounds/348766/",
+  "fileUrl": "https://cdn.freesound.org/previews/348/348766_299928-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/348766.mp3",
+  "bytes": 227518,
+  "sha256": "5fe5f8bd6e0a344f014b42a6ee5cf7e71e759c9d69e1b9cd88247e6c8ca07410",
+  "pageSnapshot": "provenance/packs/freesound-348766/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

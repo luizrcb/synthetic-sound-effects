@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: 2022-02-06 wood creak 3.wav",
+  "slug": "freesound-618083",
+  "author": "sit_walk",
+  "page": "https://freesound.org/people/sit_walk/sounds/618083/",
+  "fileUrl": "https://cdn.freesound.org/previews/618/618083_11204664-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/618083.mp3",
+  "bytes": 18371,
+  "sha256": "9c5e8b61631dad9bab9b328f2278c12ff7a224410cc71ffa89612f13a8f55bfe",
+  "pageSnapshot": "provenance/packs/freesound-618083/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "pack": "Ice spells (bart)",
+  "slug": "bart-ice-spells",
+  "author": "bart",
+  "page": "https://opengameart.org/content/ice-spells",
+  "fileUrl": "https://opengameart.org/sites/default/files/icespells.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/ice-spells.zip",
+  "bytes": 269661,
+  "sha256": "45f02a204fc7cc896a17487080376c521ac2e564fe3da4d24cffa0086f8d6a54",
+  "pageSnapshot": "provenance/packs/bart-ice-spells/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "CC0 Audio - Uploader: bart",
+    "CC0 Sound Effects",
+    "CC0 Sounds Library"
+  ],
+  "licenceFileInside": null
+}

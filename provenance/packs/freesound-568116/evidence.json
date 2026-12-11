@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Nightmare_Approaching_sound.wav",
+  "slug": "freesound-568116",
+  "author": "bainmack",
+  "page": "https://freesound.org/people/bainmack/sounds/568116/",
+  "fileUrl": "https://cdn.freesound.org/previews/568/568116_4294742-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/568116.mp3",
+  "bytes": 1338123,
+  "sha256": "1b7b83872267e6f16d8133df390dd3d627e4f79aba1c2dc6e3c2fd87c1203d5c",
+  "pageSnapshot": "provenance/packs/freesound-568116/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

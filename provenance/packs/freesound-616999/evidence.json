@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: zombies walking dead hoard",
+  "slug": "freesound-616999",
+  "author": "perrybassin",
+  "page": "https://freesound.org/people/perrybassin/sounds/616999/",
+  "fileUrl": "https://cdn.freesound.org/previews/616/616999_11610942-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/616999.mp3",
+  "bytes": 235754,
+  "sha256": "34a1d3c9e27eb1a757b20ccfc8e6d2ca6f8c897a9a022d22cfa1a8d4fc765ae2",
+  "pageSnapshot": "provenance/packs/freesound-616999/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

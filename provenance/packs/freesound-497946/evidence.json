@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: 4) Glass clinking.WAV",
+  "slug": "freesound-497946",
+  "author": "16FPanskaLipovska_Katerina",
+  "page": "https://freesound.org/people/16FPanskaLipovska_Katerina/sounds/497946/",
+  "fileUrl": "https://cdn.freesound.org/previews/497/497946_10783560-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/497946.mp3",
+  "bytes": 174816,
+  "sha256": "72bc479bb83961e80aa8c863d9a06eacdbd68cbd8e2d72a1c326c184faa48f5f",
+  "pageSnapshot": "provenance/packs/freesound-497946/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

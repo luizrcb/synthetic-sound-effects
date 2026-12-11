@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Breathing Man Machine 2.wav",
+  "slug": "freesound-238079",
+  "author": "reacthor",
+  "page": "https://freesound.org/people/reacthor/sounds/238079/",
+  "fileUrl": "https://cdn.freesound.org/previews/238/238079_2092908-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/238079.mp3",
+  "bytes": 439752,
+  "sha256": "5a6af8ed9752e88ff1ee441e9b11f2aaf6fcd198f45a55ed70c73f18464c4270",
+  "pageSnapshot": "provenance/packs/freesound-238079/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: ROPEMvmt_Rope Zip Slow_MP_8.wav",
+  "slug": "freesound-527422",
+  "author": "MPierluissi",
+  "page": "https://freesound.org/people/MPierluissi/sounds/527422/",
+  "fileUrl": "https://cdn.freesound.org/previews/527/527422_4986614-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/527422.mp3",
+  "bytes": 26496,
+  "sha256": "16699e903b045c5c95ba5b8fcdd8f7400b85f30bd15300de835bd94bb8caa0bb",
+  "pageSnapshot": "provenance/packs/freesound-527422/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

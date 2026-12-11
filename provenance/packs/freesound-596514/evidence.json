@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Rope Swinging.wav",
+  "slug": "freesound-596514",
+  "author": "EugeneEverett",
+  "page": "https://freesound.org/people/EugeneEverett/sounds/596514/",
+  "fileUrl": "https://cdn.freesound.org/previews/596/596514_10974703-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/596514.mp3",
+  "bytes": 97234,
+  "sha256": "87b3c6a6431a37e4f78c52acd481810c217214944eff22da6e5582cd4586aace",
+  "pageSnapshot": "provenance/packs/freesound-596514/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

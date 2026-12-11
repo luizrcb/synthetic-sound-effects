@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Dragon Roar.wav",
+  "slug": "freesound-546391",
+  "author": "Dreeme",
+  "page": "https://freesound.org/people/Dreeme/sounds/546391/",
+  "fileUrl": "https://cdn.freesound.org/previews/546/546391_6174371-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/546391.mp3",
+  "bytes": 263424,
+  "sha256": "e041a0e221af3329fd7acabd3ef2e4450392629356621e40c79d67a272c385cb",
+  "pageSnapshot": "provenance/packs/freesound-546391/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

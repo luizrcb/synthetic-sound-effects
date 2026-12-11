@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Steam/hiss",
+  "slug": "freesound-air-hiss",
+  "author": "wubitog",
+  "page": "https://freesound.org/people/wubitog/sounds/234782/",
+  "fileUrl": "https://cdn.freesound.org/previews/234/234782_3501487-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/234782.mp3",
+  "bytes": 37150,
+  "sha256": "3931e43d3e7738abb9a1507bf9c55da170d92940c43ad7151b01b4380bb9d931",
+  "pageSnapshot": "provenance/packs/freesound-air-hiss/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

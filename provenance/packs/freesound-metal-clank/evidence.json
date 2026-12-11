@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Metal Clank (Wobbling)",
+  "slug": "freesound-metal-clank",
+  "author": "Mish7913",
+  "page": "https://freesound.org/people/Mish7913/sounds/741356/",
+  "fileUrl": "https://cdn.freesound.org/previews/741/741356_16104671-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/741356.mp3",
+  "bytes": 79200,
+  "sha256": "a231a31bf6cc402044e9711bf848dabbe5944d06733648dfb5ab16a08c10ce6a",
+  "pageSnapshot": "provenance/packs/freesound-metal-clank/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

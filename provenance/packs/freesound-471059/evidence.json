@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Cat_growl.wav",
+  "slug": "freesound-471059",
+  "author": "Islabonita",
+  "page": "https://freesound.org/people/Islabonita/sounds/471059/",
+  "fileUrl": "https://cdn.freesound.org/previews/471/471059_2200015-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/471059.mp3",
+  "bytes": 3112656,
+  "sha256": "0862c8d3822cb4e5ecbd8423cc04abd44ab443992a26f60979da0a5a34d6e9f7",
+  "pageSnapshot": "provenance/packs/freesound-471059/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

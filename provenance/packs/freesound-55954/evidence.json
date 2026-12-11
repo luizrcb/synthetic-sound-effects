@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: violin arco vib G5.aif",
+  "slug": "freesound-55954",
+  "author": "ldk1609",
+  "page": "https://freesound.org/people/ldk1609/sounds/55954/",
+  "fileUrl": "https://cdn.freesound.org/previews/55/55954_692375-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/55954.mp3",
+  "bytes": 131177,
+  "sha256": "6d783c196a0b23421add2d4364b39f6f7c73d3fe8fa9caf96ffd9a3af242e95c",
+  "pageSnapshot": "provenance/packs/freesound-55954/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

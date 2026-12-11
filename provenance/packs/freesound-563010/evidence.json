@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Explosion.mp3",
+  "slug": "freesound-563010",
+  "author": "florianreichelt",
+  "page": "https://freesound.org/people/florianreichelt/sounds/563010/",
+  "fileUrl": "https://cdn.freesound.org/previews/563/563010_6253486-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/563010.mp3",
+  "bytes": 114624,
+  "sha256": "09aee33c765e0de616154fc09853ad69163eb71c7f4852bddddbdfaf7388f123",
+  "pageSnapshot": "provenance/packs/freesound-563010/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

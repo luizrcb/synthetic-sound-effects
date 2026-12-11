@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Hammer hitting an anvil",
+  "slug": "freesound-434339",
+  "author": "draftcraft",
+  "page": "https://freesound.org/people/draftcraft/sounds/434339/",
+  "fileUrl": "https://cdn.freesound.org/previews/434/434339_6599148-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/434339.mp3",
+  "bytes": 448368,
+  "sha256": "26d3e7204015560e3ee18d0711730ef69b03b9c64fb4acd7e9a170c1883c4397",
+  "pageSnapshot": "provenance/packs/freesound-434339/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

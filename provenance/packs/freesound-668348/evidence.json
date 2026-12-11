@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: handgun-one-shot.wav",
+  "slug": "freesound-668348",
+  "author": "DeltaCode",
+  "page": "https://freesound.org/people/DeltaCode/sounds/668348/",
+  "fileUrl": "https://cdn.freesound.org/previews/668/668348_3271378-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/668348.mp3",
+  "bytes": 12890,
+  "sha256": "dde238f5f024e6236ea6baa3ba610da34eff8997c02e5efc5dfd9cc18bd95980",
+  "pageSnapshot": "provenance/packs/freesound-668348/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

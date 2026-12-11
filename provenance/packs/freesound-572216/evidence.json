@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Giant Wings Flapping.mp3",
+  "slug": "freesound-572216",
+  "author": "shatterstars",
+  "page": "https://freesound.org/people/shatterstars/sounds/572216/",
+  "fileUrl": "https://cdn.freesound.org/previews/572/572216_5186268-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/572216.mp3",
+  "bytes": 340923,
+  "sha256": "a086c580217db43ea78bc54cbbfcb4b5b346d665acb8303cf022ee64c4b873ab",
+  "pageSnapshot": "provenance/packs/freesound-572216/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

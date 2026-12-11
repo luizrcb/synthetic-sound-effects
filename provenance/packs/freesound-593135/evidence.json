@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Glass Breaking.wav",
+  "slug": "freesound-593135",
+  "author": "21100375",
+  "page": "https://freesound.org/people/21100375/sounds/593135/",
+  "fileUrl": "https://cdn.freesound.org/previews/593/593135_13371625-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/593135.mp3",
+  "bytes": 139920,
+  "sha256": "97ed0f8900325b2c8e2f4e10ee04a7818f4a5ddf983a5ab35b915b63f460546a",
+  "pageSnapshot": "provenance/packs/freesound-593135/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

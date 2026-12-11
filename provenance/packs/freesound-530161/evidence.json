@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Dungeon Air",
+  "slug": "freesound-530161",
+  "author": "Flamiffer",
+  "page": "https://freesound.org/people/Flamiffer/sounds/530161/",
+  "fileUrl": "https://cdn.freesound.org/previews/530/530161_2683450-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/530161.mp3",
+  "bytes": 3382358,
+  "sha256": "0f1d99bf6ce3f47e185f03f5ec14850aac1cb3bf22f8db59d1c45408e569cf63",
+  "pageSnapshot": "provenance/packs/freesound-530161/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

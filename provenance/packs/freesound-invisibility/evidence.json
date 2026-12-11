@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Invisibility Spell",
+  "slug": "freesound-invisibility",
+  "author": "LucasDuff",
+  "page": "https://freesound.org/people/LucasDuff/sounds/467697/",
+  "fileUrl": "https://cdn.freesound.org/previews/467/467697_8272463-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/467697.mp3",
+  "bytes": 152824,
+  "sha256": "9046bd4dace0aed47b03ba4dfc13b74ec22662caadec1a241d1a6d1e8937f2e1",
+  "pageSnapshot": "provenance/packs/freesound-invisibility/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

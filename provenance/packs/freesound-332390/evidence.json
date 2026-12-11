@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: toy_drum_hard_hit.wav",
+  "slug": "freesound-332390",
+  "author": "felisleopard",
+  "page": "https://freesound.org/people/felisleopard/sounds/332390/",
+  "fileUrl": "https://cdn.freesound.org/previews/332/332390_1976991-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/332390.mp3",
+  "bytes": 32928,
+  "sha256": "e61ae8dc40b1a8acc50fc08c4635daf98680798da25fdb7c03dc3c76ba27fe6a",
+  "pageSnapshot": "provenance/packs/freesound-332390/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

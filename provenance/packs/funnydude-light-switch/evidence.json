@@ -1,0 +1,21 @@
+{
+  "pack": "Light Switch Turn On And Off SFX (FunnyDude)",
+  "slug": "funnydude-light-switch",
+  "author": "FunnyDude",
+  "page": "https://opengameart.org/content/light-switch-turn-on-and-off-sfx-0",
+  "fileUrl": "https://opengameart.org/sites/default/files/lightswitch_1.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/light-switch.zip",
+  "bytes": 19830,
+  "sha256": "2fccfdf18abab82af7ac2cd0e8bf3406f39eab290a442882d42232543ebbee2e",
+  "pageSnapshot": "provenance/packs/funnydude-light-switch/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "All CC0 - Uploader: yd"
+  ],
+  "licenceFileInside": "ReadMe.txt"
+}

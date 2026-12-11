@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Deep Mech Robot Voice - Warning Hull Breach Detected",
+  "slug": "freesound-884696",
+  "author": "FaddeiWang",
+  "page": "https://freesound.org/people/FaddeiWang/sounds/884696/",
+  "fileUrl": "https://cdn.freesound.org/previews/884/884696_19707554-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/884696.mp3",
+  "bytes": 108190,
+  "sha256": "4d14aed1b2c05d715a47576dad450a40f5368da6989df9d3e3b166f3e71ad8c0",
+  "pageSnapshot": "provenance/packs/freesound-884696/page.html",
+  "licenceLines": [
+    "). Free CC0 audio for indie games, podcasts, and sci-fi projects — no attribution required!",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

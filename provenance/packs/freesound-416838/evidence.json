@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Grunt2 - Death Pain.wav",
+  "slug": "freesound-416838",
+  "author": "tonsil5",
+  "page": "https://freesound.org/people/tonsil5/sounds/416838/",
+  "fileUrl": "https://cdn.freesound.org/previews/416/416838_8247784-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/416838.mp3",
+  "bytes": 41541,
+  "sha256": "ff0eef4e4d953286aec159572a766f16eac33346d701d2ef3530a1a06383f9e5",
+  "pageSnapshot": "provenance/packs/freesound-416838/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

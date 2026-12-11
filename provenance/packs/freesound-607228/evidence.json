@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Raining In the City Ambience",
+  "slug": "freesound-607228",
+  "author": "RyanKingArt",
+  "page": "https://freesound.org/people/RyanKingArt/sounds/607228/",
+  "fileUrl": "https://cdn.freesound.org/previews/607/607228_11069322-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/607228.mp3",
+  "bytes": 1828327,
+  "sha256": "6f67fe87b97dd67f245ffaf50de7e7f5280cb4f6a1d18e6d9ff428a5f84e550e",
+  "pageSnapshot": "provenance/packs/freesound-607228/page.html",
+  "licenceLines": [
+    "License of the sound effect: CC0 - Creative Commons",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

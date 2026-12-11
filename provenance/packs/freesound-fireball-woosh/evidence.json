@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Fireball, Woosh, Pass, fast",
+  "slug": "freesound-fireball-woosh",
+  "author": "julianmateo_",
+  "page": "https://freesound.org/people/julianmateo_/sounds/522705/",
+  "fileUrl": "https://cdn.freesound.org/previews/522/522705_11584853-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/522705.mp3",
+  "bytes": 132072,
+  "sha256": "8fc9549e7422dd0c9fa1e89993b6e093ac42991540ed2492e986a5c7ba2f6ebc",
+  "pageSnapshot": "provenance/packs/freesound-fireball-woosh/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

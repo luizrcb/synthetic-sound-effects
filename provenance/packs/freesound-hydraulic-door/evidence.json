@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Hydraulic Door",
+  "slug": "freesound-hydraulic-door",
+  "author": "Autobot8299",
+  "page": "https://freesound.org/people/Autobot8299/sounds/841192/",
+  "fileUrl": "https://cdn.freesound.org/previews/841/841192_18079032-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/841192.mp3",
+  "bytes": 186068,
+  "sha256": "713ef48d47da7e8bc82267ff2f6214b42fb9905c8363cf30edbfcb62fde5d5b2",
+  "pageSnapshot": "provenance/packs/freesound-hydraulic-door/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: come back alive whisper.mp3",
+  "slug": "freesound-503270",
+  "author": "LadyImperatrix",
+  "page": "https://freesound.org/people/LadyImperatrix/sounds/503270/",
+  "fileUrl": "https://cdn.freesound.org/previews/503/503270_10089976-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/503270.mp3",
+  "bytes": 613560,
+  "sha256": "7b2a65310178ee4752cc2d2f771c9abb88d00afccd4baf4f485a165972a1b609",
+  "pageSnapshot": "provenance/packs/freesound-503270/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

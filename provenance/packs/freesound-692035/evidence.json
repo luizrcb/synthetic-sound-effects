@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: DEMON LAUGH.wav",
+  "slug": "freesound-692035",
+  "author": "OleSouWester",
+  "page": "https://freesound.org/people/OleSouWester/sounds/692035/",
+  "fileUrl": "https://cdn.freesound.org/previews/692/692035_5541021-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/692035.mp3",
+  "bytes": 119288,
+  "sha256": "06028cd1396ff7d2abad17a2a9e0600f8a876efe463744a995d3e5476315c81d",
+  "pageSnapshot": "provenance/packs/freesound-692035/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

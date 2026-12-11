@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Blacksmith Hammer",
+  "slug": "freesound-521972",
+  "author": "Kastenfrosch",
+  "page": "https://freesound.org/people/Kastenfrosch/sounds/521972/",
+  "fileUrl": "https://cdn.freesound.org/previews/521/521972_311243-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/521972.mp3",
+  "bytes": 15182,
+  "sha256": "4fa896b73a67316ffe29592e799d2157ee26f8a2d184ad52aed81d66a53633f3",
+  "pageSnapshot": "provenance/packs/freesound-521972/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

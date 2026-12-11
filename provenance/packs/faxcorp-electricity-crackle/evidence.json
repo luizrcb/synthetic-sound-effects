@@ -1,0 +1,20 @@
+{
+  "pack": "Electricity Game Sound Pack: crackle loop (faxcorp)",
+  "slug": "faxcorp-electricity-crackle",
+  "author": "faxcorp",
+  "page": "https://opengameart.org/content/electricity-game-sound-pack",
+  "fileUrl": "https://opengameart.org/sites/default/files/crackleelectricityloop.wav",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/electricity-crackle-loop.wav",
+  "bytes": 88300,
+  "sha256": "c872ff9719f9bdf503e5d87fe9b1b128255fe2f9506e3a380ff022b83e0b7be8",
+  "pageSnapshot": "provenance/packs/faxcorp-electricity-crackle/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

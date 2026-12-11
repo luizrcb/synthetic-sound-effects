@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Voice_AdultMale_PainGrunts_09.wav",
+  "slug": "freesound-547209",
+  "author": "MrFossy",
+  "page": "https://freesound.org/people/MrFossy/sounds/547209/",
+  "fileUrl": "https://cdn.freesound.org/previews/547/547209_129727-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/547209.mp3",
+  "bytes": 9706,
+  "sha256": "0aeee713079cd7e3b2578a0748cf4b63d20ac0c8fd302027b5850a8a8d1b7e83",
+  "pageSnapshot": "provenance/packs/freesound-547209/page.html",
+  "licenceLines": [
+    "Thanks for releasing quality audio under a permissive license like CC0!",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

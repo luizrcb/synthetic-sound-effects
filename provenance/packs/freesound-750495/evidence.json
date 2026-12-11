@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Angry Cat (Perran)",
+  "slug": "freesound-750495",
+  "author": "Sadiquecat",
+  "page": "https://freesound.org/people/Sadiquecat/sounds/750495/",
+  "fileUrl": "https://cdn.freesound.org/previews/750/750495_5287430-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/750495.mp3",
+  "bytes": 947904,
+  "sha256": "d3eed178908dd780fdd6fb6cd8901fed0794e11cc49796bbf247e89d836ef87f",
+  "pageSnapshot": "provenance/packs/freesound-750495/page.html",
+  "licenceLines": [
+    "in CC0 licence.",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

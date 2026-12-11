@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Umbrella that sounds like bat wings.wav",
+  "slug": "freesound-593487",
+  "author": "Scottrex05",
+  "page": "https://freesound.org/people/Scottrex05/sounds/593487/",
+  "fileUrl": "https://cdn.freesound.org/previews/593/593487_12595642-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/593487.mp3",
+  "bytes": 96624,
+  "sha256": "e88c218f0f20d1286a3922edaaecfa18b4b29ae8430639b5d158b22fd3e02b4e",
+  "pageSnapshot": "provenance/packs/freesound-593487/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

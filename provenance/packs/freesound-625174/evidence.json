@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: [UI Sound] Approval - High Pitched Bell Synth",
+  "slug": "freesound-625174",
+  "author": "GabFitzgerald",
+  "page": "https://freesound.org/people/GabFitzgerald/sounds/625174/",
+  "fileUrl": "https://cdn.freesound.org/previews/625/625174_13251199-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/625174.mp3",
+  "bytes": 18579,
+  "sha256": "4cb74610d5834673c27fb14da64adf5cc3b956bf196d7b6feb6cdf4b9d9b4454",
+  "pageSnapshot": "provenance/packs/freesound-625174/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

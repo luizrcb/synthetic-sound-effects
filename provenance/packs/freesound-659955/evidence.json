@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Reload variation gun 3.OWI.wav",
+  "slug": "freesound-659955",
+  "author": "Legand569",
+  "page": "https://freesound.org/people/Legand569/sounds/659955/",
+  "fileUrl": "https://cdn.freesound.org/previews/659/659955_13767047-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/659955.mp3",
+  "bytes": 98232,
+  "sha256": "c8bcf5309af6d24529957613af7608658be128aa785eb5f287c951dcbc11e321",
+  "pageSnapshot": "provenance/packs/freesound-659955/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

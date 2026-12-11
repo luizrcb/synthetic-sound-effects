@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Pick up shattered picture frame, glass shards.wav",
+  "slug": "freesound-156579",
+  "author": "SpliceSound",
+  "page": "https://freesound.org/people/SpliceSound/sounds/156579/",
+  "fileUrl": "https://cdn.freesound.org/previews/156/156579_1480854-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/156579.mp3",
+  "bytes": 41088,
+  "sha256": "330c308fecbc17ffd4b4bae6a875abcd85578e571a552b0b5deb42938d8c4640",
+  "pageSnapshot": "provenance/packs/freesound-156579/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

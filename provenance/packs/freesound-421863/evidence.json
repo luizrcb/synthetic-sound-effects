@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Auditory Hallucination",
+  "slug": "freesound-421863",
+  "author": "onderwish",
+  "page": "https://freesound.org/people/onderwish/sounds/421863/",
+  "fileUrl": "https://cdn.freesound.org/previews/421/421863_2694940-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/421863.mp3",
+  "bytes": 230730,
+  "sha256": "775b89c3dab312c42e05ea74f8ea53af80f5fd9c257588e044688d1736317156",
+  "pageSnapshot": "provenance/packs/freesound-421863/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

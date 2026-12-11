@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: The sound of waving a rope",
+  "slug": "freesound-840036",
+  "author": "Pixel_Stick",
+  "page": "https://freesound.org/people/Pixel_Stick/sounds/840036/",
+  "fileUrl": "https://cdn.freesound.org/previews/840/840036_17625493-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/840036.mp3",
+  "bytes": 248976,
+  "sha256": "87af314786e1dadf6c46d6ddc4f71dc98df7c7ac6d9a21799894107242da7ed0",
+  "pageSnapshot": "provenance/packs/freesound-840036/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

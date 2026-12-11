@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Footsteps in Grass and Picking.mp3",
+  "slug": "freesound-343696",
+  "author": "dominictreis",
+  "page": "https://freesound.org/people/dominictreis/sounds/343696/",
+  "fileUrl": "https://cdn.freesound.org/previews/343/343696_5058825-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/343696.mp3",
+  "bytes": 187963,
+  "sha256": "ed887b67c691a191b29a8e9bc88d1097cf61a28bc5320652496b07561bdf0ec2",
+  "pageSnapshot": "provenance/packs/freesound-343696/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

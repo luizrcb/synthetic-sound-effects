@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Robot walk, looped",
+  "slug": "freesound-729437",
+  "author": "Magnesus",
+  "page": "https://freesound.org/people/Magnesus/sounds/729437/",
+  "fileUrl": "https://cdn.freesound.org/previews/729/729437_2008500-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/729437.mp3",
+  "bytes": 29276,
+  "sha256": "cf546607f12b84b4cb1e4f8b584fa3fd68e7e8c70348596df12e1ab6f0ee585f",
+  "pageSnapshot": "provenance/packs/freesound-729437/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

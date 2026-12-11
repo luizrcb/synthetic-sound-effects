@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: GASP_UI_Confirm.wav",
+  "slug": "freesound-542044",
+  "author": "Rob_Marion",
+  "page": "https://freesound.org/people/Rob_Marion/sounds/542044/",
+  "fileUrl": "https://cdn.freesound.org/previews/542/542044_6856600-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/542044.mp3",
+  "bytes": 23400,
+  "sha256": "589f8939d3910d1c5216887f853036676eea41ce3d6f24c2f99a4727e92ba449",
+  "pageSnapshot": "provenance/packs/freesound-542044/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

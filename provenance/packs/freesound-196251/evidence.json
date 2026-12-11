@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Kitten Meowing.wav",
+  "slug": "freesound-196251",
+  "author": "lolamadeus",
+  "page": "https://freesound.org/people/lolamadeus/sounds/196251/",
+  "fileUrl": "https://cdn.freesound.org/previews/196/196251_544580-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/196251.mp3",
+  "bytes": 157290,
+  "sha256": "5b48d90e075907aadc3278446e6c03b3453b192bd9004fc53d83a4c929d1a2f8",
+  "pageSnapshot": "provenance/packs/freesound-196251/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

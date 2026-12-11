@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Breaking Glass Stereo",
+  "slug": "freesound-glass-break",
+  "author": "GN2013",
+  "page": "https://freesound.org/people/GN2013/sounds/199906/",
+  "fileUrl": "https://cdn.freesound.org/previews/199/199906_3721648-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/199906.mp3",
+  "bytes": 49543,
+  "sha256": "5dc8427ebeab024413bc3f45081f38dccab463c355994ee1ce895872fa4098e7",
+  "pageSnapshot": "provenance/packs/freesound-glass-break/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

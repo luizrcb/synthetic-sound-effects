@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: cat chirp.wav",
+  "slug": "freesound-451250",
+  "author": "dreamstobecome",
+  "page": "https://freesound.org/people/dreamstobecome/sounds/451250/",
+  "fileUrl": "https://cdn.freesound.org/previews/451/451250_7758073-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/451250.mp3",
+  "bytes": 184416,
+  "sha256": "be493a43c91b5078eeaf8d08010382e7dec64e2d96197132bf2c26af048c6ab4",
+  "pageSnapshot": "provenance/packs/freesound-451250/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

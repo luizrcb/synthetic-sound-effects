@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Robot R2D2 Droid",
+  "slug": "freesound-584917",
+  "author": "smokinghotdog",
+  "page": "https://freesound.org/people/smokinghotdog/sounds/584917/",
+  "fileUrl": "https://cdn.freesound.org/previews/584/584917_3115103-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/584917.mp3",
+  "bytes": 491928,
+  "sha256": "e422bf35d6a501f0e06d0d415ab6b18b42635ed47ca1d863b4d25b088d4c8c92",
+  "pageSnapshot": "provenance/packs/freesound-584917/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

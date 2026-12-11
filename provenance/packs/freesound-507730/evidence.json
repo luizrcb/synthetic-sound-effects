@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: EffortNoise.wav",
+  "slug": "freesound-507730",
+  "author": "Keskaowl",
+  "page": "https://freesound.org/people/Keskaowl/sounds/507730/",
+  "fileUrl": "https://cdn.freesound.org/previews/507/507730_9875501-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/507730.mp3",
+  "bytes": 10072,
+  "sha256": "1a5f48c5070cf6c62590d006073adec4b282f88a6d3e7fa7bb2632daaf9fa375",
+  "pageSnapshot": "provenance/packs/freesound-507730/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Dragon roar 1.wav",
+  "slug": "freesound-651817",
+  "author": "AMWD_Mortsel-Edegem-Kontich",
+  "page": "https://freesound.org/people/AMWD_Mortsel-Edegem-Kontich/sounds/651817/",
+  "fileUrl": "https://cdn.freesound.org/previews/651/651817_12852018-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/651817.mp3",
+  "bytes": 114888,
+  "sha256": "c7929d363e618ae69c15af4d5a7eda6f84a64ab0578edf743c381677e2e22ae9",
+  "pageSnapshot": "provenance/packs/freesound-651817/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

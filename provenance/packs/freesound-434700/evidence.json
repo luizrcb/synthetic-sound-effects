@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Angelic Choir.wav",
+  "slug": "freesound-434700",
+  "author": "BuytheField",
+  "page": "https://freesound.org/people/BuytheField/sounds/434700/",
+  "fileUrl": "https://cdn.freesound.org/previews/434/434700_4438873-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/434700.mp3",
+  "bytes": 1357992,
+  "sha256": "1382d24b65bf241894b483ce017c223811b71bea1bbbee738e18782621f04ea9",
+  "pageSnapshot": "provenance/packs/freesound-434700/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}
