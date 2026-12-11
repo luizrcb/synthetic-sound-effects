@@ -4,13 +4,21 @@ const WINDOW_ID = 'sse-soundboard';
 const auditionUrl = () => `modules/${MODULE_ID}/audition.html`;
 
 /** The iframe that hosts the same page as the repository's audition.html. */
-function frame() {
-  return `<iframe
+const frameHtml = () => `<iframe
     src="${auditionUrl()}"
     title="SSE Soundboard"
     allow="autoplay"
     style="width:100%;height:75vh;min-height:520px;border:0;border-radius:4px;background:#14161a"
   ></iframe>`;
+
+/**
+ * A DIV around the frame, for DialogV2: v14 sanitizes string content without a user and would
+ * sandbox the iframe without allow-scripts; a DIV element is passed through as it is.
+ */
+function frameElement() {
+  const div = document.createElement('div');
+  div.innerHTML = frameHtml();
+  return div;
 }
 
 /**
@@ -32,7 +40,7 @@ export function openSoundboard() {
     const dialog = new V2({
       window: { title: 'SSE Soundboard', resizable: true },
       position: { width, height },
-      content: frame(),
+      content: frameElement(),
       buttons: [
         {
           action: 'close',
@@ -50,7 +58,7 @@ export function openSoundboard() {
     const dialog = new Dialog(
       {
         title: 'SSE Soundboard',
-        content: frame(),
+        content: frameHtml(),
         buttons: { close: { label: 'Close' } }
       },
       { width, height, resizable: true, id: WINDOW_ID }
@@ -78,7 +86,7 @@ export function registerSoundboard() {
       icon: 'fas fa-music',
       button: true,
       visible: true,
-      onClick: () => openSoundboard()
+      onChange: () => openSoundboard()
     };
 
     if (Array.isArray(token.tools)) token.tools.push(tool);
