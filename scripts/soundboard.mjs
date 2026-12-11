@@ -6,7 +6,12 @@ const CATALOGUE_PATH = `modules/${MODULE_ID}/audio-index.json`;
 let catalogue = null;
 
 const STYLE = `
-  .sse-soundboard { display:flex; flex-direction:column; gap:8px; height:100%; min-height:0; }
+  .sse-soundboard { display:flex; flex-direction:row; gap:10px; height:100%; min-height:0; }
+  .sse-soundboard-categories { flex:0 0 170px; display:flex; flex-direction:column; gap:2px; overflow:auto;
+    min-height:0; padding-right:6px; border-right:1px solid rgba(127,127,127,.35); }
+  .sse-soundboard-categories button { text-align:left; white-space:nowrap; }
+  .sse-soundboard-categories button.is-active { font-weight:700; outline:1px solid currentColor; }
+  .sse-soundboard-main { flex:1 1 auto; display:flex; flex-direction:column; gap:6px; min-width:0; min-height:0; }
   .sse-soundboard-controls { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
   .sse-soundboard-controls input[type=search] { flex:1 1 220px; min-width:160px; }
   .sse-soundboard-status { font-size:12px; opacity:.8; min-height:1.2em; }
@@ -15,9 +20,15 @@ const STYLE = `
   .sse-soundboard th { position:sticky; top:0; z-index:1; text-align:left; font-size:11px; text-transform:uppercase;
     letter-spacing:.06em; padding:4px 6px; background:var(--color-bg-option, #f3f0e8); }
   .sse-soundboard td { padding:3px 6px; border-bottom:1px solid rgba(127,127,127,.2); vertical-align:middle; }
+  .sse-soundboard tr.is-playing td { background:rgba(99,224,255,.14); }
   .sse-soundboard .sse-play { width:28px; height:24px; padding:0; line-height:1; }
   .sse-soundboard code { font-size:11px; opacity:.7; display:block; }
   .sse-soundboard .sse-meta { font-size:11px; opacity:.7; white-space:nowrap; }
+  @media (max-width:700px) {
+    .sse-soundboard { flex-direction:column; }
+    .sse-soundboard-categories { flex:0 0 auto; flex-direction:row; flex-wrap:wrap; max-height:28%;
+      border-right:0; border-bottom:1px solid rgba(127,127,127,.35); padding:0 0 6px; }
+  }
 `;
 
 const soundFile = sound => `modules/${MODULE_ID}/${sound.file}`;
@@ -61,24 +72,36 @@ function buildSoundboard(host) {
   host.replaceChildren(sheet);
 
   const root = element('div', 'sse-soundboard');
+  const sidebar = element('div', 'sse-soundboard-categories');
+  const main = element('div', 'sse-soundboard-main');
   const controls = element('div', 'sse-soundboard-controls');
   const search = element('input');
   search.type = 'search';
   search.placeholder = 'Filter by name, id or tag';
-  const category = element('select');
   const stop = element('button', 'sse-stop', 'Stop');
   stop.type = 'button';
   stop.disabled = true;
   const count = element('span', 'sse-meta');
-  controls.append(search, category, stop, count);
+  controls.append(search, stop, count);
 
   const status = element('div', 'sse-soundboard-status', 'Loading…');
   const list = element('div', 'sse-soundboard-list');
-  root.append(controls, status, list);
+  main.append(controls, status, list);
+  root.append(sidebar, main);
   host.append(root);
 
   let playing = null;
   let playingButton = null;
+  let playingSound = null;
+
+  /** A play button is a toggle: ▶ starts, ■ stops the sound it belongs to. */
+  const setButtonState = (button, isPlaying, sound) => {
+    button.textContent = isPlaying ? '■' : '▶';
+    button.title = `${isPlaying ? 'Stop' : 'Play'} ${sound.label}`;
+    button.setAttribute('aria-label', button.title);
+    button.setAttribute('aria-pressed', isPlaying ? 'true' : 'false');
+    button.closest('tr')?.classList.toggle('is-playing', isPlaying);
+  };
 
   const stopPlaying = () => {
     if (playing) {
@@ -88,9 +111,10 @@ function buildSoundboard(host) {
         /* already stopped */
       }
     }
+    if (playingButton && playingSound) setButtonState(playingButton, false, playingSound);
     playing = null;
-    if (playingButton) playingButton.textContent = '▶';
     playingButton = null;
+    playingSound = null;
     stop.disabled = true;
   };
 
@@ -105,7 +129,8 @@ function buildSoundboard(host) {
       );
       playing = played;
       playingButton = button;
-      button.textContent = '■';
+      playingSound = sound;
+      setButtonState(button, true, sound);
       stop.disabled = false;
       status.textContent = sound.loop ? `${sound.label} (loop)` : sound.label;
       if (!sound.loop) {
@@ -129,14 +154,35 @@ function buildSoundboard(host) {
       const byId = new Map(sounds.map(sound => [sound.id, sound]));
       const categories = [...new Set(sounds.map(sound => sound.category))].sort();
 
-      for (const name of categories) {
-        const option = element('option', '', name);
-        option.value = name;
-        category.append(option);
+      const counts = new Map();
+      for (const sound of sounds) {
+        counts.set(sound.category, (counts.get(sound.category) ?? 0) + 1);
       }
-      const all = element('option', '', 'All categories');
-      all.value = '';
-      category.prepend(all);
+      let chosen = '';
+
+      const makeCategory = (value, label, total) => {
+        const button = element('button', 'sse-category', `${label} (${total})`);
+        button.type = 'button';
+        button.dataset.category = value;
+        button.classList.toggle('is-active', value === chosen);
+        button.setAttribute('aria-pressed', value === chosen ? 'true' : 'false');
+        return button;
+      };
+
+      sidebar.append(makeCategory('', 'All', sounds.length));
+      for (const name of categories) sidebar.append(makeCategory(name, name, counts.get(name) ?? 0));
+
+      sidebar.addEventListener('click', event => {
+        const button = event.target.closest('button[data-category]');
+        if (!button) return;
+        chosen = button.dataset.category;
+        for (const other of sidebar.querySelectorAll('button[data-category]')) {
+          const active = other === button;
+          other.classList.toggle('is-active', active);
+          other.setAttribute('aria-pressed', active ? 'true' : 'false');
+        }
+        apply();
+      });
 
       const table = element('table');
       const head = element('thead');
@@ -155,8 +201,8 @@ function buildSoundboard(host) {
         const playCell = element('td');
         const playButton = element('button', 'sse-play', '▶');
         playButton.type = 'button';
-        playButton.title = `Play ${sound.label}`;
         playButton.dataset.id = sound.id;
+        setButtonState(playButton, false, sound);
         playCell.append(playButton);
 
         const what = element('td');
@@ -178,13 +224,16 @@ function buildSoundboard(host) {
       body.addEventListener('click', event => {
         const button = event.target.closest('button[data-id]');
         if (!button) return;
+        if (playingButton === button) {
+          stopPlaying();
+          return;
+        }
         const sound = byId.get(button.dataset.id);
         if (sound) play(sound, button);
       });
 
       const apply = () => {
         const query = search.value.trim().toLowerCase();
-        const chosen = category.value;
         let visible = 0;
         for (const row of rows) {
           const show = (!chosen || row.dataset.category === chosen) &&
@@ -197,7 +246,6 @@ function buildSoundboard(host) {
       };
 
       search.addEventListener('input', apply);
-      category.addEventListener('change', apply);
       apply();
     })
     .catch(error => {
