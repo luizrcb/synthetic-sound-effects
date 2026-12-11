@@ -22,6 +22,9 @@
  */
 
 import { PSFX_MAP } from './psfx-map.mjs';
+import { openSoundboard, registerSoundboard } from './soundboard.mjs';
+import { installMacros, registerMacroInstaller } from './macros.mjs';
+import { registerAABridge } from './aa-bridge.mjs';
 
 const MODULE_ID = 'sse';
 const FACETS = [
@@ -64,6 +67,9 @@ const state = {
   groupIds: new Map(),
   ready: null
 };
+
+/** Sounds/sequences started through the API, so a macro can stop them again. */
+const active = new Set();
 
 const modulePath = file => `modules/${MODULE_ID}/${file}`;
 
@@ -221,6 +227,7 @@ function play(ref, options = {}) {
         section = section.persist(true);
         if (typeof section.loopOptions === 'function') section = section.loopOptions({ loops: 0 });
       }
+      active.add(sequence);
       return sequence.play({ local });
     } catch (error) {
       console.warn(`${MODULE_ID} | Sequencer could not play ${record.id}`, error);
@@ -229,14 +236,36 @@ function play(ref, options = {}) {
 
   try {
     const src = modulePath(record.file);
-    return foundry.audio.AudioHelper.play(
+    const playing = foundry.audio.AudioHelper.play(
       { src, volume, loop: !!record.loop, autoplay: true },
       false
     );
+    playing?.then?.(sound => active.add(sound)).catch?.(() => {});
+    return playing;
   } catch (error) {
     console.warn(`${MODULE_ID} | could not play ${record.id}`, error);
     return null;
   }
+}
+
+/** Resolves a cue and plays it in one call; useful for system integrations. */
+function playCue(cue = {}, options = {}) {
+  const sound = resolve(cue);
+  return sound ? play(sound, options) : null;
+}
+
+/** Stops sounds and sequences started through this API. */
+function stopAll() {
+  for (const handle of active) {
+    try {
+      if (typeof handle?.end === 'function') handle.end();
+      else if (typeof handle?.stop === 'function') handle.stop();
+      else if (typeof handle?.destroy === 'function') handle.destroy();
+    } catch (error) {
+      console.warn(`${MODULE_ID} | could not stop a sound`, error);
+    }
+  }
+  active.clear();
 }
 
 /* ------------------------------ PSFX compatibility ------------------------------ */
@@ -326,11 +355,18 @@ function createApi() {
     find,
     resolve,
     play,
+    playCue,
+    /** Stops everything this API has started. */
+    stopAll,
     /** Best-effort PSFX aliases; SSE still lives under its own namespace. */
     compat: {
       psfx: psfxGroup,
       playPsfx
     },
+    /** Opens the in-Foundry audition/soundboard window. */
+    soundboard: openSoundboard,
+    /** Creates the ready-to-use macro folder in the world (GM only). */
+    installMacros,
     /** Re-reads the catalogue (a module update without a page reload). */
     async reload() {
       await loadManifest();
@@ -355,6 +391,19 @@ Hooks.once('init', () => {
     range: { min: 0, max: 1, step: 0.05 },
     default: 0.8
   });
+
+  game.settings.register(MODULE_ID, 'aaBridge', {
+    name: 'SSE.SettingAABridge',
+    hint: 'SSE.SettingAABridgeHint',
+    scope: 'world',
+    config: true,
+    type: Boolean,
+    default: false
+  });
+
+  registerSoundboard();
+  registerMacroInstaller();
+  registerAABridge();
 
   const api = createApi();
   state.ready = loadManifest()

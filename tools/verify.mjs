@@ -90,7 +90,7 @@ function main() {
       if (!fs.existsSync(path.join(ROOT, file))) errors.push(`[module.json] release file is missing: ${file}`);
     }
     const archive = fs.readFileSync(path.join(ROOT, '.github', 'workflows', 'release.yml'), 'utf8');
-    for (const file of ['module.json', 'scripts/', 'lang/', 'audio/', 'audio-index.json', 'tags.json', 'LICENSE', 'AUDIO-LICENSE.md']) {
+    for (const file of ['module.json', 'scripts/', 'lang/', 'audio/', 'audio-index.json', 'tags.json', 'LICENSE', 'AUDIO-LICENSE.md', 'audition.html', 'docs/', 'macros/']) {
       if (!archive.includes(file)) errors.push(`[release.yml] the archive does not include ${file}`);
     }
     if (/^\s*raw\/\s/m.test(archive)) warnings.push('[release.yml] includes raw/ in the archive');

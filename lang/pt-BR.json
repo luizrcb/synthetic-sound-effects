@@ -1,4 +1,8 @@
 {
   "SSE.SettingVolume": "Volume geral",
-  "SSE.SettingVolumeHint": "Volume dos sons tocados por este módulo (por cliente)."
+  "SSE.SettingVolumeHint": "Volume dos sons tocados por este módulo (por cliente).",
+  "SSE.Soundboard": "Soundboard",
+  "SSE.SoundboardHint": "Abre o soundboard do SSE (Alt+S).",
+  "SSE.SettingAABridge": "Ponte para Automated Animations (experimental)",
+  "SSE.SettingAABridgeHint": "Toca um cue do SSE no aa.preAnimationStart. Deixe desligado se o seu sistema ou o AA já tocam sons, para evitar sons duplicados."
 }

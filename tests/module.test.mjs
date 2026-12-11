@@ -98,6 +98,9 @@ assert.ok(lights.length >= 7, 'the light category has torch, lantern, lamp and i
 assert.equal(api.compat.psfx('psfx.weapon-swooshes.fire'), 'fantasy.fire', 'PSFX fire swoosh maps to fantasy fire');
 assert.equal(api.compat.psfx('psfx.3rd-level-spells.fireball'), 'fantasy.fire', 'PSFX fireball maps to fantasy fire');
 assert.equal(api.compat.psfx('psfx.unknown.path'), null, 'unknown PSFX paths do not map');
+assert.equal(typeof api.soundboard, 'function', 'the soundboard is exposed on the api');
+assert.equal(typeof api.stopAll, 'function', 'stopAll is exposed on the api');
+assert.equal(typeof api.playCue, 'function', 'playCue is exposed for system integrations');
 
 const alarm = api.resolve({ moment: 'alarm' });
 assert.ok(alarm, 'an alarm moment resolves');

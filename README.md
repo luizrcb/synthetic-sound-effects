@@ -25,7 +25,8 @@ sources.json                         one record per source pack (licence, page, 
 provenance/                          the evidence: page snapshots, licence files, hashes, report.md
 raw/                                 the downloaded archives, kept unmodified as proof
 tools/                               fetch, build, verify, audition
-docs/INTEGRATIONS.md                AA, Sequencer, PSFX and macro examples
+docs/INTEGRATIONS.md                 AA, Sequencer, PSFX and macro examples
+macros/                              ready-to-paste Foundry macros
 tests/                               smoke test for the Foundry module
 module.json                          Foundry VTT manifest (id: sse)
 scripts/sse.mjs                      the module: Sequencer database + API
@@ -176,6 +177,9 @@ Nothing was copied from PSFX, JB2A or any other module whose assets cannot be re
 ## Using it in Foundry
 
 See [`docs/INTEGRATIONS.md`](docs/INTEGRATIONS.md) for AA, Sequencer, PSFX and macro examples.
+
+Open the in-Foundry soundboard from the **Token** scene controls (music icon) or with **Alt+S**. It
+embeds the same audition page as the repository, including filters, playback and reject export.
 
 The repository is also a Foundry VTT module (`module.json`, id `sse`). Install it from the manifest of
 the latest release:

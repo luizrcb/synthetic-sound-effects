@@ -10,6 +10,18 @@ const sse = game.modules.get('sse').api;
 await sse.ready;
 ```
 
+## Soundboard / picker
+
+Open it from the **Token** scene controls (music icon), with **Alt+S**, or from a macro:
+
+```js
+game.modules.get('sse').api.soundboard();
+```
+
+The soundboard embeds the same `audition.html` page as the repository: category and text filters,
+audio previews, reject checkboxes and **Export rejects**. It runs inside a Foundry window and uses
+the module's own `audio/` paths, so no extra picker data is needed.
+
 ## Generic macros
 
 ```js
@@ -29,6 +41,47 @@ sse.databasePath('laser.heavy'); // "sse.laser.heavy"
 
 `play` uses Sequencer when it is active, so positional sound works. Without Sequencer it uses
 `foundry.audio.AudioHelper` and the sound still plays.
+
+Stop sounds and loops started through the API:
+
+```js
+sse.stopAll();
+```
+
+Ready-to-paste macro examples live in [`macros/`](../macros/):
+
+| Macro | Purpose |
+| --- | --- |
+| `open-soundboard.js` | open the in-Foundry picker |
+| `play-random.js` | random variant from a group |
+| `play-cue.js` | resolve a damage/role/mood cue |
+| `stop-sounds.js` | stop API-started sounds and loops |
+| `play-psfx-alias.js` | play a PSFX path through the alias map |
+
+## System integration (including foundryvtt-sdm)
+
+SSE never assumes a system is installed and never hooks a system's rolls, items or actors. A system
+should treat it as an optional library:
+
+```js
+const sse = game.modules.get('sse')?.api;
+if (sse) {
+  await sse.ready;
+  sse.playCue({ damageType: 'fire', role: 'cast' }, { token });
+}
+```
+
+or, when the system already decided which sound it wants:
+
+```js
+sse.play(sse.resolve({ category: 'firearm', role: 'shot' }), { token });
+```
+
+For `foundryvtt-sdm`, keep the call in the system's own sound/animation layer. Do not import SSE
+internals, do not write to `sse.*` and do not rely on SSE being enabled.
+
+The optional AA bridge is **off by default** for this reason. If SDM or AA already plays sound,
+leave it off; otherwise enable **Automated Animations bridge** in the module settings.
 
 ## Sequencer
 
@@ -64,6 +117,25 @@ sse.lightning.strike
 
 AA stores those paths in its own item or effect configuration. SSE does not ship AA presets yet, so
 the first time you map a weapon or spell you need to type or paste the `sse.*` path.
+
+Examples:
+
+```text
+Melee weapon hit     sse.impact.metal
+Rifle shot           sse.firearm.rifle
+Fireball             sse.fantasy.fire
+Magic missile        sse.energy.field
+Healing spell        sse.angelic.light
+Dragon breath        sse.dragon.fire
+```
+
+If you already have a PSFX path in an AA preset, translate it once with:
+
+```js
+const sse = game.modules.get('sse').api;
+await sse.ready;
+sse.compat.psfx('psfx.3rd-level-spells.fireball'); // 'fantasy.fire'
+```
 
 A small macro that resolves a cue and plays it:
 

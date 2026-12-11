@@ -80,7 +80,9 @@ jobs:
             README.md \
             LICENSE \
             AUDIO-LICENSE.md \
-            docs/
+            audition.html \
+            docs/ \
+            macros/
 
       - name: Check the archive
         run: |

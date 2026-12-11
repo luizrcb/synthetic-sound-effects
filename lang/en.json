@@ -1,4 +1,8 @@
 {
   "SSE.SettingVolume": "Master volume",
-  "SSE.SettingVolumeHint": "Volume of the sounds this module plays (per client)."
+  "SSE.SettingVolumeHint": "Volume of the sounds this module plays (per client).",
+  "SSE.Soundboard": "Soundboard",
+  "SSE.SoundboardHint": "Open the SSE soundboard (Alt+S).",
+  "SSE.SettingAABridge": "Automated Animations bridge (experimental)",
+  "SSE.SettingAABridgeHint": "Play an SSE cue on aa.preAnimationStart. Leave off if your system or AA already plays sounds, or sounds may double."
 }
