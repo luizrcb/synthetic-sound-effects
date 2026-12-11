@@ -77,7 +77,19 @@ or, when the system already decided which sound it wants:
 sse.play(sse.resolve({ category: 'firearm', role: 'shot' }), { token });
 ```
 
-For `foundryvtt-sdm`, keep the call in the system's own sound/animation layer. Do not import SSE
+### foundryvtt-sdm (When Time Fades)
+
+SDM already ships its own adapter at `module/integrations/sse.mjs`. It uses only the stable surface:
+
+- `api.resolve(cue)` to pick a sound for a damage type, weapon type or theme
+- `api.path(record.id)` for the file when Sequencer is absent
+- `api.groups()` for the Sound settings suggestions
+
+SSE keeps those calls unchanged, so new categories and groups show up in SDM automatically. The
+system already has its own `module/integrations/automatedAnimations.mjs`; leave SSE's optional
+**Automated Animations bridge** off when running SDM to avoid double sounds.
+
+For other systems, keep the call in the system's own sound/animation layer. Do not import SSE
 internals, do not write to `sse.*` and do not rely on SSE being enabled.
 
 The optional AA bridge is **off by default** for this reason. If SDM or AA already plays sound,

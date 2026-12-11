@@ -102,6 +102,12 @@ assert.equal(typeof api.soundboard, 'function', 'the soundboard is exposed on th
 assert.equal(typeof api.stopAll, 'function', 'stopAll is exposed on the api');
 assert.equal(typeof api.playCue, 'function', 'playCue is exposed for system integrations');
 
+// The SDM adapter uses these three calls directly.
+const sdmCue = api.resolve({ role: 'impact', energy: 'electric' });
+assert.ok(sdmCue, 'SDM impact cues resolve');
+assert.match(api.path(sdmCue.id), /^modules\/sse\/audio\//, 'SDM can read a file path');
+assert.ok(Object.keys(api.groups()).length > 40, 'SDM can list every group');
+
 const alarm = api.resolve({ moment: 'alarm' });
 assert.ok(alarm, 'an alarm moment resolves');
 assert.equal(alarm.facets.mood, 'alarm');
