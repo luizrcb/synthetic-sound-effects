@@ -179,7 +179,9 @@ Nothing was copied from PSFX, JB2A or any other module whose assets cannot be re
 See [`docs/INTEGRATIONS.md`](docs/INTEGRATIONS.md) for AA, Sequencer, PSFX and macro examples.
 
 Open the in-Foundry soundboard from the **Token** scene controls (music icon) or with **Alt+S**. It
-embeds the same audition page as the repository, including filters, playback and reject export.
+lists the catalogue with category and text filters and plays each sound. The standalone
+`audition.html` page keeps the reject export; Foundry serves module `.html` files as text, so the
+window cannot embed it.
 
 The repository is also a Foundry VTT module (`module.json`, id `sse`). Install it from the manifest of
 the latest release:

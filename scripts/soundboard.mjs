@@ -1,44 +1,214 @@
 const MODULE_ID = 'sse';
 const WINDOW_ID = 'sse-soundboard';
+const CATALOGUE_PATH = `modules/${MODULE_ID}/audio-index.json`;
 
-const auditionUrl = () => `modules/${MODULE_ID}/audition.html`;
+/** The catalogue is read once per session: the soundboard and the API share it. */
+let catalogue = null;
 
-const FRAME_STYLE = 'width:100%;height:75vh;min-height:520px;border:0;border-radius:4px;background:#14161a';
-const FRAME_HOST = 'sse-soundboard-host';
+const STYLE = `
+  .sse-soundboard { display:flex; flex-direction:column; gap:8px; height:100%; min-height:0; }
+  .sse-soundboard-controls { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+  .sse-soundboard-controls input[type=search] { flex:1 1 220px; min-width:160px; }
+  .sse-soundboard-status { font-size:12px; opacity:.8; min-height:1.2em; }
+  .sse-soundboard-list { flex:1 1 auto; overflow:auto; min-height:0; border-top:1px solid rgba(127,127,127,.35); }
+  .sse-soundboard table { width:100%; border-collapse:collapse; }
+  .sse-soundboard th { position:sticky; top:0; z-index:1; text-align:left; font-size:11px; text-transform:uppercase;
+    letter-spacing:.06em; padding:4px 6px; background:var(--color-bg-option, #f3f0e8); }
+  .sse-soundboard td { padding:3px 6px; border-bottom:1px solid rgba(127,127,127,.2); vertical-align:middle; }
+  .sse-soundboard .sse-play { width:28px; height:24px; padding:0; line-height:1; }
+  .sse-soundboard code { font-size:11px; opacity:.7; display:block; }
+  .sse-soundboard .sse-meta { font-size:11px; opacity:.7; white-space:nowrap; }
+`;
 
-/** The iframe that hosts the same page as the repository's audition.html. */
-const frameHtml = () =>
-  `<iframe src="${auditionUrl()}" title="SSE Soundboard" allow="autoplay" style="${FRAME_STYLE}"></iframe>`;
+const soundFile = sound => `modules/${MODULE_ID}/${sound.file}`;
+
+/** The module's own volume and the sound's starting trim, as the API does. */
+function volumeOf(sound) {
+  let master = 0.8;
+  try {
+    master = Number(game.settings.get(MODULE_ID, 'masterVolume')) || 0.8;
+  } catch {
+    /* settings not ready */
+  }
+  const gain = Number(sound?.gainDb ?? 0);
+  return Math.min(1, Math.max(0, master * 10 ** (gain / 20)));
+}
+
+/** One small element, so the board needs no template file. */
+function element(tag, className = '', text = '') {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text) node.textContent = text;
+  return node;
+}
+
+async function readCatalogue() {
+  if (catalogue) return catalogue;
+  const response = await fetch(CATALOGUE_PATH);
+  if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
+  catalogue = await response.json();
+  return catalogue;
+}
 
 /**
- * The frame as an element, appended after the window is rendered. v14 cleans a DialogV2's string
- * content without a user and would sandbox its iframes without allow-scripts; a frame created here
- * never passes through the sanitizer.
+ * Builds the board in the rendered window: search, category, play and stop. It reads the same
+ * catalogue as the API, so there is no page to embed and nothing a browser can sandbox.
  */
-function frameElement() {
-  const frame = document.createElement('iframe');
-  frame.src = auditionUrl();
-  frame.title = 'SSE Soundboard';
-  frame.allow = 'autoplay';
-  frame.style.cssText = FRAME_STYLE;
-  return frame;
-}
+function buildSoundboard(host) {
+  host.style.cssText = 'height:70vh;min-height:0;display:flex;flex-direction:column';
+  const sheet = element('style');
+  sheet.textContent = STYLE;
+  host.replaceChildren(sheet);
 
-/** Puts the frame in the rendered window, replacing the fallback link. */
-function mountFrame(app) {
-  const element = app?.element;
-  const host =
-    element?.querySelector(`.${FRAME_HOST}`) ??
-    element?.querySelector('.dialog-content') ??
-    element?.querySelector('.window-content');
-  if (!host) return false;
-  host.replaceChildren(frameElement());
-  return true;
+  const root = element('div', 'sse-soundboard');
+  const controls = element('div', 'sse-soundboard-controls');
+  const search = element('input');
+  search.type = 'search';
+  search.placeholder = 'Filter by name, id or tag';
+  const category = element('select');
+  const stop = element('button', 'sse-stop', 'Stop');
+  stop.type = 'button';
+  stop.disabled = true;
+  const count = element('span', 'sse-meta');
+  controls.append(search, category, stop, count);
+
+  const status = element('div', 'sse-soundboard-status', 'Loading…');
+  const list = element('div', 'sse-soundboard-list');
+  root.append(controls, status, list);
+  host.append(root);
+
+  let playing = null;
+  let playingButton = null;
+
+  const stopPlaying = () => {
+    if (playing) {
+      try {
+        playing.stop();
+      } catch {
+        /* already stopped */
+      }
+    }
+    playing = null;
+    if (playingButton) playingButton.textContent = '▶';
+    playingButton = null;
+    stop.disabled = true;
+  };
+
+  const play = async (sound, button) => {
+    stopPlaying();
+    try {
+      const played = await Promise.resolve(
+        foundry.audio.AudioHelper.play(
+          { src: soundFile(sound), volume: volumeOf(sound), loop: !!sound.loop, autoplay: true },
+          false
+        )
+      );
+      playing = played;
+      playingButton = button;
+      button.textContent = '■';
+      stop.disabled = false;
+      status.textContent = sound.loop ? `${sound.label} (loop)` : sound.label;
+      if (!sound.loop) {
+        window.setTimeout(() => {
+          if (playing === played) stopPlaying();
+        }, Math.max(500, Math.ceil((Number(sound.duration) || 4) * 1000) + 200));
+      }
+    } catch (error) {
+      console.warn(`${MODULE_ID} | could not play ${sound.id}`, error);
+      status.textContent = `Could not play ${sound.id}`;
+    }
+  };
+
+  stop.addEventListener('click', stopPlaying);
+
+  readCatalogue()
+    .then(data => {
+      const sounds = [...(data.sounds ?? [])].sort(
+        (a, b) => `${a.category}`.localeCompare(`${b.category}`) || `${a.label}`.localeCompare(`${b.label}`)
+      );
+      const byId = new Map(sounds.map(sound => [sound.id, sound]));
+      const categories = [...new Set(sounds.map(sound => sound.category))].sort();
+
+      for (const name of categories) {
+        const option = element('option', '', name);
+        option.value = name;
+        category.append(option);
+      }
+      const all = element('option', '', 'All categories');
+      all.value = '';
+      category.prepend(all);
+
+      const table = element('table');
+      const head = element('thead');
+      const headRow = element('tr');
+      for (const label of ['', 'Sound', 'Category', 'Length']) headRow.append(element('th', '', label));
+      head.append(headRow);
+      const body = element('tbody');
+      const fragment = document.createDocumentFragment();
+      const rows = [];
+
+      for (const sound of sounds) {
+        const row = element('tr');
+        row.dataset.category = sound.category;
+        row.dataset.search = `${sound.id} ${sound.label} ${sound.category} ${(sound.tags ?? []).join(' ')}`.toLowerCase();
+
+        const playCell = element('td');
+        const playButton = element('button', 'sse-play', '▶');
+        playButton.type = 'button';
+        playButton.title = `Play ${sound.label}`;
+        playButton.dataset.id = sound.id;
+        playCell.append(playButton);
+
+        const what = element('td');
+        what.append(element('strong', '', sound.label), element('code', '', sound.id));
+
+        const meta = element('td', '', sound.category);
+        const length = element('td', 'sse-meta',
+          `${Number(sound.duration || 0).toFixed(2)} s${sound.loop ? ' · loop' : ''}`);
+
+        row.append(playCell, what, meta, length);
+        fragment.append(row);
+        rows.push(row);
+      }
+
+      body.append(fragment);
+      table.append(head, body);
+      list.append(table);
+
+      body.addEventListener('click', event => {
+        const button = event.target.closest('button[data-id]');
+        if (!button) return;
+        const sound = byId.get(button.dataset.id);
+        if (sound) play(sound, button);
+      });
+
+      const apply = () => {
+        const query = search.value.trim().toLowerCase();
+        const chosen = category.value;
+        let visible = 0;
+        for (const row of rows) {
+          const show = (!chosen || row.dataset.category === chosen) &&
+            (!query || row.dataset.search.includes(query));
+          row.hidden = !show;
+          if (show) visible += 1;
+        }
+        count.textContent = `${visible} / ${rows.length} sounds`;
+        status.textContent = '';
+      };
+
+      search.addEventListener('input', apply);
+      category.addEventListener('change', apply);
+      apply();
+    })
+    .catch(error => {
+      console.warn(`${MODULE_ID} | the catalogue could not be read`, error);
+      status.textContent = 'The catalogue could not be read.';
+    });
 }
 
 /**
- * Opens the soundboard in a Foundry window. Falls back to a browser window if the Foundry
- * dialog classes are unavailable.
+ * Opens the soundboard in a Foundry window. The catalogue is rendered in the window itself:
+ * Foundry serves a module's .html files as text/plain and sandboxed, so an iframe cannot run them.
  */
 export function openSoundboard() {
   const existing = Object.values(ui.windows ?? {}).find(app => app.id === WINDOW_ID);
@@ -53,10 +223,10 @@ export function openSoundboard() {
 
   if (V2) {
     const dialog = new V2({
+      id: WINDOW_ID,
       window: { title: 'SSE Soundboard', resizable: true },
       position: { width, height },
-      // A harmless host: the frame is mounted after render, so no sanitizer touches it
-      content: `<div class="${FRAME_HOST}"><p class="notes"><a href="${auditionUrl()}" target="_blank" rel="noopener">Open in a new tab</a></p></div>`,
+      content: '<div class="sse-soundboard-host"></div>',
       buttons: [
         {
           action: 'close',
@@ -66,25 +236,17 @@ export function openSoundboard() {
         }
       ]
     });
-    dialog.render({ force: true }).then(() => mountFrame(dialog));
+    dialog.render({ force: true }).then(() => {
+      const host =
+        dialog.element?.querySelector('.sse-soundboard-host') ??
+        dialog.element?.querySelector('.dialog-content');
+      if (host) buildSoundboard(host);
+    });
     return dialog;
   }
 
-  if (typeof Dialog !== 'undefined') {
-    const dialog = new Dialog(
-      {
-        title: 'SSE Soundboard',
-        content: frameHtml(),
-        buttons: { close: { label: 'Close' } }
-      },
-      { width, height, resizable: true, id: WINDOW_ID }
-    );
-    dialog.render(true);
-    return dialog;
-  }
-
-  // Last resort: a normal browser window still gives the full audition page.
-  window.open(auditionUrl(), WINDOW_ID, `width=${width},height=${height}`);
+  // Older cores: a plain browser window is the last resort.
+  window.open(CATALOGUE_PATH, WINDOW_ID, `width=${width},height=${height}`);
   return null;
 }
 

@@ -18,9 +18,10 @@ Open it from the **Token** scene controls (music icon), with **Alt+S**, or from 
 game.modules.get('sse').api.soundboard();
 ```
 
-The soundboard embeds the same `audition.html` page as the repository: category and text filters,
-audio previews, reject checkboxes and **Export rejects**. It runs inside a Foundry window and uses
-the module's own `audio/` paths, so no extra picker data is needed.
+The soundboard renders the catalogue in a Foundry window: category and text filters, and playback of
+the module's own `audio/` files. It does not embed `audition.html`: Foundry serves a module's `.html`
+files as `text/plain` and sandboxed. The reject checkboxes and **Export rejects** stay in the
+standalone page opened from disk or the repository.
 
 ## Generic macros
 
