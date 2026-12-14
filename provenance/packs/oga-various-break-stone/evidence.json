@@ -1,0 +1,21 @@
+{
+  "pack": "Various Sound Effects: break stone (Spring Spring)",
+  "slug": "oga-various-break-stone",
+  "author": "Spring Spring",
+  "page": "https://opengameart.org/content/various-sound-effects-0",
+  "fileUrl": "https://opengameart.org/sites/default/files/break_stone.wav",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/various-break-stone.wav",
+  "bytes": 931398,
+  "sha256": "8e3ed312e12791be6d6bbcf02a1889fb3913e420b85c796e4236319e23414df2",
+  "pageSnapshot": "provenance/packs/oga-various-break-stone/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "CC0 Audio - Uploader: Spring Spring"
+  ],
+  "licenceFileInside": null
+}

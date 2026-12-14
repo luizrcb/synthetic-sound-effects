@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Gas station pump and nozzle sounds",
+  "slug": "freesound-396492",
+  "author": "crockerg",
+  "page": "https://freesound.org/people/crockerg/sounds/396492/",
+  "fileUrl": "https://cdn.freesound.org/previews/396/396492_2421494-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/396492.mp3",
+  "bytes": 898456,
+  "sha256": "263c601f1af1857166eed3d6c91e4f872179f6a3b1939c8e30e2c0ae2b38f69e",
+  "pageSnapshot": "provenance/packs/freesound-396492/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

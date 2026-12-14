@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Destruction_misc1.wav",
+  "slug": "freesound-705629",
+  "author": "AirwaveXV",
+  "page": "https://freesound.org/people/AirwaveXV/sounds/705629/",
+  "fileUrl": "https://cdn.freesound.org/previews/705/705629_15253774-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/705629.mp3",
+  "bytes": 194631,
+  "sha256": "8709bc192019760b6ad2518e65d38fd135395a6fa99db947951d114a5d242cff",
+  "pageSnapshot": "provenance/packs/freesound-705629/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

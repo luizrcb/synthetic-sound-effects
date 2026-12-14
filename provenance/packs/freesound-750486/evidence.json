@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Fuel pump",
+  "slug": "freesound-750486",
+  "author": "Nomracer",
+  "page": "https://freesound.org/people/Nomracer/sounds/750486/",
+  "fileUrl": "https://cdn.freesound.org/previews/750/750486_16225854-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/750486.mp3",
+  "bytes": 122039,
+  "sha256": "44ba9f050f7c906f8ec6f7c9f44ad1f000b89b3cffbc1d82328d439948f3b714",
+  "pageSnapshot": "provenance/packs/freesound-750486/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

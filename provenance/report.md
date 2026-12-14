@@ -1,8 +1,8 @@
 # Licence report
 
-Generated 2026-12-11 from `audio-index.json` and `sources.json`.
+Generated 2026-12-12 from `audio-index.json` and `sources.json`.
 
-**832 sounds, all CC0-1.0, no attribution required.**
+**926 sounds, all CC0-1.0, no attribution required.**
 
 | Pack | Author | Licence | Sounds | Archive | Evidence |
 | --- | --- | --- | --- | --- | --- |
@@ -12,27 +12,30 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Ice spells (bart) | bart | CC0-1.0 | 2 | ok | `provenance/packs/bart-ice-spells/` |
 | Animal or beast sounds (pauliuw) | pauliuw | CC0-1.0 | 4 | ok | `provenance/packs/beast-animals/` |
 | Droning Sound Effects (bretbernhoft) | bretbernhoft | CC0-1.0 | 5 | ok | `provenance/packs/droning-ambience/` |
-| Electricity Game Sound Pack: charge (faxcorp) | faxcorp | CC0-1.0 | 1 | ok | `provenance/packs/faxcorp-electricity-charge/` |
+| Electricity Game Sound Pack: charge (faxcorp) | faxcorp | CC0-1.0 | 2 | ok | `provenance/packs/faxcorp-electricity-charge/` |
 | Electricity Game Sound Pack: crackle loop (faxcorp) | faxcorp | CC0-1.0 | 1 | ok | `provenance/packs/faxcorp-electricity-crackle/` |
 | Electricity Game Sound Pack: ground hit (faxcorp) | faxcorp | CC0-1.0 | 1 | ok | `provenance/packs/faxcorp-electricity-groundhit/` |
 | Electricity Game Sound Pack: hit (faxcorp) | faxcorp | CC0-1.0 | 1 | ok | `provenance/packs/faxcorp-electricity-hit/` |
 | Electricity Game Sound Pack: power down (faxcorp) | faxcorp | CC0-1.0 | 1 | ok | `provenance/packs/faxcorp-electricity-powerdown/` |
-| Electricity Game Sound Pack: power up (faxcorp) | faxcorp | CC0-1.0 | 1 | ok | `provenance/packs/faxcorp-electricity-powerup/` |
+| Electricity Game Sound Pack: power up (faxcorp) | faxcorp | CC0-1.0 | 2 | ok | `provenance/packs/faxcorp-electricity-powerup/` |
 | Electricity Game Sound Pack: shield loop (faxcorp) | faxcorp | CC0-1.0 | 1 | ok | `provenance/packs/faxcorp-electricity-shield/` |
-| Electricity Game Sound Pack: charge start (faxcorp) | faxcorp | CC0-1.0 | 3 | ok | `provenance/packs/faxcorp-electricity-start/` |
+| Electricity Game Sound Pack: charge start (faxcorp) | faxcorp | CC0-1.0 | 4 | ok | `provenance/packs/faxcorp-electricity-start/` |
 | Electricity Game Sound Pack: teleport (faxcorp) | faxcorp | CC0-1.0 | 1 | ok | `provenance/packs/faxcorp-electricity-teleport/` |
 | Forest bird sounds (pauliuw) | pauliuw | CC0-1.0 | 3 | ok | `provenance/packs/forest-birds/` |
 | Freesound: cat meow | tuberatanka | CC0-1.0 | 1 | ok | `provenance/packs/freesound-110011/` |
-| Freesound: ImpossibleDream1_A.wav | cormi | CC0-1.0 | 2 | ok | `provenance/packs/freesound-116801/` |
+| Freesound: ImpossibleDream1_A.wav | cormi | CC0-1.0 | 3 | ok | `provenance/packs/freesound-116801/` |
+| Freesound: depressurized and pressurized air tank ST | alexmol | CC0-1.0 | 1 | ok | `provenance/packs/freesound-140578/` |
 | Freesound: Dragon Roar | frasbr | CC0-1.0 | 1 | ok | `provenance/packs/freesound-145729/` |
 | Freesound: catHisses1.wav | Zabuhailo | CC0-1.0 | 1 | ok | `provenance/packs/freesound-146963/` |
 | Freesound: Pick up shattered picture frame, glass shards.wav | SpliceSound | CC0-1.0 | 1 | ok | `provenance/packs/freesound-156579/` |
 | Freesound: Fire Breath.wav | bspiller5 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-157616/` |
 | Freesound: wolves.wav | Paresh | CC0-1.0 | 2 | ok | `provenance/packs/freesound-158780/` |
-| Freesound: Flute Play C - 14.wav | cms4f | CC0-1.0 | 1 | ok | `provenance/packs/freesound-159136/` |
+| Freesound: Flute Play C - 14.wav | cms4f | CC0-1.0 | 3 | ok | `provenance/packs/freesound-159136/` |
 | Freesound: Unlocking Door Lock | qubodup | CC0-1.0 | 1 | ok | `provenance/packs/freesound-160215/` |
 | Freesound: Pistol Shot | LeMudCrab | CC0-1.0 | 1 | ok | `provenance/packs/freesound-163456/` |
 | Freesound: EH CRASH DRUM5.wav | likeclockwork | CC0-1.0 | 1 | ok | `provenance/packs/freesound-168415/` |
+| Freesound: Power Down | peepholecircus | CC0-1.0 | 1 | ok | `provenance/packs/freesound-169994/` |
+| Freesound: Angry Beast.wav | husky70 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-170454/` |
 | Freesound: Dice Rolling - Dungeon and Dragons | joanneneedsthesound | CC0-1.0 | 1 | ok | `provenance/packs/freesound-177208/` |
 | Freesound: Artillery Shots.flac | qubodup | CC0-1.0 | 2 | ok | `provenance/packs/freesound-182822/` |
 | Freesound: Cannon Shot | qubodup | CC0-1.0 | 3 | ok | `provenance/packs/freesound-187767/` |
@@ -43,20 +46,21 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: Rattling Bones.wav | spookymodem | CC0-1.0 | 2 | ok | `provenance/packs/freesound-202102/` |
 | Freesound: mech_step_001.ogg | pgi | CC0-1.0 | 1 | ok | `provenance/packs/freesound-211957/` |
 | Freesound: mech_step_002.ogg | pgi | CC0-1.0 | 1 | ok | `provenance/packs/freesound-213041/` |
-| Freesound: Zombie Attack | soykevin | CC0-1.0 | 2 | ok | `provenance/packs/freesound-213509/` |
+| Freesound: Zombie Attack | soykevin | CC0-1.0 | 3 | ok | `provenance/packs/freesound-213509/` |
 | Freesound: Demonic voice 2 | Odinson1 | CC0-1.0 | 3 | ok | `provenance/packs/freesound-218060/` |
-| Freesound: Noisy Nightmare Drone.wav | reacthor | CC0-1.0 | 2 | ok | `provenance/packs/freesound-238073/` |
+| Freesound: Noisy Nightmare Drone.wav | reacthor | CC0-1.0 | 3 | ok | `provenance/packs/freesound-238073/` |
 | Freesound: Breathing Man Machine 2.wav | reacthor | CC0-1.0 | 2 | ok | `provenance/packs/freesound-238079/` |
 | Freesound: Artillery Gunfire | qubodup | CC0-1.0 | 2 | ok | `provenance/packs/freesound-239137/` |
 | Freesound: Apple Bite | phatcorns | CC0-1.0 | 1 | ok | `provenance/packs/freesound-250106/` |
 | Freesound: SFX UI Button Click | suntemple | CC0-1.0 | 1 | ok | `provenance/packs/freesound-253168/` |
 | Freesound: Rattle_Snake.wav | 7h3_lark | CC0-1.0 | 3 | ok | `provenance/packs/freesound-268580/` |
-| Freesound: Ethereal Voices.mp3 | SanctuaryMuch | CC0-1.0 | 1 | ok | `provenance/packs/freesound-273643/` |
+| Freesound: Ethereal Voices.mp3 | SanctuaryMuch | CC0-1.0 | 2 | ok | `provenance/packs/freesound-273643/` |
 | Freesound: druid26.wav | vumseplutten1709 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-274268/` |
 | Freesound: druid27.wav | vumseplutten1709 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-274270/` |
+| Freesound: jawsingle2.wav | EcoDTR | CC0-1.0 | 1 | ok | `provenance/packs/freesound-27476/` |
 | Freesound: shamanic drum 1.ogg | adharca | CC0-1.0 | 2 | ok | `provenance/packs/freesound-275376/` |
 | Freesound: shamanic drum 2.ogg | adharca | CC0-1.0 | 2 | ok | `provenance/packs/freesound-275377/` |
-| Freesound: AcousticGuitar-C-Chord.wav | spitefuloctopus | CC0-1.0 | 1 | ok | `provenance/packs/freesound-315706/` |
+| Freesound: AcousticGuitar-C-Chord.wav | spitefuloctopus | CC0-1.0 | 3 | ok | `provenance/packs/freesound-315706/` |
 | Freesound: Cats Fighting | Rudmer_Rotteveel | CC0-1.0 | 3 | ok | `provenance/packs/freesound-316914/` |
 | Freesound: Shotgun - Fire.wav | AbuNijmeh | CC0-1.0 | 1 | ok | `provenance/packs/freesound-318973/` |
 | Freesound: Hammer and anvil | Duasun | CC0-1.0 | 2 | ok | `provenance/packs/freesound-321889/` |
@@ -70,6 +74,9 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: Footsteps in Grass and Picking.mp3 | dominictreis | CC0-1.0 | 2 | ok | `provenance/packs/freesound-343696/` |
 | Freesound: Wood Creak.wav | claretcanelon | CC0-1.0 | 3 | ok | `provenance/packs/freesound-346140/` |
 | Freesound: Crowd cheer 2.wav | deleted_user_2104797 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-346689/` |
+| Freesound: power-down-01.wav | newagesoup | CC0-1.0 | 1 | ok | `provenance/packs/freesound-348249/` |
+| Freesound: power-down-03.wav | newagesoup | CC0-1.0 | 1 | ok | `provenance/packs/freesound-348250/` |
+| Freesound: power-down-02.wav | newagesoup | CC0-1.0 | 1 | ok | `provenance/packs/freesound-348251/` |
 | Freesound: ROAD FLARE.wav | frankelmedico | CC0-1.0 | 3 | ok | `provenance/packs/freesound-348766/` |
 | Freesound: Frying Pan Sizzle | BenjaminNelan | CC0-1.0 | 2 | ok | `provenance/packs/freesound-353124/` |
 | Freesound: Wine Glass | deleted_user_6622479 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-362936/` |
@@ -79,7 +86,10 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: Trumpet - vibrato sustain - E#5 (Sum_SHTrumpet_susvib_F4_v2_rr1.wav) | sgossner | CC0-1.0 | 2 | ok | `provenance/packs/freesound-374183/` |
 | Freesound: Howl_Echo.wav | taure | CC0-1.0 | 3 | ok | `provenance/packs/freesound-380156/` |
 | Freesound: ZOOM0004_TrLR_trim_fast.wav | techyactor15 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-381017/` |
+| Freesound: Fueling a car | XiiiSamples | CC0-1.0 | 2 | ok | `provenance/packs/freesound-382268/` |
 | Freesound: inside the robot - lxd55 servo bandpass.wav | parabolix | CC0-1.0 | 2 | ok | `provenance/packs/freesound-390610/` |
+| Freesound: compressed air | Rodzuz | CC0-1.0 | 1 | ok | `provenance/packs/freesound-393901/` |
+| Freesound: Gas station pump and nozzle sounds | crockerg | CC0-1.0 | 1 | ok | `provenance/packs/freesound-396492/` |
 | Freesound: Page Turn 03 | LilMati | CC0-1.0 | 1 | ok | `provenance/packs/freesound-397550/` |
 | Freesound: apple - bite 01.wav | Anthousai | CC0-1.0 | 1 | ok | `provenance/packs/freesound-398756/` |
 | Freesound: Small pistol gunshot indoors | acidsnowflake | CC0-1.0 | 1 | ok | `provenance/packs/freesound-402789/` |
@@ -97,46 +107,57 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: Angelic Choir.wav | BuytheField | CC0-1.0 | 2 | ok | `provenance/packs/freesound-434700/` |
 | Freesound: Thunder Clap2 | roboroo | CC0-1.0 | 2 | ok | `provenance/packs/freesound-436794/` |
 | Freesound: Demonic Whisper | Magnesus | CC0-1.0 | 1 | ok | `provenance/packs/freesound-438989/` |
+| Freesound: bear_mad.wav | Asteroiderer | CC0-1.0 | 2 | ok | `provenance/packs/freesound-439441/` |
 | Freesound: Kitten miaowing.wav | barkenov | CC0-1.0 | 2 | ok | `provenance/packs/freesound-440697/` |
-| Freesound: Acoustic guitar chords.wav | dmj | CC0-1.0 | 2 | ok | `provenance/packs/freesound-441969/` |
-| Freesound: ghoul.ogg | Darsycho | CC0-1.0 | 2 | ok | `provenance/packs/freesound-442767/` |
-| Freesound: Creepy Evil Demon Monster Growl Halloween | Voices_Of_Marz | CC0-1.0 | 3 | ok | `provenance/packs/freesound-444444/` |
+| Freesound: Acoustic guitar chords.wav | dmj | CC0-1.0 | 5 | ok | `provenance/packs/freesound-441969/` |
+| Freesound: ghoul.ogg | Darsycho | CC0-1.0 | 3 | ok | `provenance/packs/freesound-442767/` |
+| Freesound: sci fi device powers down | squidge316 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-443465/` |
+| Freesound: Creepy Evil Demon Monster Growl Halloween | Voices_Of_Marz | CC0-1.0 | 4 | ok | `provenance/packs/freesound-444444/` |
 | Freesound: Cute Kitten Meow | Breviceps | CC0-1.0 | 1 | ok | `provenance/packs/freesound-448084/` |
 | Freesound: flare fire real dull crack slap.wav | kyles | CC0-1.0 | 1 | ok | `provenance/packs/freesound-450837/` |
 | Freesound: gun lee enfield 303 rifle fire shot loud badass crispy.wav | kyles | CC0-1.0 | 1 | ok | `provenance/packs/freesound-450852/` |
 | Freesound: footsteps shoes hollow wood platform.flac | kyles | CC0-1.0 | 1 | ok | `provenance/packs/freesound-451142/` |
 | Freesound: cat chirp.wav | dreamstobecome | CC0-1.0 | 2 | ok | `provenance/packs/freesound-451250/` |
 | Freesound: crowd int medium cafeteria murmur echo heard from outside with busy throaty traffic India.flac | kyles | CC0-1.0 | 2 | ok | `provenance/packs/freesound-451362/` |
+| Freesound: plastic gas container fill car tank | kyles | CC0-1.0 | 1 | ok | `provenance/packs/freesound-452651/` |
 | Freesound: neon tube smash explode shatter glass debris.flac | kyles | CC0-1.0 | 1 | ok | `provenance/packs/freesound-453499/` |
-| Freesound: campfire medium slight forest slap echo.flac | kyles | CC0-1.0 | 2 | ok | `provenance/packs/freesound-453784/` |
+| Freesound: campfire medium slight forest slap echo.flac | kyles | CC0-1.0 | 3 | ok | `provenance/packs/freesound-453784/` |
+| Freesound: Hungry As a Bear | bbonaparte1993 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-455549/` |
 | Freesound: crowd int murmur bar pub comedy club roomy NYC.flac | kyles | CC0-1.0 | 1 | ok | `provenance/packs/freesound-455732/` |
 | Freesound: fuse_burning_48khz.wav | elonen | CC0-1.0 | 2 | ok | `provenance/packs/freesound-45650/` |
+| Freesound: Air (or steam) pressure release | brunoboselli | CC0-1.0 | 1 | ok | `provenance/packs/freesound-457294/` |
+| Freesound: Open Mouth Chomp.wav | princessemilu | CC0-1.0 | 1 | ok | `provenance/packs/freesound-457475/` |
 | Freesound: Footsteps on hollow wood | florianreichelt | CC0-1.0 | 1 | ok | `provenance/packs/freesound-459970/` |
 | Freesound: small bell_2.wav | 15HVojta_Michael | CC0-1.0 | 1 | ok | `provenance/packs/freesound-462044/` |
 | Freesound: Far ethereal chimes | moogsy | CC0-1.0 | 2 | ok | `provenance/packs/freesound-463563/` |
 | Freesound: snd_footsteps_grass.wav | drowsyprincess | CC0-1.0 | 2 | ok | `provenance/packs/freesound-463854/` |
 | Freesound: Male Grunting In Pain | elynch0901 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-464486/` |
+| Freesound: monster bite | LucasDuff | CC0-1.0 | 1 | ok | `provenance/packs/freesound-467701/` |
 | Freesound: UI Button Click | benzix2 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-467951/` |
 | Freesound: Cat_growl.wav | Islabonita | CC0-1.0 | 2 | ok | `provenance/packs/freesound-471059/` |
-| Freesound: 21_Lobo_gruñendo.wav | JoseAgudelo | CC0-1.0 | 2 | ok | `provenance/packs/freesound-472401/` |
+| Freesound: 21_Lobo_gruñendo.wav | JoseAgudelo | CC0-1.0 | 3 | ok | `provenance/packs/freesound-472401/` |
 | Freesound: bones.mp3 | Kneeling | CC0-1.0 | 1 | ok | `provenance/packs/freesound-473526/` |
-| Freesound: Vampire.wav | Nebulo9 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-474427/` |
+| Freesound: Vampire.wav | Nebulo9 | CC0-1.0 | 3 | ok | `provenance/packs/freesound-474427/` |
 | Freesound: Metal hit_1(sword, hammer, blacksmith).wav | o_ciz | CC0-1.0 | 1 | ok | `provenance/packs/freesound-475416/` |
 | Freesound: New Cat Meow 1 | steffcaffrey | CC0-1.0 | 1 | ok | `provenance/packs/freesound-479272/` |
 | Freesound: Footsteps_Grass_Single_03.wav | BenDrain | CC0-1.0 | 1 | ok | `provenance/packs/freesound-488074/` |
 | Freesound: UI click | Ranner | CC0-1.0 | 1 | ok | `provenance/packs/freesound-488534/` |
 | Freesound: Drug Sequence | kingvitaman | CC0-1.0 | 2 | ok | `provenance/packs/freesound-492829/` |
 | Freesound: 8_Cat, eating granules.wav | 16GPanskaZlochova_Eliska | CC0-1.0 | 2 | ok | `provenance/packs/freesound-496279/` |
+| Freesound: Metal crackling | JavierSerrat | CC0-1.0 | 1 | ok | `provenance/packs/freesound-497427/` |
 | Freesound: 4) Glass clinking.WAV | 16FPanskaLipovska_Katerina | CC0-1.0 | 3 | ok | `provenance/packs/freesound-497946/` |
 | Freesound: Cooper Creek 20160313_014852 solitary wolf howl very clear.wav | betchkal | CC0-1.0 | 2 | ok | `provenance/packs/freesound-500646/` |
 | Freesound: come back alive whisper.mp3 | LadyImperatrix | CC0-1.0 | 1 | ok | `provenance/packs/freesound-503270/` |
 | Freesound: ghoul-ish monster | Darsycho | CC0-1.0 | 2 | ok | `provenance/packs/freesound-505188/` |
-| Freesound: Wood Creak Single V10 | Rudmer_Rotteveel | CC0-1.0 | 1 | ok | `provenance/packs/freesound-506665/` |
+| Freesound: Wood Creak Single V10 | Rudmer_Rotteveel | CC0-1.0 | 2 | ok | `provenance/packs/freesound-506665/` |
 | Freesound: EffortNoise.wav | Keskaowl | CC0-1.0 | 1 | ok | `provenance/packs/freesound-507730/` |
 | Freesound: SND_CatHighMeows.wav | megrez7274 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-508686/` |
 | Freesound: Male Fight Grunts | ale-batec | CC0-1.0 | 3 | ok | `provenance/packs/freesound-511023/` |
 | Freesound: Cat- Salem.mp3 | springtwister | CC0-1.0 | 1 | ok | `provenance/packs/freesound-516516/` |
 | Freesound: Explosion, Medium Blast | Kinoton | CC0-1.0 | 1 | ok | `provenance/packs/freesound-516914/` |
+| Freesound: Cracking, snapping, and clanging (metal can) | Ashley12275 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-518731/` |
+| Freesound: Grizzly Bear growl eating | Nivatius | CC0-1.0 | 1 | ok | `provenance/packs/freesound-519599/` |
+| Freesound: running grizzly.mp3 | Nivatius | CC0-1.0 | 2 | ok | `provenance/packs/freesound-519600/` |
 | Freesound: Sawing Wood | Mateusz_Chenc | CC0-1.0 | 1 | ok | `provenance/packs/freesound-519661/` |
 | Freesound: Hiking Boot Footsteps on Grass | Fission9 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-521587/` |
 | Freesound: Hiking Boot Footsteps on Stone | Fission9 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-521590/` |
@@ -167,20 +188,20 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: Mech Power-up | Breviceps | CC0-1.0 | 1 | ok | `provenance/packs/freesound-557593/` |
 | Freesound: Battle Mech walks (fast & slow sequence) | Breviceps | CC0-1.0 | 2 | ok | `provenance/packs/freesound-557594/` |
 | Freesound: GAMEMisc_Dice Roll On Wood_Jaku5.wav | jakubp.jp | CC0-1.0 | 1 | ok | `provenance/packs/freesound-558204/` |
-| Freesound: violin arco vib G5.aif | ldk1609 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-55954/` |
+| Freesound: violin arco vib G5.aif | ldk1609 | CC0-1.0 | 4 | ok | `provenance/packs/freesound-55954/` |
 | Freesound: violin pizz non vib G5.aif | ldk1609 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-55995/` |
 | Freesound: Small stream in forest | Cinetony | CC0-1.0 | 2 | ok | `provenance/packs/freesound-559955/` |
 | Freesound: Glass Clink1.m4a | RoyalRose | CC0-1.0 | 2 | ok | `provenance/packs/freesound-560298/` |
 | Freesound: Wine Glass Clink1.m4a | RoyalRose | CC0-1.0 | 1 | ok | `provenance/packs/freesound-560299/` |
 | Freesound: Breaking Glass 2 | Bricklover | CC0-1.0 | 1 | ok | `provenance/packs/freesound-560767/` |
 | Freesound: Explosion.mp3 | florianreichelt | CC0-1.0 | 1 | ok | `provenance/packs/freesound-563010/` |
-| Freesound: Forest Ambience 1.wav | Fester993 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-564436/` |
+| Freesound: Forest Ambience 1.wav | Fester993 | CC0-1.0 | 3 | ok | `provenance/packs/freesound-564436/` |
 | Freesound: North Shaman Ambiance | szegvari | CC0-1.0 | 2 | ok | `provenance/packs/freesound-567549/` |
-| Freesound: Nightmare_Approaching_sound.wav | bainmack | CC0-1.0 | 2 | ok | `provenance/packs/freesound-568116/` |
+| Freesound: Nightmare_Approaching_sound.wav | bainmack | CC0-1.0 | 3 | ok | `provenance/packs/freesound-568116/` |
 | Freesound: cat_begging.wav | gecop | CC0-1.0 | 3 | ok | `provenance/packs/freesound-569756/` |
 | Freesound: Leaves Rustling | ericnorcross81 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-570759/` |
 | Freesound: Giant Wings Flapping.mp3 | shatterstars | CC0-1.0 | 2 | ok | `provenance/packs/freesound-572216/` |
-| Freesound: Medium Rain Ambience_edlarez_vsnr.wav | visionear | CC0-1.0 | 2 | ok | `provenance/packs/freesound-573336/` |
+| Freesound: Medium Rain Ambience_edlarez_vsnr.wav | visionear | CC0-1.0 | 3 | ok | `provenance/packs/freesound-573336/` |
 | Freesound: glass breaks various 08.mp3 | TRP | CC0-1.0 | 2 | ok | `provenance/packs/freesound-575211/` |
 | Freesound: Cat Purr | RazzleDizzle | CC0-1.0 | 1 | ok | `provenance/packs/freesound-575933/` |
 | Freesound: Hisss.m4a | Zeval34 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-578483/` |
@@ -189,6 +210,7 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: FX SaSc Wet Water Rag Movement Squishy Soggy Movement Plants.wav | Profispiesser | CC0-1.0 | 1 | ok | `provenance/packs/freesound-583287/` |
 | Freesound: Apple Bite | AntumDeluge | CC0-1.0 | 1 | ok | `provenance/packs/freesound-584290/` |
 | Freesound: Robot R2D2 Droid | smokinghotdog | CC0-1.0 | 2 | ok | `provenance/packs/freesound-584917/` |
+| Freesound: Scrap metal dropping / crashing | SamsterBirdies | CC0-1.0 | 1 | ok | `provenance/packs/freesound-587443/` |
 | Freesound: Droid falls over (messy).mp3 | J.R.Mythical | CC0-1.0 | 1 | ok | `provenance/packs/freesound-589621/` |
 | Freesound: hallucinate.mp3 | igroglaz | CC0-1.0 | 1 | ok | `provenance/packs/freesound-592943/` |
 | Freesound: Glass Breaking.wav | 21100375 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-593135/` |
@@ -209,7 +231,7 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: 2022-02-06 wood creak 1.wav | sit_walk | CC0-1.0 | 1 | ok | `provenance/packs/freesound-618085/` |
 | Freesound: Male Yelling out a War Cry 3 - WITH reverb.wav | WelvynZPorterSamples | CC0-1.0 | 3 | ok | `provenance/packs/freesound-621352/` |
 | Freesound: Multiple Bones Cracking | rydra_wong | CC0-1.0 | 1 | ok | `provenance/packs/freesound-621977/` |
-| Freesound: Pouring water into a mug | augustclaire2211 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-624776/` |
+| Freesound: Pouring water into a mug | augustclaire2211 | CC0-1.0 | 3 | ok | `provenance/packs/freesound-624776/` |
 | Freesound: [UI Sound] Approval - High Pitched Bell Synth | GabFitzgerald | CC0-1.0 | 1 | ok | `provenance/packs/freesound-625174/` |
 | Freesound: Dice Rolling on Table | Flem0527 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-629982/` |
 | Freesound: Singular Page Turn.wav | Flem0527 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-630019/` |
@@ -229,13 +251,13 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: Dragon roar 1.wav | AMWD_Mortsel-Edegem-Kontich | CC0-1.0 | 2 | ok | `provenance/packs/freesound-651817/` |
 | Freesound: Cat purr | druulian | CC0-1.0 | 2 | ok | `provenance/packs/freesound-656500/` |
 | Freesound: Angry Cat | Kinoton | CC0-1.0 | 2 | ok | `provenance/packs/freesound-656619/` |
-| Freesound: PianoDream | gmortizwavs | CC0-1.0 | 2 | ok | `provenance/packs/freesound-657367/` |
+| Freesound: PianoDream | gmortizwavs | CC0-1.0 | 4 | ok | `provenance/packs/freesound-657367/` |
 | Freesound: Ghastly Presence - Haunted Horror Ambience | LilMati | CC0-1.0 | 1 | ok | `provenance/packs/freesound-657652/` |
 | Freesound: Sawing wood 01 | xkeril | CC0-1.0 | 2 | ok | `provenance/packs/freesound-658878/` |
-| Freesound: Synthstrings | gmortizwavs | CC0-1.0 | 2 | ok | `provenance/packs/freesound-659251/` |
-| Freesound: Laughing Vampire Boss, Remastered.wav | LilMati | CC0-1.0 | 1 | ok | `provenance/packs/freesound-659757/` |
+| Freesound: Synthstrings | gmortizwavs | CC0-1.0 | 4 | ok | `provenance/packs/freesound-659251/` |
+| Freesound: Laughing Vampire Boss, Remastered.wav | LilMati | CC0-1.0 | 2 | ok | `provenance/packs/freesound-659757/` |
 | Freesound: Reload variation gun 3.OWI.wav | Legand569 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-659955/` |
-| Freesound: Campfire deer camp - adding kindling - med wind - part 4.wav | Ambient-X | CC0-1.0 | 2 | ok | `provenance/packs/freesound-660298/` |
+| Freesound: Campfire deer camp - adding kindling - med wind - part 4.wav | Ambient-X | CC0-1.0 | 3 | ok | `provenance/packs/freesound-660298/` |
 | Freesound: Swing grunt.mp3 | DeqstersLab | CC0-1.0 | 2 | ok | `provenance/packs/freesound-661242/` |
 | Freesound: amb_forest_night.wav | Dokuta_Gerovv | CC0-1.0 | 1 | ok | `provenance/packs/freesound-662095/` |
 | Freesound: Bat Screech | Yoyodaman234 | CC0-1.0 | 3 | ok | `provenance/packs/freesound-667579/` |
@@ -252,25 +274,29 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: meow-1.wav | nathan-osman | CC0-1.0 | 1 | ok | `provenance/packs/freesound-686775/` |
 | Freesound: Irish pub ambiance.m4a | Talitha5 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-690595/` |
 | Freesound: DEMON LAUGH.wav | OleSouWester | CC0-1.0 | 1 | ok | `provenance/packs/freesound-692035/` |
-| Freesound: Campfire on the Beach | RyanKingArt | CC0-1.0 | 1 | ok | `provenance/packs/freesound-695769/` |
-| Freesound: Unreal Whispers | IENBA | CC0-1.0 | 2 | ok | `provenance/packs/freesound-698722/` |
+| Freesound: Campfire on the Beach | RyanKingArt | CC0-1.0 | 3 | ok | `provenance/packs/freesound-695769/` |
+| Freesound: Unreal Whispers | IENBA | CC0-1.0 | 3 | ok | `provenance/packs/freesound-698722/` |
 | Freesound: GUNArtl_69thFieldArtilleryGun01_InMotionAudio_FREESampleSunday.wav | InMotionAudio | CC0-1.0 | 1 | ok | `provenance/packs/freesound-702245/` |
+| Freesound: Destruction_misc1.wav | AirwaveXV | CC0-1.0 | 1 | ok | `provenance/packs/freesound-705629/` |
 | Freesound: cat purrs again.flac | arseniiv | CC0-1.0 | 2 | ok | `provenance/packs/freesound-707237/` |
-| Freesound: Pouring water into a glass | ahamirikia | CC0-1.0 | 2 | ok | `provenance/packs/freesound-710550/` |
+| Freesound: Pouring water into a glass | ahamirikia | CC0-1.0 | 3 | ok | `provenance/packs/freesound-710550/` |
 | Freesound: Wing flapping | Justjooning | CC0-1.0 | 3 | ok | `provenance/packs/freesound-710731/` |
 | Freesound: User Interface, Beep, Error, 404, Glitch | Vein_Adams | CC0-1.0 | 1 | ok | `provenance/packs/freesound-713179/` |
 | Freesound: Robot Voices | DreamArtSoundDesigners | CC0-1.0 | 2 | ok | `provenance/packs/freesound-717537/` |
 | Freesound: Kitten_Meows | Countrygirls13 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-725043/` |
+| Freesound: (LOUD) synthetic bear growl | Piddipop | CC0-1.0 | 1 | ok | `provenance/packs/freesound-728101/` |
+| Freesound: Synthetic Bear Growl 2 | Piddipop | CC0-1.0 | 1 | ok | `provenance/packs/freesound-728102/` |
 | Freesound: Robot walk, looped | Magnesus | CC0-1.0 | 1 | ok | `provenance/packs/freesound-729437/` |
 | Freesound: Wine Glass Clinking | SoundBiterSFX | CC0-1.0 | 3 | ok | `provenance/packs/freesound-730951/` |
-| Freesound: Wake Up | SoundBiterSFX | CC0-1.0 | 2 | ok | `provenance/packs/freesound-730963/` |
+| Freesound: Wake Up | SoundBiterSFX | CC0-1.0 | 3 | ok | `provenance/packs/freesound-730963/` |
 | Freesound: Begging Meow | Lukey1028 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-732521/` |
 | Freesound: rattlesnake | bjelicvuk | CC0-1.0 | 1 | ok | `provenance/packs/freesound-733002/` |
 | Freesound: Rain Ambience | bbrownmuse | CC0-1.0 | 2 | ok | `provenance/packs/freesound-735359/` |
-| Freesound: Ice - Fracture, roots or growing plants | Vrymaa | CC0-1.0 | 2 | ok | `provenance/packs/freesound-735401/` |
+| Freesound: Ice - Fracture, roots or growing plants | Vrymaa | CC0-1.0 | 3 | ok | `provenance/packs/freesound-735401/` |
 | Freesound: Skeleton Gasp / Final Breath / Death Breath | kanyonwyvern | CC0-1.0 | 1 | ok | `provenance/packs/freesound-736663/` |
 | Freesound: Thunder 07 | Emulius | CC0-1.0 | 2 | ok | `provenance/packs/freesound-744722/` |
 | Freesound: Alien voice | Bachsambora | CC0-1.0 | 2 | ok | `provenance/packs/freesound-749976/` |
+| Freesound: Fuel pump | Nomracer | CC0-1.0 | 1 | ok | `provenance/packs/freesound-750486/` |
 | Freesound: Angry Cat (Perran) | Sadiquecat | CC0-1.0 | 1 | ok | `provenance/packs/freesound-750495/` |
 | Freesound: Sci-Fi Gateway | Bachsambora | CC0-1.0 | 1 | ok | `provenance/packs/freesound-752034/` |
 | Freesound: Page Turn | SonicFXAudio | CC0-1.0 | 1 | ok | `provenance/packs/freesound-755981/` |
@@ -280,9 +306,11 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: Vampire bites and drinks blood | Cerise_Virtuelle | CC0-1.0 | 2 | ok | `provenance/packs/freesound-760249/` |
 | Freesound: Vampire fangs coming out and clicking | Cerise_Virtuelle | CC0-1.0 | 1 | ok | `provenance/packs/freesound-760251/` |
 | Freesound: Magic vines | Cerise_Virtuelle | CC0-1.0 | 2 | ok | `provenance/packs/freesound-760512/` |
+| Freesound: Bear Angry Growl | celldroid | CC0-1.0 | 1 | ok | `provenance/packs/freesound-763026/` |
 | Freesound: Dragon Breathing Fire (Stereo) | marlarhouse | CC0-1.0 | 2 | ok | `provenance/packs/freesound-770004/` |
 | Freesound: Magic - Spell casting 03 | Vrymaa | CC0-1.0 | 2 | ok | `provenance/packs/freesound-770245/` |
 | Freesound: Rustling of dry leaves | SpinOpel | CC0-1.0 | 2 | ok | `provenance/packs/freesound-771130/` |
+| Freesound: growl6.wav | lendrick | CC0-1.0 | 1 | ok | `provenance/packs/freesound-77637/` |
 | Freesound: water | aspenholden | CC0-1.0 | 1 | ok | `provenance/packs/freesound-788284/` |
 | Freesound: Small Cat Meow | PolterKaist | CC0-1.0 | 1 | ok | `provenance/packs/freesound-795848/` |
 | Freesound: gun reload | Filmsounduser | CC0-1.0 | 1 | ok | `provenance/packs/freesound-804823/` |
@@ -301,14 +329,15 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: The sound of waving a rope | Pixel_Stick | CC0-1.0 | 3 | ok | `provenance/packs/freesound-840036/` |
 | Freesound: Trickling Stream in the Forest | RyanKingArt | CC0-1.0 | 1 | ok | `provenance/packs/freesound-844606/` |
 | Freesound: Bone Crack Sound | TheArbuzikYT | CC0-1.0 | 2 | ok | `provenance/packs/freesound-846184/` |
-| Freesound: Zombie idle sounds | Mr_Maple2678 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-847400/` |
+| Freesound: Zombie idle sounds | Mr_Maple2678 | CC0-1.0 | 3 | ok | `provenance/packs/freesound-847400/` |
 | Freesound: Glitchy Robot Girl | DumbButt314 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-854000/` |
 | Freesound: An automatic rifle being shot once // metallic and punchy sounding | serøutōnin--deprivəd | CC0-1.0 | 1 | ok | `provenance/packs/freesound-855655/` |
 | Freesound: UI Interaction Error Beep - Ghost Metro Ticket | TommasoMotteran | CC0-1.0 | 1 | ok | `provenance/packs/freesound-859155/` |
 | Freesound: Hard Glass Break 2 | ElevatorFan2020 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-861043/` |
-| Freesound: Ambience, designed, deep, muffled, wavy, underwater, dream, memory, loop | Oldome | CC0-1.0 | 2 | ok | `provenance/packs/freesound-862788/` |
+| Freesound: Ambience, designed, deep, muffled, wavy, underwater, dream, memory, loop | Oldome | CC0-1.0 | 3 | ok | `provenance/packs/freesound-862788/` |
 | Freesound: Glitching 3 | G.M_Isaac | CC0-1.0 | 3 | ok | `provenance/packs/freesound-864985/` |
 | Freesound: Cannon Fire | raphavpires | CC0-1.0 | 1 | ok | `provenance/packs/freesound-867028/` |
+| Freesound: Stylized Metal Hit Impacts 02 | MalikArsYasakani | CC0-1.0 | 1 | ok | `provenance/packs/freesound-876237/` |
 | Freesound: Zombie Moan | lad..45_ | CC0-1.0 | 1 | ok | `provenance/packs/freesound-880223/` |
 | Freesound: Holy Light Spell | Qvantor | CC0-1.0 | 2 | ok | `provenance/packs/freesound-880764/` |
 | Freesound: Robot Malfunction Wind Down | Qvantor | CC0-1.0 | 1 | ok | `provenance/packs/freesound-881751/` |
@@ -329,8 +358,8 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: Creation Magic Blast | qubodup | CC0-1.0 | 2 | ok | `provenance/packs/freesound-creation-blast/` |
 | Freesound: Crossbar Timing Relays | 115VAC | CC0-1.0 | 3 | ok | `provenance/packs/freesound-crossbar-relays/` |
 | Freesound: Magic Dispell | qubodup | CC0-1.0 | 1 | ok | `provenance/packs/freesound-dispell/` |
-| Freesound: Electric Sparks | kev_durr | CC0-1.0 | 3 | ok | `provenance/packs/freesound-electric-sparks/` |
-| Freesound: Electro_Hit_01 | doudar41 | CC0-1.0 | 1 | ok | `provenance/packs/freesound-electro-hit/` |
+| Freesound: Electric Sparks | kev_durr | CC0-1.0 | 4 | ok | `provenance/packs/freesound-electric-sparks/` |
+| Freesound: Electro_Hit_01 | doudar41 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-electro-hit/` |
 | Freesound: Fairy_sound | AdriMB86 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-fairy/` |
 | Freesound: Magic Spell Fairy Dust | zazz.sound.design | CC0-1.0 | 1 | ok | `provenance/packs/freesound-fairy-dust/` |
 | Freesound: Fantasy Implosion | qubodup | CC0-1.0 | 2 | ok | `provenance/packs/freesound-fantasy-implosion/` |
@@ -348,7 +377,7 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: Breaking Glass 3 | Bricklover | CC0-1.0 | 1 | ok | `provenance/packs/freesound-glass-shatter/` |
 | Freesound: 20170101 Slide Glass Door 01 | kijjaz | CC0-1.0 | 2 | ok | `provenance/packs/freesound-glass-slide-1/` |
 | Freesound: 20170101 Slide Glass Door 02 | kijjaz | CC0-1.0 | 2 | ok | `provenance/packs/freesound-glass-slide-2/` |
-| Freesound: high-voltage-discharge-2 | follytowers | CC0-1.0 | 3 | ok | `provenance/packs/freesound-hv-discharge/` |
+| Freesound: high-voltage-discharge-2 | follytowers | CC0-1.0 | 5 | ok | `provenance/packs/freesound-hv-discharge/` |
 | Freesound: Hydraulic Door | Autobot8299 | CC0-1.0 | 3 | ok | `provenance/packs/freesound-hydraulic-door/` |
 | Freesound: hydraulicdoorsnd | Jedimichael | CC0-1.0 | 1 | ok | `provenance/packs/freesound-hydraulic-door-2002/` |
 | Freesound: hydraulics | nuckan | CC0-1.0 | 3 | ok | `provenance/packs/freesound-hydraulics/` |
@@ -371,20 +400,20 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Freesound: portal gate opening | berkup | CC0-1.0 | 2 | ok | `provenance/packs/freesound-portal-gate/` |
 | Freesound: Portal SFX | hedonfire | CC0-1.0 | 2 | ok | `provenance/packs/freesound-portal-sfx/` |
 | Freesound: Pressurized Door Opening | NeoSpica | CC0-1.0 | 1 | ok | `provenance/packs/freesound-pressurized-door/` |
-| Freesound: Rising electric hum | jukkako | CC0-1.0 | 3 | ok | `provenance/packs/freesound-rising-hum/` |
+| Freesound: Rising electric hum | jukkako | CC0-1.0 | 5 | ok | `provenance/packs/freesound-rising-hum/` |
 | Freesound: MOTRSrvo_Robotic Servo Short Arm Movement | harrisonlace | CC0-1.0 | 1 | ok | `provenance/packs/freesound-servo-arm/` |
 | Freesound: as_ab_os_door_servo | Clusman | CC0-1.0 | 1 | ok | `provenance/packs/freesound-servo-door/` |
 | Freesound: Servo motor working | D31V228 | CC0-1.0 | 2 | ok | `provenance/packs/freesound-servo-motor/` |
 | Freesound: small electric sparks | nathvandykOWI | CC0-1.0 | 3 | ok | `provenance/packs/freesound-small-sparks/` |
 | Freesound: door, open, space hatch, hydraulic | pointparkcinema | CC0-1.0 | 1 | ok | `provenance/packs/freesound-space-hatch/` |
 | Freesound: S38-30 Spaceship servo motors from 2010 | craigsmith | CC0-1.0 | 2 | ok | `provenance/packs/freesound-spaceship-servo/` |
-| Freesound: SparksFly8 | _bliind | CC0-1.0 | 1 | ok | `provenance/packs/freesound-sparks-fly/` |
+| Freesound: SparksFly8 | _bliind | CC0-1.0 | 2 | ok | `provenance/packs/freesound-sparks-fly/` |
 | Freesound: Steam | SukritSen | CC0-1.0 | 1 | ok | `provenance/packs/freesound-steam-hiss/` |
 | Freesound: Air (or steam) pressure release | brunoboselli | CC0-1.0 | 3 | ok | `provenance/packs/freesound-steam-release/` |
 | Freesound: street lamp incandescent electric hum before all LEDs | kyles | CC0-1.0 | 3 | ok | `provenance/packs/freesound-streetlamp-hum/` |
 | Freesound: Switch Flip #1 | IanStarGem | CC0-1.0 | 1 | ok | `provenance/packs/freesound-switch-flip/` |
-| Freesound: Big Tesla coil sound cut | follytowers | CC0-1.0 | 3 | ok | `provenance/packs/freesound-tesla-coil/` |
-| Freesound: S16-18 Tesla coil sparking and humming | craigsmith | CC0-1.0 | 3 | ok | `provenance/packs/freesound-tesla-hum/` |
+| Freesound: Big Tesla coil sound cut | follytowers | CC0-1.0 | 4 | ok | `provenance/packs/freesound-tesla-coil/` |
+| Freesound: S16-18 Tesla coil sparking and humming | craigsmith | CC0-1.0 | 4 | ok | `provenance/packs/freesound-tesla-hum/` |
 | Freesound: power transformer in basement | itinerantmonk108 | CC0-1.0 | 3 | ok | `provenance/packs/freesound-transformer-hum/` |
 | Light Switch Turn On And Off SFX (FunnyDude) | FunnyDude | CC0-1.0 | 2 | ok | `provenance/packs/funnydude-light-switch/` |
 | Generator (loop) (YCbCr) | YCbCr | CC0-1.0 | 3 | ok | `provenance/packs/generator-loop/` |
@@ -393,17 +422,26 @@ Generated 2026-12-11 from `audio-index.json` and `sources.json`.
 | Magic Spell SFX: magical 2 (JaggedStone) | JaggedStone | CC0-1.0 | 1 | ok | `provenance/packs/jaggedstone-magic-2/` |
 | Magic Spell SFX: magical 4 (JaggedStone) | JaggedStone | CC0-1.0 | 1 | ok | `provenance/packs/jaggedstone-magic-4/` |
 | Magic Spell SFX: magical 5 (JaggedStone) | JaggedStone | CC0-1.0 | 1 | ok | `provenance/packs/jaggedstone-magic-5/` |
-| Kenney Digital SFX Set | Kenney | CC0-1.0 | 27 | ok | `provenance/packs/kenney-digital-sfx/` |
+| Kenney Digital SFX Set | Kenney | CC0-1.0 | 16 | ok | `provenance/packs/kenney-digital-sfx/` |
 | Kenney Sci-fi Sounds | Kenney | CC0-1.0 | 50 | ok | `provenance/packs/kenney-scifi-sounds/` |
+| 150 Combat Sound Effects (CC0 compilation) | Various (CC0) | CC0-1.0 | 12 | ok | `provenance/packs/oga-150-combat/` |
+| 75 CC0 breaking / falling / hit sfx (rubberduck) | rubberduck | CC0-1.0 | 7 | ok | `provenance/packs/oga-75-breaking/` |
+| 80 CC0 creature SFX #2 (rubberduck) | rubberduck | CC0-1.0 | 5 | ok | `provenance/packs/oga-80-creature-2/` |
+| Breaking Rock (themightyglider) | themightyglider | CC0-1.0 | 1 | ok | `provenance/packs/oga-breaking-rock/` |
+| Compressed Gas Leak SFX (0new4y) | 0new4y | CC0-1.0 | 1 | ok | `provenance/packs/oga-compressed-gas-leak/` |
+| RPG Sound Pack (artisticdude) | artisticdude | CC0-1.0 | 1 | ok | `provenance/packs/oga-rpg-sound-pack/` |
+| Steam release sounds (bart) | bart | CC0-1.0 | 1 | ok | `provenance/packs/oga-steam-release/` |
+| Various Sound Effects: break stone (Spring Spring) | Spring Spring | CC0-1.0 | 1 | ok | `provenance/packs/oga-various-break-stone/` |
+| Various Sound Effects: crush (Spring Spring) | Spring Spring | CC0-1.0 | 1 | ok | `provenance/packs/oga-various-crush/` |
 | Fireplace sound loop (PagDev) | PagDev | CC0-1.0 | 4 | ok | `provenance/packs/pagdev-fireplace/` |
 | Liquid Bottle Drink Set (qubodup) | qubodup | CC0-1.0 | 20 | ok | `provenance/packs/qubodup-bottle/` |
 | Energy Drain (qubodup) | qubodup | CC0-1.0 | 1 | ok | `provenance/packs/qubodup-power-drain/` |
 | 30 CC0 SFX loops (rubberduck) | rubberduck | CC0-1.0 | 17 | ok | `provenance/packs/rduck-30-loops/` |
-| 40 CC0 water, splash and slime SFX (rubberduck) | rubberduck | CC0-1.0 | 20 | ok | `provenance/packs/rduck-40-water/` |
+| 40 CC0 water, splash and slime SFX (rubberduck) | rubberduck | CC0-1.0 | 19 | ok | `provenance/packs/rduck-40-water/` |
 | 50 CC0 retro / synth SFX (rubberduck) | rubberduck | CC0-1.0 | 6 | ok | `provenance/packs/rduck-50-retro/` |
 | 50 CC0 Sci-Fi SFX (rubberduck) | rubberduck | CC0-1.0 | 19 | ok | `provenance/packs/rduck-50-scifi/` |
 | 80 CC0 creature SFX (rubberduck) | rubberduck | CC0-1.0 | 13 | ok | `provenance/packs/rduck-80-creature/` |
-| 80 CC0 RPG SFX (rubberduck) | rubberduck | CC0-1.0 | 13 | ok | `provenance/packs/rduck-80-rpg/` |
+| 80 CC0 RPG SFX (rubberduck) | rubberduck | CC0-1.0 | 7 | ok | `provenance/packs/rduck-80-rpg/` |
 | Short wind sound (remaxim) | remaxim | CC0-1.0 | 1 | ok | `provenance/packs/remaxim-short-wind/` |
 | Sirens and Alarm Noise (aquinn) | aquinn | CC0-1.0 | 5 | ok | `provenance/packs/sirens-aquinn/` |
 | Space Sound Effects (messersm) | messersm | CC0-1.0 | 9 | ok | `provenance/packs/space-bfxr/` |
@@ -821,3 +859,41 @@ the original file name and the hash of that original. `tools/verify.mjs` re-chec
 - **Freesound: Alien voice** — Bachsambora — CC0-1.0 — https://freesound.org/people/Bachsambora/sounds/749976/ (2026-12-11, ok)
 - **Freesound: Breaking Glass 2** — Bricklover — CC0-1.0 — https://freesound.org/people/Bricklover/sounds/560767/ (2026-12-11, ok)
 - **Freesound: [UI Sound] Approval - High Pitched Bell Synth** — GabFitzgerald — CC0-1.0 — https://freesound.org/people/GabFitzgerald/sounds/625174/ (2026-12-11, ok)
+- **Compressed Gas Leak SFX (0new4y)** — 0new4y — CC0-1.0 — https://opengameart.org/content/compressed-gas-leak-sfx (2026-12-11, ok)
+- **Steam release sounds (bart)** — bart — CC0-1.0 — https://opengameart.org/content/steam-release-sounds (2026-12-11, ok)
+- **Freesound: Gas station pump and nozzle sounds** — crockerg — CC0-1.0 — https://freesound.org/people/crockerg/sounds/396492/ (2026-12-11, ok)
+- **Freesound: Fueling a car** — XiiiSamples — CC0-1.0 — https://freesound.org/people/XiiiSamples/sounds/382268/ (2026-12-11, ok)
+- **Freesound: Fuel pump** — Nomracer — CC0-1.0 — https://freesound.org/people/Nomracer/sounds/750486/ (2026-12-11, ok)
+- **Freesound: plastic gas container fill car tank** — kyles — CC0-1.0 — https://freesound.org/people/kyles/sounds/452651/ (2026-12-11, ok)
+- **Freesound: depressurized and pressurized air tank ST** — alexmol — CC0-1.0 — https://freesound.org/people/alexmol/sounds/140578/ (2026-12-11, ok)
+- **Freesound: Air (or steam) pressure release** — brunoboselli — CC0-1.0 — https://freesound.org/people/brunoboselli/sounds/457294/ (2026-12-11, ok)
+- **Freesound: compressed air** — Rodzuz — CC0-1.0 — https://freesound.org/people/Rodzuz/sounds/393901/ (2026-12-11, ok)
+- **Freesound: Bear Angry Growl** — celldroid — CC0-1.0 — https://freesound.org/people/celldroid/sounds/763026/ (2026-12-11, ok)
+- **Freesound: Grizzly Bear growl eating** — Nivatius — CC0-1.0 — https://freesound.org/people/Nivatius/sounds/519599/ (2026-12-11, ok)
+- **Freesound: Synthetic Bear Growl 2** — Piddipop — CC0-1.0 — https://freesound.org/people/Piddipop/sounds/728102/ (2026-12-11, ok)
+- **Freesound: bear_mad.wav** — Asteroiderer — CC0-1.0 — https://freesound.org/people/Asteroiderer/sounds/439441/ (2026-12-12, ok)
+- **Freesound: (LOUD) synthetic bear growl** — Piddipop — CC0-1.0 — https://freesound.org/people/Piddipop/sounds/728101/ (2026-12-12, ok)
+- **Freesound: Angry Beast.wav** — husky70 — CC0-1.0 — https://freesound.org/people/husky70/sounds/170454/ (2026-12-12, ok)
+- **Freesound: running grizzly.mp3** — Nivatius — CC0-1.0 — https://freesound.org/people/Nivatius/sounds/519600/ (2026-12-12, ok)
+- **Freesound: Hungry As a Bear** — bbonaparte1993 — CC0-1.0 — https://freesound.org/people/bbonaparte1993/sounds/455549/ (2026-12-12, ok)
+- **Freesound: growl6.wav** — lendrick — CC0-1.0 — https://freesound.org/people/lendrick/sounds/77637/ (2026-12-12, ok)
+- **150 Combat Sound Effects (CC0 compilation)** — Various (CC0) — CC0-1.0 — https://opengameart.org/content/150-combat-sound-effects (2026-12-12, ok)
+- **RPG Sound Pack (artisticdude)** — artisticdude — CC0-1.0 — https://opengameart.org/content/rpg-sound-pack (2026-12-12, ok)
+- **80 CC0 creature SFX #2 (rubberduck)** — rubberduck — CC0-1.0 — https://opengameart.org/content/80-cc0-creture-sfx-2 (2026-12-12, ok)
+- **75 CC0 breaking / falling / hit sfx (rubberduck)** — rubberduck — CC0-1.0 — https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx (2026-12-12, ok)
+- **Breaking Rock (themightyglider)** — themightyglider — CC0-1.0 — https://opengameart.org/content/breaking-rock (2026-12-12, ok)
+- **Various Sound Effects: break stone (Spring Spring)** — Spring Spring — CC0-1.0 — https://opengameart.org/content/various-sound-effects-0 (2026-12-12, ok)
+- **Various Sound Effects: crush (Spring Spring)** — Spring Spring — CC0-1.0 — https://opengameart.org/content/various-sound-effects-0 (2026-12-12, ok)
+- **Freesound: monster bite** — LucasDuff — CC0-1.0 — https://freesound.org/people/LucasDuff/sounds/467701/ (2026-12-12, ok)
+- **Freesound: jawsingle2.wav** — EcoDTR — CC0-1.0 — https://freesound.org/people/EcoDTR/sounds/27476/ (2026-12-12, ok)
+- **Freesound: Open Mouth Chomp.wav** — princessemilu — CC0-1.0 — https://freesound.org/people/princessemilu/sounds/457475/ (2026-12-12, ok)
+- **Freesound: power-down-01.wav** — newagesoup — CC0-1.0 — https://freesound.org/people/newagesoup/sounds/348249/ (2026-12-12, ok)
+- **Freesound: power-down-03.wav** — newagesoup — CC0-1.0 — https://freesound.org/people/newagesoup/sounds/348250/ (2026-12-12, ok)
+- **Freesound: power-down-02.wav** — newagesoup — CC0-1.0 — https://freesound.org/people/newagesoup/sounds/348251/ (2026-12-12, ok)
+- **Freesound: sci fi device powers down** — squidge316 — CC0-1.0 — https://freesound.org/people/squidge316/sounds/443465/ (2026-12-12, ok)
+- **Freesound: Power Down** — peepholecircus — CC0-1.0 — https://freesound.org/people/peepholecircus/sounds/169994/ (2026-12-12, ok)
+- **Freesound: Cracking, snapping, and clanging (metal can)** — Ashley12275 — CC0-1.0 — https://freesound.org/people/Ashley12275/sounds/518731/ (2026-12-12, ok)
+- **Freesound: Metal crackling** — JavierSerrat — CC0-1.0 — https://freesound.org/people/JavierSerrat/sounds/497427/ (2026-12-12, ok)
+- **Freesound: Stylized Metal Hit Impacts 02** — MalikArsYasakani — CC0-1.0 — https://freesound.org/people/MalikArsYasakani/sounds/876237/ (2026-12-12, ok)
+- **Freesound: Scrap metal dropping / crashing** — SamsterBirdies — CC0-1.0 — https://freesound.org/people/SamsterBirdies/sounds/587443/ (2026-12-12, ok)
+- **Freesound: Destruction_misc1.wav** — AirwaveXV — CC0-1.0 — https://freesound.org/people/AirwaveXV/sounds/705629/ (2026-12-12, ok)

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: depressurized and pressurized air tank ST",
+  "slug": "freesound-140578",
+  "author": "alexmol",
+  "page": "https://freesound.org/people/alexmol/sounds/140578/",
+  "fileUrl": "https://cdn.freesound.org/previews/140/140578_861061-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/140578.mp3",
+  "bytes": 172368,
+  "sha256": "a88da79fca562f023b7393e9628947c3b590da44bdef654661f6a440a82eb36a",
+  "pageSnapshot": "provenance/packs/freesound-140578/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

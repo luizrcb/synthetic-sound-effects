@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: running grizzly.mp3",
+  "slug": "freesound-519600",
+  "author": "Nivatius",
+  "page": "https://freesound.org/people/Nivatius/sounds/519600/",
+  "fileUrl": "https://cdn.freesound.org/previews/519/519600_7143328-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/519600.mp3",
+  "bytes": 250126,
+  "sha256": "2803ba7c5b5cdbdaf9d7fa0d0e527b9bc0c5e38c0b6a3e08cfde4c0c08172ab9",
+  "pageSnapshot": "provenance/packs/freesound-519600/page.html",
+  "licenceLines": [
+    "recording provided under public domain by the national-park-service",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

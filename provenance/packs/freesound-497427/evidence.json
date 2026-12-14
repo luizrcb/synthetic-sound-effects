@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Metal crackling",
+  "slug": "freesound-497427",
+  "author": "JavierSerrat",
+  "page": "https://freesound.org/people/JavierSerrat/sounds/497427/",
+  "fileUrl": "https://cdn.freesound.org/previews/497/497427_3518208-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/497427.mp3",
+  "bytes": 47904,
+  "sha256": "8c699eee9c2649a58c3bff04539a09b2b89212a4ac6773724f9803a7632b145f",
+  "pageSnapshot": "provenance/packs/freesound-497427/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

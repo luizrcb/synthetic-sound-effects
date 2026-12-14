@@ -356,6 +356,78 @@ const PACKS = [
     page: 'https://opengameart.org/content/catching-fire',
     file: 'https://opengameart.org/sites/default/files/flame_0.ogg',
     out: 'catching-fire.ogg'
+  },
+  {
+    slug: 'oga-150-combat',
+    pack: '150 Combat Sound Effects (CC0 compilation)',
+    author: 'Various (CC0)',
+    page: 'https://opengameart.org/content/150-combat-sound-effects',
+    file: 'https://opengameart.org/sites/default/files/150gameeffectsounds.zip',
+    out: '150-combat-sound-effects.zip'
+  },
+  {
+    slug: 'oga-rpg-sound-pack',
+    pack: 'RPG Sound Pack (artisticdude)',
+    author: 'artisticdude',
+    page: 'https://opengameart.org/content/rpg-sound-pack',
+    file: 'https://opengameart.org/sites/default/files/rpg_sound_pack.zip',
+    out: 'rpg-sound-pack.zip'
+  },
+  {
+    slug: 'oga-80-creature-2',
+    pack: '80 CC0 creature SFX #2 (rubberduck)',
+    author: 'rubberduck',
+    page: 'https://opengameart.org/content/80-cc0-creture-sfx-2',
+    file: 'https://opengameart.org/sites/default/files/80-CC0-creature-sfx-2.zip',
+    out: '80-creature-sfx-2.zip'
+  },
+  {
+    slug: 'oga-75-breaking',
+    pack: '75 CC0 breaking / falling / hit sfx (rubberduck)',
+    author: 'rubberduck',
+    page: 'https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx',
+    file: 'https://opengameart.org/sites/default/files/sfx_breaking_and_falling.zip',
+    out: '75-breaking-falling-hit.zip'
+  },
+  {
+    slug: 'oga-breaking-rock',
+    pack: 'Breaking Rock (themightyglider)',
+    author: 'themightyglider',
+    page: 'https://opengameart.org/content/breaking-rock',
+    file: 'https://opengameart.org/sites/default/files/rock_break.ogg',
+    out: 'breaking-rock.ogg'
+  },
+  {
+    slug: 'oga-various-break-stone',
+    pack: 'Various Sound Effects: break stone (Spring Spring)',
+    author: 'Spring Spring',
+    page: 'https://opengameart.org/content/various-sound-effects-0',
+    file: 'https://opengameart.org/sites/default/files/break_stone.wav',
+    out: 'various-break-stone.wav'
+  },
+  {
+    slug: 'oga-various-crush',
+    pack: 'Various Sound Effects: crush (Spring Spring)',
+    author: 'Spring Spring',
+    page: 'https://opengameart.org/content/various-sound-effects-0',
+    file: 'https://opengameart.org/sites/default/files/crush.wav',
+    out: 'various-crush.wav'
+  },
+  {
+    slug: 'oga-compressed-gas-leak',
+    pack: 'Compressed Gas Leak SFX (0new4y)',
+    author: '0new4y',
+    page: 'https://opengameart.org/content/compressed-gas-leak-sfx',
+    file: 'https://opengameart.org/sites/default/files/compressed_gas_leak.ogg',
+    out: 'compressed-gas-leak.ogg'
+  },
+  {
+    slug: 'oga-steam-release',
+    pack: 'Steam release sounds (bart)',
+    author: 'bart',
+    page: 'https://opengameart.org/content/steam-release-sounds',
+    file: 'https://opengameart.org/sites/default/files/steam_hisses.zip',
+    out: 'steam-release.zip'
   }
 ];
 

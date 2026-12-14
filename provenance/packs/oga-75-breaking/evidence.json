@@ -1,0 +1,24 @@
+{
+  "pack": "75 CC0 breaking / falling / hit sfx (rubberduck)",
+  "slug": "oga-75-breaking",
+  "author": "rubberduck",
+  "page": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+  "fileUrl": "https://opengameart.org/sites/default/files/sfx_breaking_and_falling.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/75-breaking-falling-hit.zip",
+  "bytes": 1624406,
+  "sha256": "e6ee04d91c5f4d30cfda1260d2c9d1faf96fda36319287215fbd07bcb1a80451",
+  "pageSnapshot": "provenance/packs/oga-75-breaking/page.html",
+  "licenceLines": [
+    "75 CC0 breaking / falling / hit sfx | OpenGameArt.org",
+    "75 CC0 breaking / falling / hit sfx",
+    "License(s):",
+    "CC0",
+    "CC0 Audio - Uploader: rubberduck",
+    "SoundFX Library [CC0]"
+  ],
+  "licenceFileInside": null
+}

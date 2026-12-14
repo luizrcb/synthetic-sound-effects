@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: sci fi device powers down",
+  "slug": "freesound-443465",
+  "author": "squidge316",
+  "page": "https://freesound.org/people/squidge316/sounds/443465/",
+  "fileUrl": "https://cdn.freesound.org/previews/443/443465_1079491-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/443465.mp3",
+  "bytes": 39242,
+  "sha256": "40a88bc8770938186ba8ea1c305ab50eae5b73fea2ed75e60acd83f91b6f7bc3",
+  "pageSnapshot": "provenance/packs/freesound-443465/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

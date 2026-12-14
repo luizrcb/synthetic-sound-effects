@@ -1,0 +1,21 @@
+{
+  "pack": "Various Sound Effects: crush (Spring Spring)",
+  "slug": "oga-various-crush",
+  "author": "Spring Spring",
+  "page": "https://opengameart.org/content/various-sound-effects-0",
+  "fileUrl": "https://opengameart.org/sites/default/files/crush.wav",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/various-crush.wav",
+  "bytes": 286262,
+  "sha256": "c99cc2247641ca84dfd6f74dabded1ec4676b749187f7cd2c9998e8ec1d0c3f6",
+  "pageSnapshot": "provenance/packs/oga-various-crush/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "CC0 Audio - Uploader: Spring Spring"
+  ],
+  "licenceFileInside": null
+}

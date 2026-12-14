@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Synthetic Bear Growl 2",
+  "slug": "freesound-728102",
+  "author": "Piddipop",
+  "page": "https://freesound.org/people/Piddipop/sounds/728102/",
+  "fileUrl": "https://cdn.freesound.org/previews/728/728102_15231398-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/728102.mp3",
+  "bytes": 76706,
+  "sha256": "9a5fedea5795a1057a694ad3eceb80173dc3422723d7834496fc2d96f741c0e8",
+  "pageSnapshot": "provenance/packs/freesound-728102/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "pack": "Steam release sounds (bart)",
+  "slug": "oga-steam-release",
+  "author": "bart",
+  "page": "https://opengameart.org/content/steam-release-sounds",
+  "fileUrl": "https://opengameart.org/sites/default/files/steam_hisses.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/steam-release.zip",
+  "bytes": 622313,
+  "sha256": "7dc5ae6f43ef0e9a47b8333e1e1508463cb64877ab06baa0259c643a9ab4677f",
+  "pageSnapshot": "provenance/packs/oga-steam-release/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "CC0 Audio - Uploader: bart",
+    "cc0 music",
+    "CC0 Sound Effects"
+  ],
+  "licenceFileInside": null
+}

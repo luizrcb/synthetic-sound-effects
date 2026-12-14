@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Angry Beast.wav",
+  "slug": "freesound-170454",
+  "author": "husky70",
+  "page": "https://freesound.org/people/husky70/sounds/170454/",
+  "fileUrl": "https://cdn.freesound.org/previews/170/170454_2840087-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/170454.mp3",
+  "bytes": 287535,
+  "sha256": "0d09055c936ffa5a7440e81d06c7f2ebfc0732e13070bb0d57aa6071e5649c75",
+  "pageSnapshot": "provenance/packs/freesound-170454/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Scrap metal dropping / crashing",
+  "slug": "freesound-587443",
+  "author": "SamsterBirdies",
+  "page": "https://freesound.org/people/SamsterBirdies/sounds/587443/",
+  "fileUrl": "https://cdn.freesound.org/previews/587/587443_5487341-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/587443.mp3",
+  "bytes": 412345,
+  "sha256": "81f7685390fe1e17d1a9f59fbc6420fc40c27b2f2516c1ed2576990a649c9d19",
+  "pageSnapshot": "provenance/packs/freesound-587443/page.html",
+  "licenceLines": [
+    "Almost all of my sounds are licensed under Creative Commons Zero. This means that you can use these sounds for whatever you wish, even without credit/attribution (although it's certainly appreciated).",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

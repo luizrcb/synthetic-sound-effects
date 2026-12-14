@@ -1,0 +1,21 @@
+{
+  "pack": "Freesound: Grizzly Bear growl eating",
+  "slug": "freesound-519599",
+  "author": "Nivatius",
+  "page": "https://freesound.org/people/Nivatius/sounds/519599/",
+  "fileUrl": "https://cdn.freesound.org/previews/519/519599_7143328-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/519599.mp3",
+  "bytes": 1239744,
+  "sha256": "fc4229f10105c642c7f7692d4fbdc4afab2148598926d7691284a351ea00e318",
+  "pageSnapshot": "provenance/packs/freesound-519599/page.html",
+  "licenceLines": [
+    "provided as public domain by the national-park-service",
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

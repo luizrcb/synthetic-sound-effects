@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Power Down",
+  "slug": "freesound-169994",
+  "author": "peepholecircus",
+  "page": "https://freesound.org/people/peepholecircus/sounds/169994/",
+  "fileUrl": "https://cdn.freesound.org/previews/169/169994_2747497-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/169994.mp3",
+  "bytes": 66565,
+  "sha256": "0ade6ca24cc9fbc37904f45dff5fc67b182e7249c145f5a9b077c7c274270d8a",
+  "pageSnapshot": "provenance/packs/freesound-169994/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Breaking Rock (themightyglider)",
+  "slug": "oga-breaking-rock",
+  "author": "themightyglider",
+  "page": "https://opengameart.org/content/breaking-rock",
+  "fileUrl": "https://opengameart.org/sites/default/files/rock_break.ogg",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/breaking-rock.ogg",
+  "bytes": 8852,
+  "sha256": "b645f35d21194e7855dd4a5405b1e8e6bec070731b92df6abcb202676b8e9f2e",
+  "pageSnapshot": "provenance/packs/oga-breaking-rock/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

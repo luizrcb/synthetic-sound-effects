@@ -1,0 +1,20 @@
+{
+  "pack": "Compressed Gas Leak SFX (0new4y)",
+  "slug": "oga-compressed-gas-leak",
+  "author": "0new4y",
+  "page": "https://opengameart.org/content/compressed-gas-leak-sfx",
+  "fileUrl": "https://opengameart.org/sites/default/files/compressed_gas_leak.ogg",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/compressed-gas-leak.ogg",
+  "bytes": 25674,
+  "sha256": "a57a2afb823a8cd764ea6df98d119d86725a3da5523ff217744ab6794e0b8f4b",
+  "pageSnapshot": "provenance/packs/oga-compressed-gas-leak/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0"
+  ],
+  "licenceFileInside": null
+}

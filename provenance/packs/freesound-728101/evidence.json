@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: (LOUD) synthetic bear growl",
+  "slug": "freesound-728101",
+  "author": "Piddipop",
+  "page": "https://freesound.org/people/Piddipop/sounds/728101/",
+  "fileUrl": "https://cdn.freesound.org/previews/728/728101_15231398-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/728101.mp3",
+  "bytes": 82967,
+  "sha256": "dc3205ded72930d0e0373f3e8af2a58677cdbcbea5d7204153d3a20a3682ddc1",
+  "pageSnapshot": "provenance/packs/freesound-728101/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Hungry As a Bear",
+  "slug": "freesound-455549",
+  "author": "bbonaparte1993",
+  "page": "https://freesound.org/people/bbonaparte1993/sounds/455549/",
+  "fileUrl": "https://cdn.freesound.org/previews/455/455549_9465620-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/455549.mp3",
+  "bytes": 885598,
+  "sha256": "4548aab5b9b7d2533953c37dbd4881db3b1164f9a6ee7454aae40a1a96d0af3e",
+  "pageSnapshot": "provenance/packs/freesound-455549/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

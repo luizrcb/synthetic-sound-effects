@@ -1,0 +1,25 @@
+{
+  "pack": "150 Combat Sound Effects (CC0 compilation)",
+  "slug": "oga-150-combat",
+  "author": "Various (CC0)",
+  "page": "https://opengameart.org/content/150-combat-sound-effects",
+  "fileUrl": "https://opengameart.org/sites/default/files/150gameeffectsounds.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/150-combat-sound-effects.zip",
+  "bytes": 38273150,
+  "sha256": "11891df177ed5f74bcf6798e149733258e5550dc1a4951af323bbf66be30cd47",
+  "pageSnapshot": "provenance/packs/oga-150-combat/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "This is a curated compilation of sounds by multiple creators, released under CC0. Credit/attribution is not required. See LICENSES.txt for details.",
+    "File(s):",
+    "Since this is a collaborative collection, please also include a list of credits. Although it is not required for CC0, it is important for tracing the source when you are not the sole author.",
+    "Thanks for letting me know. LICENSES.txt updated and more sounds added (now 150!)",
+    "Log in"
+  ],
+  "licenceFileInside": "LICENSES.txt"
+}

@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: monster bite",
+  "slug": "freesound-467701",
+  "author": "LucasDuff",
+  "page": "https://freesound.org/people/LucasDuff/sounds/467701/",
+  "fileUrl": "https://cdn.freesound.org/previews/467/467701_8272463-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/467701.mp3",
+  "bytes": 45840,
+  "sha256": "c5f2c0ff81f1f99908343a9c0bb5ab5464bb3139fc3b0ff2b3551960c0448838",
+  "pageSnapshot": "provenance/packs/freesound-467701/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

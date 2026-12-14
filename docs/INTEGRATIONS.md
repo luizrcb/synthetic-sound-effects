@@ -58,6 +58,7 @@ Ready-to-paste macro examples live in [`macros/`](../macros/):
 | `play-cue.js` | resolve a damage/role/mood cue |
 | `stop-sounds.js` | stop API-started sounds and loops |
 | `play-psfx-alias.js` | play a PSFX path through the alias map |
+| `laser-shot.js` | recolored JB2A laser shot + SSE sound |
 
 ## System integration (including foundryvtt-sdm)
 
@@ -159,6 +160,15 @@ const sse = game.modules.get('sse').api;
 await sse.ready;
 sse.play(sse.resolve({ damageType: 'fire', role: 'cast' }), { token: token });
 ```
+
+### Laser shot variants
+
+SSE does not ship animation files and cannot redistribute paid JB2A/Patreon assets. The free
+`jb2a.lasershot.green` can still cover several looks: Sequencer can tint, scale and stretch it, so
+one asset gives cyan, red, purple, green and amber shots. [`macros/laser-shot.js`](../macros/laser-shot.js)
+does that and plays an SSE blaster sound at the same time. Change its palette or sound group. The
+macro uses `.moveTowards(target)` for a travelling bolt; for a continuous beam use
+`.stretchTo(target).anchor({ x: 0, y: 0.5 })` instead.
 
 ## PSFX
 

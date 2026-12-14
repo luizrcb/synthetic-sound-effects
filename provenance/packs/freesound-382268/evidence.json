@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Fueling a car",
+  "slug": "freesound-382268",
+  "author": "XiiiSamples",
+  "page": "https://freesound.org/people/XiiiSamples/sounds/382268/",
+  "fileUrl": "https://cdn.freesound.org/previews/382/382268_7109435-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/382268.mp3",
+  "bytes": 1012128,
+  "sha256": "c8c2b668b8c14505bec73366f2e518ebbfe6230d89f6e56507df195ed1e316b8",
+  "pageSnapshot": "provenance/packs/freesound-382268/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

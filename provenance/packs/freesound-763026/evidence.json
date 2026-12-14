@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: Bear Angry Growl",
+  "slug": "freesound-763026",
+  "author": "celldroid",
+  "page": "https://freesound.org/people/celldroid/sounds/763026/",
+  "fileUrl": "https://cdn.freesound.org/previews/763/763026_1764719-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-11",
+  "archive": "raw/freesound/763026.mp3",
+  "bytes": 136922,
+  "sha256": "0e4f317fdfa9562e1c9778231ff0f34903c6da501138149a0ae097eeec3ce868",
+  "pageSnapshot": "provenance/packs/freesound-763026/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

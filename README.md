@@ -1,11 +1,12 @@
 # SSE — Synthetic Sound Effects
 
 A CC0 sound effects library for Foundry VTT: lasers, energy, machines, vehicles, doors, computers,
-radiation (geiger), UFOs, creatures, potions, elements, light, fantasy, nature, undead, robots, AI,
-human shouts, firearms, explosives, foley, instruments, ambience and dream/psychedelic textures. Every file is public domain, **no attribution required**, and every one can be traced
-back to the page and archive it came from.
+radiation (geiger), UFOs, creatures, bears, game-style melee attacks, gas and refuelling, potions,
+elements, light, fantasy, nature, undead, robots, AI, human shouts, firearms, explosives, foley,
+instruments, ambience, rest themes and dream/psychedelic textures. Every file is public domain,
+**no attribution required**, and every one can be traced back to the page and archive it came from.
 
-- **832 sounds**, 49 categories, ~27.1 MB
+- **926 sounds**, 53 categories, ~30.5 MB
 - mono 44.1 kHz Ogg Vorbis, quality 4
 - one-shots peak-normalised to −2 dBFS, loops to −24 dBFS RMS, AI speech/glitch capped at −20 LUFS
 - catalogue: [`audio-index.json`](audio-index.json) · vocabulary: [`tags.json`](tags.json) · sources: [`sources.json`](sources.json) · proof: [`provenance/`](provenance/)
@@ -39,7 +40,9 @@ lang/                                en and pt-BR settings strings
 | Category | Sounds | What it covers |
 | --- | --- | --- |
 | `laser` | 24 | light/heavy/retro/beam/burst/synth/pulse shots |
-| `impact` | 16 | blasts, low blasts, metal hits, retro blasts |
+| `impact` | 27 | blasts, metal hits and breaks, item damage, retro blasts |
+| `melee` | 28 | game-style claws, animal fangs, bear mauls and rock crushes |
+| `gas` | 10 | tank and canister fills, gas and steam releases, refuelling |
 | `vehicle` | 14 | engine loops (circular, deep, steady, large, small), thrusters |
 | `machine` | 19 | hums, pumps, rolling, saw, generator, loops, static |
 | `alarm` | 12 | klaxons, sirens, warning tones, alerts |
@@ -47,22 +50,23 @@ lang/                                en and pt-BR settings strings
 | `radiation` | 5 | geiger background/low/medium/extreme/hotspot loops |
 | `ufo` | 14 | ambience, drones, signals, warp, strange loop |
 | `animal` | 24 | roars, howls, monsters, growls, insects, aliens, birds, pets |
-| `potion` | 20 | uncork, cork, shake, drink |
+| `potion` | 24 | uncork, cork, shake, drink, recharge/refill |
 | `water` | 17 | splashes, bubbles, stream and rain loops |
 | `ice` | 3 | freeze and shatter |
 | `lightning` | 8 | charge, strike, crackle |
 | `air` | 6 | gusts and wind loops |
 | `aura` | 5 | shimmer, pulse, drain |
-| `shapeshift` | 9 | morph, squelch, ooze |
+| `shapeshift` | 13 | dark beast/mystical morphing, squelch and ooze |
 | `technomagic` | 4 | surge, shield, teleport |
 | `fire` | 12 | fire bursts, crackle, fireplace loops |
 | `light` | 11 | torch and lantern loops, lamp on/off, ignite |
-| `energy` | 46 | force fields, charges, realistic hums/arcs, long and short samples |
+| `energy` | 52 | force fields, electric charges, discharges, power-downs, hums and arcs |
 | `door` | 24 | open/close, automatic, sliding, airlock, hydraulic |
 | `misc` | 36 | slime, teleport, metal, glass, steam, hydraulics, servos, switches |
 | `fantasy` | 36 | spell casts, fire/ice, portals, enchantments, blasts, arcane ambience |
 | `cat` | 48 | meows, purrs, hisses, growls, yowls, chirps, fights, eating |
 | `wolf` | 12 | howls, growls, calls |
+| `bear` | 9 | angry growls, roars, charges and attacks |
 | `snake` | 7 | hisses, rattles |
 | `bat` | 7 | screeches, wings |
 | `dragon` | 15 | roars, fire breath, wings |
@@ -81,6 +85,7 @@ lang/                                en and pt-BR settings strings
 | `instrument` | 16 | strings, winds, percussion |
 | `footsteps` | 18 | wood, stone, grass |
 | `ambience` | 25 | rain, thunder, tavern, dungeon, campfire loops |
+| `rest` | 22 | sleep, short rest, long rest, music themes and 2s cues |
 | `crafting` | 21 | blacksmith, saw, lockpick, rope |
 | `food` | 18 | pour, glass clink, sizzle, bite |
 | `ui` | 16 | click, confirm, error, page turn, dice |

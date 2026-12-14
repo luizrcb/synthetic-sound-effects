@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: bear_mad.wav",
+  "slug": "freesound-439441",
+  "author": "Asteroiderer",
+  "page": "https://freesound.org/people/Asteroiderer/sounds/439441/",
+  "fileUrl": "https://cdn.freesound.org/previews/439/439441_7346113-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/439441.mp3",
+  "bytes": 208866,
+  "sha256": "9cca2a078d631aced1ddcfdfa8af5195ec1a3501a7cb2c0348b23df6bb380606",
+  "pageSnapshot": "provenance/packs/freesound-439441/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

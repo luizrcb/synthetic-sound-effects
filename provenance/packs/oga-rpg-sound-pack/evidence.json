@@ -1,0 +1,29 @@
+{
+  "pack": "RPG Sound Pack (artisticdude)",
+  "slug": "oga-rpg-sound-pack",
+  "author": "artisticdude",
+  "page": "https://opengameart.org/content/rpg-sound-pack",
+  "fileUrl": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/rpg-sound-pack.zip",
+  "bytes": 12465564,
+  "sha256": "f80754a9c04854e30c9da89d0186540ad097309d98b41387b6e83029e2601421",
+  "pageSnapshot": "provenance/packs/oga-rpg-sound-pack/page.html",
+  "licenceLines": [
+    "License(s):",
+    "CC0",
+    "CC0 Sound Effects",
+    "CC0 Sound FX",
+    "CC0 Sounds Library",
+    "Good CC0",
+    "Good CC0-Art",
+    "railgun CC0 RPG Sounds",
+    "SoundFX Library [CC0]",
+    "@Aisen:  It's CC0, which is basically the same as public domain.  You don't need to ask permission.  We'd definitely be interested in the link to your game when you're done though. :)",
+    "thanks for the feedback @bart! i didn't know what cc0 means :D"
+  ],
+  "licenceFileInside": null
+}

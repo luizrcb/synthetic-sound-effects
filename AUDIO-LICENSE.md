@@ -2,9 +2,7 @@
 
 All sound files in `audio/` are released under **CC0 1.0 Universal**
 (public domain dedication): commercial use, modification and redistribution are allowed, and **no attribution is required**.
-
 The authors below are credited as a courtesy. Each pack's licence statement, the page it was taken from and the hash of the downloaded archive are recorded in `sources.json` and `provenance/packs/<pack>/`; `tools/verify.mjs` re-checks them.
-
 | Pack | Author | Licence | Page |
 | --- | --- | --- | --- |
 | Kenney Sci-fi Sounds | Kenney | CC0-1.0 | https://opengameart.org/content/sci-fi-sounds |
@@ -412,17 +410,50 @@ The authors below are credited as a courtesy. Each pack's licence statement, the
 | Freesound: Alien voice | Bachsambora | CC0-1.0 | https://freesound.org/people/Bachsambora/sounds/749976/ |
 | Freesound: Breaking Glass 2 | Bricklover | CC0-1.0 | https://freesound.org/people/Bricklover/sounds/560767/ |
 | Freesound: [UI Sound] Approval - High Pitched Bell Synth | GabFitzgerald | CC0-1.0 | https://freesound.org/people/GabFitzgerald/sounds/625174/ |
+| Compressed Gas Leak SFX (0new4y) | 0new4y | CC0-1.0 | https://opengameart.org/content/compressed-gas-leak-sfx |
+| Steam release sounds (bart) | bart | CC0-1.0 | https://opengameart.org/content/steam-release-sounds |
+| Freesound: Gas station pump and nozzle sounds | crockerg | CC0-1.0 | https://freesound.org/people/crockerg/sounds/396492/ |
+| Freesound: Fueling a car | XiiiSamples | CC0-1.0 | https://freesound.org/people/XiiiSamples/sounds/382268/ |
+| Freesound: Fuel pump | Nomracer | CC0-1.0 | https://freesound.org/people/Nomracer/sounds/750486/ |
+| Freesound: plastic gas container fill car tank | kyles | CC0-1.0 | https://freesound.org/people/kyles/sounds/452651/ |
+| Freesound: depressurized and pressurized air tank ST | alexmol | CC0-1.0 | https://freesound.org/people/alexmol/sounds/140578/ |
+| Freesound: compressed air | Rodzuz | CC0-1.0 | https://freesound.org/people/Rodzuz/sounds/393901/ |
+| Freesound: Bear Angry Growl | celldroid | CC0-1.0 | https://freesound.org/people/celldroid/sounds/763026/ |
+| Freesound: Grizzly Bear growl eating | Nivatius | CC0-1.0 | https://freesound.org/people/Nivatius/sounds/519599/ |
+| Freesound: Synthetic Bear Growl 2 | Piddipop | CC0-1.0 | https://freesound.org/people/Piddipop/sounds/728102/ |
+| Freesound: bear_mad.wav | Asteroiderer | CC0-1.0 | https://freesound.org/people/Asteroiderer/sounds/439441/ |
+| Freesound: (LOUD) synthetic bear growl | Piddipop | CC0-1.0 | https://freesound.org/people/Piddipop/sounds/728101/ |
+| Freesound: Angry Beast.wav | husky70 | CC0-1.0 | https://freesound.org/people/husky70/sounds/170454/ |
+| Freesound: running grizzly.mp3 | Nivatius | CC0-1.0 | https://freesound.org/people/Nivatius/sounds/519600/ |
+| Freesound: Hungry As a Bear | bbonaparte1993 | CC0-1.0 | https://freesound.org/people/bbonaparte1993/sounds/455549/ |
+| Freesound: growl6.wav | lendrick | CC0-1.0 | https://freesound.org/people/lendrick/sounds/77637/ |
+| 150 Combat Sound Effects (CC0 compilation) | Various (CC0) | CC0-1.0 | https://opengameart.org/content/150-combat-sound-effects |
+| RPG Sound Pack (artisticdude) | artisticdude | CC0-1.0 | https://opengameart.org/content/rpg-sound-pack |
+| 80 CC0 creature SFX #2 (rubberduck) | rubberduck | CC0-1.0 | https://opengameart.org/content/80-cc0-creture-sfx-2 |
+| 75 CC0 breaking / falling / hit sfx (rubberduck) | rubberduck | CC0-1.0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx |
+| Breaking Rock (themightyglider) | themightyglider | CC0-1.0 | https://opengameart.org/content/breaking-rock |
+| Various Sound Effects (Spring Spring) | Spring Spring | CC0-1.0 | https://opengameart.org/content/various-sound-effects-0 |
+| Freesound: monster bite | LucasDuff | CC0-1.0 | https://freesound.org/people/LucasDuff/sounds/467701/ |
+| Freesound: jawsingle2.wav | EcoDTR | CC0-1.0 | https://freesound.org/people/EcoDTR/sounds/27476/ |
+| Freesound: Open Mouth Chomp.wav | princessemilu | CC0-1.0 | https://freesound.org/people/princessemilu/sounds/457475/ |
+
+| Freesound: power-down-01.wav | newagesoup | CC0-1.0 | https://freesound.org/people/newagesoup/sounds/348249/ |
+| Freesound: power-down-03.wav | newagesoup | CC0-1.0 | https://freesound.org/people/newagesoup/sounds/348250/ |
+| Freesound: power-down-02.wav | newagesoup | CC0-1.0 | https://freesound.org/people/newagesoup/sounds/348251/ |
+| Freesound: sci fi device powers down | squidge316 | CC0-1.0 | https://freesound.org/people/squidge316/sounds/443465/ |
+| Freesound: Power Down | peepholecircus | CC0-1.0 | https://freesound.org/people/peepholecircus/sounds/169994/ |
+| Freesound: Cracking, snapping, and clanging (metal can) | Ashley12275 | CC0-1.0 | https://freesound.org/people/Ashley12275/sounds/518731/ |
+| Freesound: Metal crackling | JavierSerrat | CC0-1.0 | https://freesound.org/people/JavierSerrat/sounds/497427/ |
+| Freesound: Stylized Metal Hit Impacts 02 | MalikArsYasakani | CC0-1.0 | https://freesound.org/people/MalikArsYasakani/sounds/876237/ |
+| Freesound: Scrap metal dropping / crashing | SamsterBirdies | CC0-1.0 | https://freesound.org/people/SamsterBirdies/sounds/587443/ |
+| Freesound: Destruction_misc1.wav | AirwaveXV | CC0-1.0 | https://freesound.org/people/AirwaveXV/sounds/705629/ |
 
 ## What CC0 means here
-
 - No attribution is required, and nothing in this library asks for it.
 - The files may be modified, re-encoded and bundled with a Foundry package.
 - The full licence text is in `provenance/licenses/CC0-1.0.txt`.
-
 ## Excluded on purpose
-
 - Packs under CC-BY or other licences that require credit (e.g. Little Robot Sound Factory).
 - Libraries whose licence forbids redistributing the sounds themselves (Sonniss, Mixkit, Pixabay, ZapSplat).
 - Assets from Foundry modules that cannot be redistributed (PSFX, JB2A).
-
 Freesound sounds: only pages marked CC0 were used. Freesound serves originals to logged-in users, so the public preview MP3 was taken and re-encoded; the sound page and its licence box are snapshotted next to each one.

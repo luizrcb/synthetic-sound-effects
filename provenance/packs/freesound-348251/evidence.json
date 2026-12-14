@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: power-down-02.wav",
+  "slug": "freesound-348251",
+  "author": "newagesoup",
+  "page": "https://freesound.org/people/newagesoup/sounds/348251/",
+  "fileUrl": "https://cdn.freesound.org/previews/348/348251_4067257-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/348251.mp3",
+  "bytes": 38688,
+  "sha256": "f94bb3569961f91f24abe457728f1617d0eda2cd0f11dedfe136d1dd39f58798",
+  "pageSnapshot": "provenance/packs/freesound-348251/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}

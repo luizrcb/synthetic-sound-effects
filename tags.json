@@ -316,9 +316,12 @@
       ],
       "extra": [
         "charge",
-        "phaser",
+        "electric",
         "charge up",
-        "energy"
+        "energy",
+        "rising",
+        "hum",
+        "sparks"
       ]
     },
     "energy.zap": {
@@ -338,7 +341,9 @@
         "zap",
         "shock",
         "electric",
-        "energy"
+        "energy",
+        "sparks",
+        "discharge"
       ]
     },
     "energy.powerup": {
@@ -358,7 +363,9 @@
         "power up",
         "device",
         "activation",
-        "energy"
+        "energy",
+        "electric",
+        "surge"
       ]
     },
     "energy.warp": {
@@ -1989,7 +1996,11 @@
         "morph",
         "transform",
         "polymorph",
-        "magic"
+        "game",
+        "action rpg",
+        "dark",
+        "mystical",
+        "animal"
       ]
     },
     "shapeshift.squelch": {
@@ -2011,7 +2022,11 @@
         "slime",
         "squelch",
         "flesh",
-        "transform"
+        "transform",
+        "game",
+        "action rpg",
+        "dark",
+        "animal"
       ]
     },
     "shapeshift.ooze": {
@@ -2033,7 +2048,12 @@
         "slime",
         "ooze",
         "goo",
-        "flesh"
+        "flesh",
+        "game",
+        "action rpg",
+        "dark",
+        "mystical",
+        "eerie"
       ]
     },
     "technomagic.surge": {
@@ -7213,6 +7233,464 @@
         "clink",
         "toast",
         "short"
+      ]
+    },
+    "melee.claw": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack"
+      ],
+      "extra": [
+        "melee",
+        "claw",
+        "slash",
+        "rake",
+        "beast",
+        "creature",
+        "game",
+        "action rpg"
+      ]
+    },
+    "melee.bite": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "melee",
+        "bite",
+        "chomp",
+        "fangs",
+        "beast",
+        "creature",
+        "game",
+        "action rpg",
+        "animal"
+      ]
+    },
+    "melee.sting": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "acid",
+      "tech": "organic",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "debuff"
+      ],
+      "extra": [
+        "melee",
+        "sting",
+        "insect",
+        "venom",
+        "bug",
+        "creature",
+        "game",
+        "action rpg"
+      ]
+    },
+    "melee.maul": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "extreme",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "melee",
+        "maul",
+        "rend",
+        "beast",
+        "heavy",
+        "creature",
+        "game",
+        "action rpg",
+        "bear",
+        "fang",
+        "claw"
+      ]
+    },
+    "melee.crush": {
+      "role": "impact",
+      "domain": "creature",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "extreme",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "melee",
+        "crush",
+        "bone",
+        "crunch",
+        "flesh",
+        "game",
+        "action rpg",
+        "rock",
+        "stone"
+      ]
+    },
+    "gas.fill": {
+      "role": "apply",
+      "domain": "vehicle",
+      "energy": "neutral",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "gas",
+        "fill",
+        "tank",
+        "canister",
+        "fuel"
+      ]
+    },
+    "gas.release": {
+      "role": "moment",
+      "domain": "hazard",
+      "energy": "neutral",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "fade",
+      "mood": "tense",
+      "material": "air",
+      "gameplay": [
+        "debuff"
+      ],
+      "extra": [
+        "gas",
+        "release",
+        "hiss",
+        "leak",
+        "consume"
+      ]
+    },
+    "gas.refuel": {
+      "role": "moment",
+      "domain": "vehicle",
+      "energy": "neutral",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "gas",
+        "refuel",
+        "fuel",
+        "pump",
+        "vehicle"
+      ]
+    },
+    "bear.growl": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "strong",
+      "shape": "sustained",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "interact"
+      ],
+      "extra": [
+        "bear",
+        "growl",
+        "beast",
+        "warning",
+        "creature"
+      ]
+    },
+    "bear.roar": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "sonic",
+      "tech": "primitive",
+      "size": "huge",
+      "intensity": "extreme",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "interact"
+      ],
+      "extra": [
+        "bear",
+        "roar",
+        "beast",
+        "intimidate",
+        "creature"
+      ]
+    },
+    "bear.attack": {
+      "role": "creature",
+      "domain": "creature",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "extreme",
+      "shape": "burst",
+      "mood": "danger",
+      "material": "flesh",
+      "gameplay": [
+        "attack",
+        "hit"
+      ],
+      "extra": [
+        "bear",
+        "attack",
+        "charge",
+        "maul",
+        "creature"
+      ]
+    },
+    "energy.powerdown": {
+      "role": "moment",
+      "domain": "machine",
+      "energy": "electric",
+      "tech": "modern",
+      "size": "medium",
+      "intensity": "normal",
+      "shape": "fade",
+      "mood": "tense",
+      "material": "energy",
+      "gameplay": [
+        "debuff",
+        "interact"
+      ],
+      "extra": [
+        "powerdown",
+        "battery",
+        "discharge",
+        "runs out",
+        "device",
+        "electric"
+      ]
+    },
+    "impact.metal_break": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "industrial",
+      "size": "medium",
+      "intensity": "strong",
+      "shape": "transient",
+      "mood": "danger",
+      "material": "metal",
+      "gameplay": [
+        "hit"
+      ],
+      "extra": [
+        "metal",
+        "break",
+        "snap",
+        "crack",
+        "damage"
+      ]
+    },
+    "impact.damage": {
+      "role": "impact",
+      "domain": "environment",
+      "energy": "kinetic",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "normal",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "hit",
+        "interact"
+      ],
+      "extra": [
+        "damage",
+        "item",
+        "hit",
+        "dent",
+        "crack",
+        "not breaking"
+      ]
+    },
+    "potion.recharge": {
+      "role": "apply",
+      "domain": "body",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "small",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "liquid",
+      "gameplay": [
+        "interact",
+        "heal"
+      ],
+      "extra": [
+        "potion",
+        "recharge",
+        "refill",
+        "pour",
+        "bubble",
+        "liquid"
+      ]
+    },
+    "rest.music_short": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "transient",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "ambient",
+        "heal"
+      ],
+      "extra": [
+        "rest",
+        "music",
+        "sleep",
+        "theme",
+        "short",
+        "2 second"
+      ]
+    },
+    "rest.music": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "sustained",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "ambient",
+        "heal"
+      ],
+      "extra": [
+        "rest",
+        "music",
+        "sleep",
+        "theme",
+        "short"
+      ]
+    },
+    "rest.sleep": {
+      "role": "ambient",
+      "domain": "body",
+      "energy": "psychic",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "neutral",
+      "gameplay": [
+        "ambient",
+        "heal"
+      ],
+      "extra": [
+        "rest",
+        "sleep",
+        "dream",
+        "ambient",
+        "loop"
+      ]
+    },
+    "rest.short": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "fire",
+      "tech": "primitive",
+      "size": "medium",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "ambient",
+        "heal"
+      ],
+      "extra": [
+        "rest",
+        "short rest",
+        "campfire",
+        "ambient",
+        "loop"
+      ]
+    },
+    "rest.long": {
+      "role": "ambient",
+      "domain": "environment",
+      "energy": "neutral",
+      "tech": "primitive",
+      "size": "large",
+      "intensity": "subtle",
+      "shape": "loop",
+      "mood": "calm",
+      "material": "air",
+      "gameplay": [
+        "ambient",
+        "heal"
+      ],
+      "extra": [
+        "rest",
+        "long rest",
+        "night",
+        "ambient",
+        "loop"
       ]
     }
   }

@@ -78,7 +78,16 @@ const PACK_DIRS = {
   'jaggedstone-magic-1': path.join(ROOT, 'raw'),
   'jaggedstone-magic-2': path.join(ROOT, 'raw'),
   'jaggedstone-magic-4': path.join(ROOT, 'raw'),
-  'jaggedstone-magic-5': path.join(ROOT, 'raw')
+  'jaggedstone-magic-5': path.join(ROOT, 'raw'),
+  'oga-150-combat': path.join(SCRATCH, 'oga-150-combat'),
+  'oga-rpg-sound-pack': path.join(SCRATCH, 'oga-rpg-sound-pack'),
+  'oga-80-creature-2': path.join(SCRATCH, 'oga-80-creature-2'),
+  'oga-75-breaking': path.join(SCRATCH, 'oga-75-breaking'),
+  'oga-breaking-rock': path.join(ROOT, 'raw'),
+  'oga-various-break-stone': path.join(ROOT, 'raw'),
+  'oga-various-crush': path.join(ROOT, 'raw'),
+  'oga-compressed-gas-leak': path.join(ROOT, 'raw'),
+  'oga-steam-release': path.join(SCRATCH, 'oga-steam-release')
 };
 
 // Freesound previews (and any other single-file source) live under raw/; derive their pack
@@ -273,34 +282,57 @@ group({
   labelFormat: 'Force field {n}'
 });
 group({
-  pack: 'kenney-digital-sfx',
+  pack: 'faxcorp-electricity-charge',
   category: 'energy',
   name: 'charge',
-  files: ['phaserUp1.mp3', 'phaserUp2.mp3', 'phaserDown1.mp3', 'phaserDown2.mp3'],
+  files: [
+    { pack: 'faxcorp-electricity-charge', file: 'electricity-charge.wav' },
+    { pack: 'faxcorp-electricity-start', file: 'electricity-charge-start.wav' },
+    { pack: 'freesound-rising-hum', file: '616084.mp3' },
+    { pack: 'freesound-tesla-hum', file: '675760.mp3' }
+  ],
   role: 'cast',
-  tags: ['charge', 'phaser', 'energy', 'weapon', 'futuristic'],
+  theme: 'electric',
+  start: [0, 0, 0, 0],
+  seconds: 4,
+  tags: ['charge', 'electric', 'energy', 'rising', 'hum', 'sparks'],
   gainDb: 0,
   labelFormat: 'Energy charge {n}'
 });
 group({
-  pack: 'kenney-digital-sfx',
+  pack: 'freesound-electro-hit',
   category: 'energy',
   name: 'zap',
-  files: ['zap1.mp3', 'zap2.mp3', 'zapTwoTone.mp3'],
+  files: [
+    { pack: 'freesound-electro-hit', file: '535955.mp3' },
+    { pack: 'freesound-sparks-fly', file: '524589.mp3' },
+    { pack: 'freesound-hv-discharge', file: '415962.mp3' },
+    { pack: 'freesound-electric-sparks', file: '396470.mp3' }
+  ],
   role: 'impact',
   theme: 'electric',
-  damageType: 'sonic',
-  tags: ['zap', 'electric', 'energy', 'shock'],
-  gainDb: 1,
+  damageType: 'electric',
+  start: [0, 0, 0, 0],
+  seconds: 3,
+  tags: ['zap', 'electric', 'sparks', 'discharge', 'shock'],
+  gainDb: 0,
   labelFormat: 'Energy zap {n}'
 });
 group({
-  pack: 'kenney-digital-sfx',
+  pack: 'faxcorp-electricity-powerup',
   category: 'energy',
   name: 'powerup',
-  files: ['powerUp1.mp3', 'powerUp2.mp3', 'powerUp3.mp3', 'powerUp4.mp3'],
+  files: [
+    { pack: 'faxcorp-electricity-powerup', file: 'electricity-power-up.wav' },
+    { pack: 'freesound-rising-hum', file: '616084.mp3' },
+    { pack: 'freesound-tesla-coil', file: '362975.mp3' },
+    { pack: 'freesound-hv-discharge', file: '415962.mp3' }
+  ],
   role: 'apply',
-  tags: ['power up', 'device', 'energy', 'machine'],
+  theme: 'electric',
+  start: [0, 0, 5, 0],
+  seconds: 4,
+  tags: ['power up', 'electric', 'surge', 'device', 'energy'],
   gainDb: 0,
   labelFormat: 'Power up {n}'
 });
@@ -349,6 +381,40 @@ group({
   tags: ['metal', 'impact', 'hit', 'armour', 'machine'],
   gainDb: 0,
   labelFormat: 'Metal impact {n}'
+});
+group({
+  pack: 'freesound-518731',
+  category: 'impact',
+  name: 'metal_break',
+  files: [
+    { pack: 'freesound-518731', file: '518731.mp3' },
+    { pack: 'freesound-497427', file: '497427.mp3' },
+    { pack: 'freesound-876237', file: '876237.mp3' },
+    { pack: 'freesound-587443', file: '587443.mp3' },
+    { pack: 'freesound-705629', file: '705629.mp3' }
+  ],
+  role: 'impact',
+  damageType: 'blunt',
+  start: [0, 0, 1.0, 0, 0],
+  seconds: 3,
+  tags: ['metal', 'break', 'snap', 'crack', 'damage', 'impact'],
+  labelFormat: 'Metal break {n}'
+});
+group({
+  pack: 'oga-75-breaking',
+  category: 'impact',
+  name: 'damage',
+  files: [
+    { pack: 'oga-75-breaking', file: 'bfh1_hit_01.ogg' },
+    { pack: 'oga-75-breaking', file: 'bfh1_hit_02.ogg' },
+    { pack: 'oga-75-breaking', file: 'bfh1_hit_03.ogg' },
+    { pack: 'oga-75-breaking', file: 'bfh1_hit_04.ogg' },
+    { pack: 'oga-150-combat', file: '01_combat_melee/Impact_01_s01.wav' },
+    { pack: 'oga-150-combat', file: '01_combat_melee/Impact_02_s01.wav' }
+  ],
+  role: 'impact',
+  tags: ['damage', 'item', 'hit', 'dent', 'crack', 'impact'],
+  labelFormat: 'Item damage {n}'
 });
 group({
   pack: 'space-bfxr',
@@ -959,6 +1025,23 @@ group({
   labelFormat: 'Potion drink {n}'
 });
 
+group({
+  pack: 'freesound-710550',
+  category: 'potion',
+  name: 'recharge',
+  files: [
+    { pack: 'freesound-710550', file: '710550.mp3' },
+    { pack: 'freesound-624776', file: '624776.mp3' },
+    { pack: 'rduck-40-water', file: 'bubble_01.ogg' },
+    { pack: 'rduck-40-water', file: 'bubble_02.ogg' }
+  ],
+  role: 'apply',
+  theme: 'arcane',
+  gainDb: -1,
+  tags: ['potion', 'recharge', 'refill', 'pour', 'bubble', 'liquid'],
+  labelFormat: 'Potion recharge {n}'
+});
+
 /* ------------------------------ fire ------------------------------ */
 
 group({
@@ -1276,41 +1359,58 @@ group({
 /* ------------------------------ shapeshift ------------------------------ */
 
 group({
-  pack: 'rduck-80-rpg',
+  pack: 'freesound-444444',
   category: 'shapeshift',
   name: 'morph',
-  files: ['spell_01.ogg', 'spell_02.ogg'],
+  files: [
+    { pack: 'freesound-444444', file: '444444.mp3' },
+    { pack: 'freesound-472401', file: '472401.mp3' },
+    { pack: 'freesound-474427', file: '474427.mp3' },
+    { pack: 'freesound-238073', file: '238073.mp3' },
+    { pack: 'freesound-730963', file: '730963.mp3' }
+  ],
   role: 'apply',
-  theme: 'nature',
+  theme: 'necrotic',
   gainDb: -1,
-  tags: ['shapeshift', 'morph', 'transform', 'polymorph', 'magic'],
+  start: [4.5, 0, 29.0, 20.5, 7.0],
+  seconds: 3,
+  tags: ['shapeshift', 'morph', 'transform', 'beast', 'dark', 'mystical'],
   labelFormat: 'Shapeshift {n}'
 });
 group({
-  pack: 'rduck-80-rpg',
+  pack: 'freesound-213509',
   category: 'shapeshift',
   name: 'squelch',
   files: [
-    'creature_slime_01.ogg',
-    'creature_slime_02.ogg',
-    'creature_slime_03.ogg',
-    'creature_slime_04.ogg'
+    { pack: 'freesound-213509', file: '213509.mp3' },
+    { pack: 'freesound-847400', file: '847400.mp3' },
+    { pack: 'freesound-659757', file: '659757.mp3' },
+    { pack: 'freesound-506665', file: '506665.mp3' }
   ],
   role: 'apply',
-  theme: 'acid',
+  theme: 'necrotic',
   gainDb: -1,
-  tags: ['shapeshift', 'slime', 'squelch', 'flesh', 'transform'],
+  start: [3.5, 7.5, 0, 0],
+  seconds: 3,
+  tags: ['shapeshift', 'squelch', 'flesh', 'dark', 'animal'],
   labelFormat: 'Shapeshift squelch {n}'
 });
 group({
-  pack: 'rduck-40-water',
+  pack: 'freesound-442767',
   category: 'shapeshift',
   name: 'ooze',
-  files: ['slime_01.ogg', 'slime_02.ogg', 'slime_03.ogg'],
+  files: [
+    { pack: 'freesound-442767', file: '442767.mp3' },
+    { pack: 'freesound-568116', file: '568116.mp3' },
+    { pack: 'freesound-698722', file: '698722.mp3' },
+    { pack: 'freesound-735401', file: '735401.mp3' }
+  ],
   role: 'apply',
-  theme: 'acid',
+  theme: 'necrotic',
   gainDb: -1,
-  tags: ['shapeshift', 'slime', 'ooze', 'goo', 'flesh'],
+  start: [27.0, 43.5, 9.0, 2.5],
+  seconds: 3,
+  tags: ['shapeshift', 'ooze', 'mystical', 'dark', 'eerie'],
   labelFormat: 'Shapeshift ooze {n}'
 });
 
@@ -1420,6 +1520,23 @@ group({
   gainDb: 0,
   tags: ['discharge', 'arc', 'electric', 'high voltage', 'impact', 'realistic'],
   label: 'High-voltage discharge'
+});
+group({
+  pack: 'freesound-348249',
+  category: 'energy',
+  name: 'powerdown',
+  files: [
+    { pack: 'freesound-348249', file: '348249.mp3' },
+    { pack: 'freesound-348250', file: '348250.mp3' },
+    { pack: 'freesound-348251', file: '348251.mp3' },
+    { pack: 'freesound-443465', file: '443465.mp3' },
+    { pack: 'freesound-169994', file: '169994.mp3' }
+  ],
+  role: 'moment',
+  theme: 'electric',
+  damageType: 'electric',
+  tags: ['powerdown', 'battery', 'discharge', 'runs out', 'device', 'electric'],
+  labelFormat: 'Power down {n}'
 });
 group({
   pack: 'freesound-jacobs-ladder',
@@ -1811,6 +1928,305 @@ group({
   seconds: 8,
   tags: ['fantasy', 'magic', 'blast', 'spell', 'arcane'],
   labelFormat: 'Magic blast {n}'
+});
+
+/* ------------------------------ melee ------------------------------ */
+
+group({
+  pack: 'oga-150-combat',
+  category: 'melee',
+  name: 'claw',
+  files: [
+    { pack: 'oga-150-combat', file: '01_combat_melee/knife_slice_48kHz_16bit_0.51s_9438a1db_s03.wav' },
+    { pack: 'oga-150-combat', file: '01_combat_melee/knife_slice2_48kHz_16bit_0.56s_d1b73212_s03.wav' },
+    { pack: 'oga-rpg-sound-pack', file: 'RPG Sound Pack/battle/swing.wav' },
+    { pack: 'oga-150-combat', file: '01_combat_melee/impact_punch_medium_000_48kHz_16bit_0.36s_bd322da3_s02.wav' },
+    { pack: 'oga-150-combat', file: '01_combat_melee/impact_punch_medium_002_48kHz_16bit_0.42s_212c5895_s02.wav' },
+    { pack: 'oga-150-combat', file: '01_combat_melee/Impact_01_s01.wav' }
+  ],
+  role: 'creature',
+  theme: 'nature',
+  damageType: 'slashing',
+  tags: ['melee', 'claw', 'slash', 'rake', 'beast', 'creature'],
+  labelFormat: 'Claw {n}'
+});
+group({
+  pack: 'oga-80-creature-2',
+  category: 'melee',
+  name: 'bite',
+  files: [
+    { pack: 'freesound-467701', file: '467701.mp3' },
+    { pack: 'freesound-27476', file: '27476.mp3' },
+    { pack: 'freesound-457475', file: '457475.mp3' },
+    { pack: 'oga-80-creature-2', file: 'attack_02.ogg' },
+    { pack: 'oga-80-creature-2', file: 'attack_04.ogg' },
+    { pack: 'oga-80-creature-2', file: 'monster_19.ogg' }
+  ],
+  role: 'creature',
+  theme: 'nature',
+  damageType: 'piercing',
+  tags: ['melee', 'bite', 'chomp', 'fangs', 'animal', 'creature'],
+  labelFormat: 'Bite {n}'
+});
+group({
+  pack: 'oga-150-combat',
+  category: 'melee',
+  name: 'sting',
+  files: [
+    { pack: 'oga-150-combat', file: '01_combat_melee/SmallImpact_01_s01.wav' },
+    { pack: 'oga-150-combat', file: '01_combat_melee/SmallImpact_02_s01.wav' },
+    { pack: 'oga-150-combat', file: '01_combat_melee/SmallImpact_03_s01.wav' },
+    { pack: 'oga-150-combat', file: '01_combat_melee/Impact_01_s01.wav' }
+  ],
+  role: 'creature',
+  theme: 'nature',
+  damageType: 'piercing',
+  tags: ['melee', 'sting', 'insect', 'venom', 'bug', 'creature'],
+  labelFormat: 'Sting {n}'
+});
+group({
+  pack: 'freesound-455549',
+  category: 'melee',
+  name: 'maul',
+  files: [
+    { pack: 'freesound-455549', file: '455549.mp3' },
+    { pack: 'freesound-519600', file: '519600.mp3' },
+    { pack: 'freesound-439441', file: '439441.mp3' },
+    { pack: 'oga-80-creature-2', file: 'attack_02.ogg' },
+    { pack: 'oga-80-creature-2', file: 'attack_04.ogg' },
+    { pack: 'oga-150-combat', file: '01_combat_melee/knife_slice2_48kHz_16bit_0.56s_d1b73212_s03.wav' }
+  ],
+  role: 'creature',
+  theme: 'nature',
+  damageType: 'blunt',
+  start: [17, 6, 0, 0, 0, 0],
+  seconds: 4,
+  tags: ['melee', 'maul', 'bear', 'fang', 'claw', 'creature'],
+  labelFormat: 'Maul {n}'
+});
+group({
+  pack: 'oga-75-breaking',
+  category: 'melee',
+  name: 'crush',
+  files: [
+    { pack: 'oga-75-breaking', file: 'bfh1_rock_breaking_01.ogg' },
+    { pack: 'oga-75-breaking', file: 'bfh1_rock_breaking_02.ogg' },
+    { pack: 'oga-75-breaking', file: 'bfh1_rock_breaking_03.ogg' },
+    { pack: 'oga-breaking-rock', file: 'breaking-rock.ogg' },
+    { pack: 'oga-various-break-stone', file: 'various-break-stone.wav' },
+    { pack: 'oga-various-crush', file: 'various-crush.wav' }
+  ],
+  role: 'impact',
+  theme: 'nature',
+  damageType: 'blunt',
+  tags: ['melee', 'crush', 'rock', 'stone', 'break'],
+  labelFormat: 'Crush {n}'
+});
+
+/* ------------------------------ gas ------------------------------ */
+
+group({
+  pack: 'freesound-452651',
+  category: 'gas',
+  name: 'fill',
+  files: [
+    { pack: 'freesound-452651', file: '452651.mp3' },
+    { pack: 'freesound-140578', file: '140578.mp3' },
+    { pack: 'freesound-382268', file: '382268.mp3' }
+  ],
+  role: 'apply',
+  theme: 'air',
+  start: [27.5, 0.3, 4.0],
+  seconds: 3,
+  tags: ['gas', 'fill', 'tank', 'canister', 'fuel'],
+  labelFormat: 'Gas fill {n}'
+});
+group({
+  pack: 'oga-compressed-gas-leak',
+  category: 'gas',
+  name: 'release',
+  files: [
+    { pack: 'oga-compressed-gas-leak', file: 'compressed-gas-leak.ogg' },
+    { pack: 'freesound-457294', file: '457294.mp3' },
+    { pack: 'freesound-393901', file: '393901.mp3' },
+    { pack: 'oga-steam-release', file: 'steam hisses - Marker #1.wav' }
+  ],
+  role: 'moment',
+  theme: 'air',
+  start: [0, 7.5, 0, 0],
+  seconds: 4,
+  tags: ['gas', 'release', 'hiss', 'leak', 'consume'],
+  labelFormat: 'Gas release {n}'
+});
+group({
+  pack: 'freesound-396492',
+  category: 'gas',
+  name: 'refuel',
+  files: [
+    { pack: 'freesound-396492', file: '396492.mp3' },
+    { pack: 'freesound-750486', file: '750486.mp3' },
+    { pack: 'freesound-382268', file: '382268.mp3' }
+  ],
+  role: 'moment',
+  theme: 'tech',
+  start: [30, 0, 4.0],
+  seconds: 5,
+  tags: ['gas', 'refuel', 'fuel', 'pump', 'vehicle'],
+  labelFormat: 'Refuel {n}'
+});
+
+/* ------------------------------ bear ------------------------------ */
+
+group({
+  pack: 'freesound-763026',
+  category: 'bear',
+  name: 'growl',
+  files: [
+    { pack: 'freesound-763026', file: '763026.mp3' },
+    { pack: 'freesound-519599', file: '519599.mp3' },
+    { pack: 'freesound-728102', file: '728102.mp3' }
+  ],
+  role: 'creature',
+  theme: 'nature',
+  start: [0, 9.5, 0],
+  seconds: 4,
+  tags: ['bear', 'growl', 'beast', 'warning', 'creature'],
+  labelFormat: 'Bear growl {n}'
+});
+group({
+  pack: 'freesound-439441',
+  category: 'bear',
+  name: 'roar',
+  files: [
+    { pack: 'freesound-439441', file: '439441.mp3' },
+    { pack: 'freesound-728101', file: '728101.mp3' },
+    { pack: 'freesound-170454', file: '170454.mp3' }
+  ],
+  role: 'creature',
+  theme: 'nature',
+  damageType: 'sonic',
+  start: [0, 0, 7.5],
+  seconds: 5,
+  tags: ['bear', 'roar', 'beast', 'intimidate', 'creature'],
+  labelFormat: 'Bear roar {n}'
+});
+group({
+  pack: 'freesound-519600',
+  category: 'bear',
+  name: 'attack',
+  files: [
+    { pack: 'freesound-519600', file: '519600.mp3' },
+    { pack: 'freesound-455549', file: '455549.mp3' },
+    { pack: 'freesound-77637', file: '77637.mp3' }
+  ],
+  role: 'creature',
+  theme: 'nature',
+  damageType: 'blunt',
+  start: [6, 17, 0],
+  seconds: 4,
+  tags: ['bear', 'attack', 'charge', 'maul', 'creature'],
+  labelFormat: 'Bear attack {n}'
+});
+
+/* ------------------------------ rest ------------------------------ */
+
+group({
+  pack: 'freesound-862788',
+  category: 'rest',
+  name: 'sleep',
+  files: [
+    { pack: 'freesound-862788', file: '862788.mp3' },
+    { pack: 'freesound-116801', file: '116801.mp3' },
+    { pack: 'freesound-273643', file: '273643.mp3' }
+  ],
+  role: 'ambient',
+  theme: 'arcane',
+  loop: true,
+  gainDb: -8,
+  start: [8, 8, 8],
+  seconds: 12,
+  fadeMs: 500,
+  tags: ['rest', 'sleep', 'dream', 'ambient', 'loop'],
+  labelFormat: 'Sleep {n}'
+});
+group({
+  pack: 'freesound-657367',
+  category: 'rest',
+  name: 'music',
+  files: [
+    { pack: 'freesound-657367', file: '657367.mp3' },
+    { pack: 'freesound-659251', file: '659251.mp3' },
+    { pack: 'freesound-441969', file: '441969.mp3' },
+    { pack: 'freesound-315706', file: '315706.mp3' },
+    { pack: 'freesound-55954', file: '55954.mp3' },
+    { pack: 'freesound-159136', file: '159136.mp3' }
+  ],
+  role: 'ambient',
+  theme: 'arcane',
+  gainDb: -8,
+  start: [0, 0, 0, 0, 0, 0],
+  seconds: 6,
+  tags: ['rest', 'music', 'sleep', 'theme', 'short'],
+  labelFormat: 'Rest music {n}'
+});
+group({
+  pack: 'freesound-657367',
+  category: 'rest',
+  name: 'music_short',
+  files: [
+    { pack: 'freesound-657367', file: '657367.mp3' },
+    { pack: 'freesound-659251', file: '659251.mp3' },
+    { pack: 'freesound-441969', file: '441969.mp3' },
+    { pack: 'freesound-315706', file: '315706.mp3' },
+    { pack: 'freesound-55954', file: '55954.mp3' },
+    { pack: 'freesound-159136', file: '159136.mp3' }
+  ],
+  role: 'ambient',
+  theme: 'arcane',
+  gainDb: -8,
+  start: [0.25, 9.0, 13.0, 0, 0.5, 0],
+  seconds: 2,
+  tags: ['rest', 'music', 'sleep', 'theme', 'short', '2 second'],
+  labelFormat: 'Rest music short {n}'
+});
+group({
+  pack: 'freesound-660298',
+  category: 'rest',
+  name: 'short',
+  files: [
+    { pack: 'freesound-660298', file: '660298.mp3' },
+    { pack: 'freesound-453784', file: '453784.mp3' },
+    { pack: 'freesound-695769', file: '695769.mp3' }
+  ],
+  role: 'ambient',
+  theme: 'fire',
+  loop: true,
+  gainDb: -10,
+  start: [8, 8, 8],
+  seconds: 12,
+  fadeMs: 500,
+  tags: ['rest', 'short rest', 'campfire', 'ambient', 'loop'],
+  labelFormat: 'Short rest {n}'
+});
+group({
+  pack: 'freesound-695769',
+  category: 'rest',
+  name: 'long',
+  files: [
+    { pack: 'freesound-695769', file: '695769.mp3' },
+    { pack: 'freesound-573336', file: '573336.mp3' },
+    { pack: 'freesound-564436', file: '564436.mp3' },
+    { pack: 'freesound-441969', file: '441969.mp3' }
+  ],
+  role: 'ambient',
+  theme: 'nature',
+  loop: true,
+  gainDb: -10,
+  start: [8, 8, 8, 0],
+  seconds: 12,
+  fadeMs: 500,
+  tags: ['rest', 'long rest', 'night', 'ambient', 'loop'],
+  labelFormat: 'Long rest {n}'
 });
 
 /* ------------------------------ generated extra groups ------------------------------ */

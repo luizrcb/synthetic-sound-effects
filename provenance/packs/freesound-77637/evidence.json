@@ -1,0 +1,20 @@
+{
+  "pack": "Freesound: growl6.wav",
+  "slug": "freesound-77637",
+  "author": "lendrick",
+  "page": "https://freesound.org/people/lendrick/sounds/77637/",
+  "fileUrl": "https://cdn.freesound.org/previews/77/77637_237568-hq.mp3",
+  "previewOnly": true,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attributionRequired": false,
+  "retrievedAt": "2026-12-12",
+  "archive": "raw/freesound/77637.mp3",
+  "bytes": 31310,
+  "sha256": "9b110bab9986f4a5d88add60ef8632561de0f82afff7489a5cc9c50cc7dba744",
+  "pageSnapshot": "provenance/packs/freesound-77637/page.html",
+  "licenceLines": [
+    "Creative Commons 0",
+    "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author."
+  ]
+}
